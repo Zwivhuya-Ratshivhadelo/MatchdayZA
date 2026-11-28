@@ -3,12 +3,22 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Mamelodi Sundowns",
-  "updated": "2026-11-28T19:55:34+02:00",
-  "home_score": 0,
+  "updated": "2026-11-28T19:57:40+02:00",
+  "home_score": 1,
   "away_score": 5,
   "status": "LIVE",
   "minute": "89'",
   "events": [
+    {
+      "minute": "89'",
+      "type": "goal",
+      "player": "Khetukuthula Ndlovu",
+      "team": "Kruger United",
+      "score": [
+        1,
+        5
+      ]
+    },
     {
       "minute": "84'",
       "type": "sub",
@@ -163,17 +173,17 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "12",
+      "home": "13",
       "away": "21"
     },
     {
       "label": "Shots on target",
-      "home": "4",
+      "home": "5",
       "away": "8"
     },
     {
       "label": "Corners",
-      "home": "7",
+      "home": "8",
       "away": "8"
     },
     {

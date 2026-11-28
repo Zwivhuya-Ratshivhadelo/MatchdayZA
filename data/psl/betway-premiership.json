@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-11-28T19:55:34+02:00",
+  "updated": "2026-11-28T19:57:40+02:00",
   "log": [
     {
       "pos": 1,
@@ -1101,8 +1101,8 @@
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "match_id": "2674063",
       "url": "https://www.psl.co.za/matchcentre/detail/2674063-kruger-united-vs-mamelodi-sundowns",
-      "latest": "84' Sub, Mamelodi Sundowns: Aubrey Modiba on for Iqraam Rayners",
-      "home_score": 0,
+      "latest": "89' Goal, Khetukuthula Ndlovu (Kruger United)",
+      "home_score": 1,
       "away_score": 5,
       "status": "LIVE",
       "minute": "89'"
