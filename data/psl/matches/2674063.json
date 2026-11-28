@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Mamelodi Sundowns",
-  "updated": "2026-11-28T19:17:39+02:00",
+  "updated": "2026-11-28T19:19:45+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "50'",
+  "minute": "51'",
   "events": [
     {
       "minute": "45'",
@@ -50,7 +50,7 @@
     {
       "label": "Shots",
       "home": "7",
-      "away": "11"
+      "away": "12"
     },
     {
       "label": "Shots on target",
@@ -70,7 +70,7 @@
     {
       "label": "Fouls",
       "home": "8",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Yellow Cards",
