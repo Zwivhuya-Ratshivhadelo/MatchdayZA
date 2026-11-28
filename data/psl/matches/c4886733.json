@@ -2,7 +2,7 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "69'",
+  "minute": "71'",
   "home_score": 2,
   "away_score": 1,
   "events": [
@@ -51,8 +51,8 @@
     },
     {
       "label": "Attacks",
-      "home": "70",
-      "away": "59"
+      "home": "75",
+      "away": "61"
     },
     {
       "label": "Corners",
@@ -106,7 +106,7 @@
     },
     {
       "label": "Passes Completed",
-      "home": "332",
+      "home": "338",
       "away": "208"
     },
     {
@@ -126,7 +126,7 @@
     },
     {
       "label": "Total Passes",
-      "home": "397",
+      "home": "404",
       "away": "277"
     },
     {
@@ -142,7 +142,7 @@
     {
       "label": "Clearances",
       "home": "4",
-      "away": "17"
+      "away": "18"
     },
     {
       "label": "Was Fouled",
@@ -339,19 +339,24 @@
       ],
       "subs": [
         {
+          "no": 30,
+          "name": "Mfanafuthi Mkhize",
+          "pos": "Defender"
+        },
+        {
           "no": 26,
           "name": "Thabo Nodada",
           "pos": "Midfielder"
         },
         {
+          "no": 10,
+          "name": "Samkelo Maseko",
+          "pos": "Attacker"
+        },
+        {
           "no": 33,
           "name": "Fredrick Asare",
           "pos": "Goalkeeper"
-        },
-        {
-          "no": 30,
-          "name": "Mfanafuthi Mkhize",
-          "pos": "Defender"
         },
         {
           "no": 24,
@@ -371,11 +376,6 @@
         {
           "no": 11,
           "name": "Saziso Magawana",
-          "pos": "Attacker"
-        },
-        {
-          "no": 10,
-          "name": "Samkelo Maseko",
           "pos": "Attacker"
         },
         {
