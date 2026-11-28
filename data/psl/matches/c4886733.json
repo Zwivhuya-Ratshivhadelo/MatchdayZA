@@ -2,7 +2,7 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "75'",
+  "minute": "77'",
   "home_score": 2,
   "away_score": 1,
   "events": [
@@ -51,7 +51,7 @@
     },
     {
       "label": "Attacks",
-      "home": "79",
+      "home": "81",
       "away": "63"
     },
     {
@@ -71,13 +71,13 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "18",
+      "home": "19",
       "away": "7"
     },
     {
       "label": "Goal Kicks",
       "home": "5",
-      "away": "7"
+      "away": "8"
     },
     {
       "label": "Yellow Cards",
@@ -106,7 +106,7 @@
     },
     {
       "label": "Passes Completed",
-      "home": "364",
+      "home": "375",
       "away": "211"
     },
     {
@@ -126,8 +126,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "435",
-      "away": "284"
+      "home": "447",
+      "away": "286"
     },
     {
       "label": "Goalkeeper Saves",
@@ -137,7 +137,7 @@
     {
       "label": "Tackles Won",
       "home": "7/7 (100%)",
-      "away": "11/16 (69%)"
+      "away": "12/17 (71%)"
     },
     {
       "label": "Clearances",
@@ -222,6 +222,11 @@
       ],
       "subs": [
         {
+          "no": 40,
+          "name": "Abdelfettah Hadraf",
+          "pos": "Midfielder"
+        },
+        {
           "no": 5,
           "name": "Salaheddine Errahouli",
           "pos": "Attacker"
@@ -244,11 +249,6 @@
         {
           "no": 25,
           "name": "Mohamed Naoufal Tahiri",
-          "pos": "Midfielder"
-        },
-        {
-          "no": 40,
-          "name": "Abdelfettah Hadraf",
           "pos": "Midfielder"
         },
         {
