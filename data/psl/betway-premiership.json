@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-11-28T19:36:38+02:00",
+  "updated": "2026-11-28T19:38:44+02:00",
   "log": [
     {
       "pos": 1,
@@ -1101,11 +1101,11 @@
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "match_id": "2674063",
       "url": "https://www.psl.co.za/matchcentre/detail/2674063-kruger-united-vs-mamelodi-sundowns",
-      "latest": "70' Yellow card, Marcelo Allende (Mamelodi Sundowns)",
+      "latest": "69' Sub, Kruger United: Lesedi Kapinga on for Ntsako Makhubela",
       "home_score": 0,
       "away_score": 3,
       "status": "LIVE",
-      "minute": "70'"
+      "minute": "71'"
     }
   ],
   "fixtures": [

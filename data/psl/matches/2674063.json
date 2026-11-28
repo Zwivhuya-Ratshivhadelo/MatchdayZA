@@ -3,24 +3,24 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Mamelodi Sundowns",
-  "updated": "2026-11-28T19:36:38+02:00",
+  "updated": "2026-11-28T19:38:44+02:00",
   "home_score": 0,
   "away_score": 3,
   "status": "LIVE",
-  "minute": "70'",
+  "minute": "71'",
   "events": [
-    {
-      "minute": "70'",
-      "type": "yellow",
-      "player": "Marcelo Allende",
-      "team": "Mamelodi Sundowns"
-    },
     {
       "minute": "69'",
       "type": "sub",
       "team": "Kruger United",
       "player_in": "Lesedi Kapinga",
       "player_out": "Ntsako Makhubela"
+    },
+    {
+      "minute": "68'",
+      "type": "yellow",
+      "player": "Marcelo Allende",
+      "team": "Mamelodi Sundowns"
     },
     {
       "minute": "68'",
@@ -115,7 +115,7 @@
     },
     {
       "label": "Fouls",
-      "home": "10",
+      "home": "11",
       "away": "6"
     },
     {
