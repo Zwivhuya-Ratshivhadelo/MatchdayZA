@@ -2,10 +2,20 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "43'",
-  "home_score": 1,
+  "minute": "45'",
+  "home_score": 2,
   "away_score": 0,
   "events": [
+    {
+      "minute": "44'",
+      "type": "goal",
+      "team": "AS FAR Rabat",
+      "player": "Ahmed Hammoudan",
+      "score": [
+        2,
+        0
+      ]
+    },
     {
       "minute": "23'",
       "type": "yellow",
@@ -31,8 +41,8 @@
     },
     {
       "label": "Attacks",
-      "home": "50",
-      "away": "39"
+      "home": "51",
+      "away": "41"
     },
     {
       "label": "Corners",
@@ -56,7 +66,7 @@
     },
     {
       "label": "Goal Kicks",
-      "home": "2",
+      "home": "3",
       "away": "4"
     },
     {
@@ -71,12 +81,12 @@
     },
     {
       "label": "Total Shots",
-      "home": "8",
+      "home": "9",
       "away": "2"
     },
     {
       "label": "Shots On Target",
-      "home": "4",
+      "home": "5",
       "away": "1"
     },
     {
@@ -86,8 +96,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "228",
-      "away": "141"
+      "home": "241",
+      "away": "148"
     },
     {
       "label": "Shots Off Target",
@@ -106,8 +116,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "269",
-      "away": "182"
+      "home": "282",
+      "away": "190"
     },
     {
       "label": "Goalkeeper Saves",
@@ -122,7 +132,7 @@
     {
       "label": "Clearances",
       "home": "3",
-      "away": "8"
+      "away": "9"
     },
     {
       "label": "Was Fouled",
