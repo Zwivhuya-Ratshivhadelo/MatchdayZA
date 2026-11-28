@@ -36,13 +36,13 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "59%",
-      "away": "41%"
+      "home": "58%",
+      "away": "42%"
     },
     {
       "label": "Attacks",
       "home": "54",
-      "away": "43"
+      "away": "44"
     },
     {
       "label": "Corners",
@@ -96,8 +96,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "246",
-      "away": "156"
+      "home": "247",
+      "away": "166"
     },
     {
       "label": "Shots Off Target",
@@ -116,8 +116,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "289",
-      "away": "199"
+      "home": "291",
+      "away": "212"
     },
     {
       "label": "Goalkeeper Saves",
@@ -127,7 +127,7 @@
     {
       "label": "Tackles Won",
       "home": "4/4 (100%)",
-      "away": "9/14 (64%)"
+      "away": "10/15 (67%)"
     },
     {
       "label": "Clearances",
