@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Mamelodi Sundowns",
-  "updated": "2026-11-28T19:30:15+02:00",
+  "updated": "2026-11-28T19:32:26+02:00",
   "home_score": 0,
   "away_score": 2,
   "status": "LIVE",
-  "minute": "62'",
+  "minute": "66'",
   "events": [
+    {
+      "minute": "64'",
+      "type": "sub",
+      "team": "Mamelodi Sundowns",
+      "player_in": "Tashreeq Matthews",
+      "player_out": "Siyanda Ndlovu"
+    },
     {
       "minute": "60'",
       "type": "yellow",
@@ -66,7 +73,7 @@
     {
       "label": "Shots",
       "home": "8",
-      "away": "15"
+      "away": "16"
     },
     {
       "label": "Shots on target",

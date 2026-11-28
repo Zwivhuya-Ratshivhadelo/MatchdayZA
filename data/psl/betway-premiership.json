@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-11-28T19:30:15+02:00",
+  "updated": "2026-11-28T19:32:26+02:00",
   "log": [
     {
       "pos": 1,
@@ -1101,11 +1101,11 @@
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "match_id": "2674063",
       "url": "https://www.psl.co.za/matchcentre/detail/2674063-kruger-united-vs-mamelodi-sundowns",
-      "latest": "60' Yellow card, Ntsako Makhubela (Kruger United)",
+      "latest": "64' Sub, Mamelodi Sundowns: Tashreeq Matthews on for Siyanda Ndlovu",
       "home_score": 0,
       "away_score": 2,
       "status": "LIVE",
-      "minute": "62'"
+      "minute": "66'"
     }
   ],
   "fixtures": [
