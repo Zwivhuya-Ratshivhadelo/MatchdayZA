@@ -1,0 +1,263 @@
+{
+  "home": "AS FAR Rabat",
+  "away": "Durban City",
+  "status": "NS",
+  "minute": null,
+  "home_score": null,
+  "away_score": null,
+  "events": [],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "50%",
+      "away": "50%"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "AS FAR Rabat",
+      "starting": [
+        {
+          "no": 16,
+          "name": "Ahmed Reda Tagnaouti",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Tó Carneiro",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Marouane Louadni",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Fallou Mendy",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Anas Bach",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "Nadir Lougmani",
+          "pos": "Attacker"
+        },
+        {
+          "no": 14,
+          "name": "Allan Okello",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 13,
+          "name": "Merveil Ndockyt",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 30,
+          "name": "Jephte Kitambala",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Youssef El Fahli",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Ahmed Hammoudan",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 22,
+          "name": "Mohamed Jemjami",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 26,
+          "name": "Marmouk Nabil",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Jamal Ech-Chamakh",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Mohamed Naoufal Tahiri",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 40,
+          "name": "Abdelfettah Hadraf",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 20,
+          "name": "Soulaimane El Bouchqali",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 39,
+          "name": "Achraf Missou",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 24,
+          "name": "Yazid Faffa",
+          "pos": "Attacker"
+        },
+        {
+          "no": 5,
+          "name": "Salaheddine Errahouli",
+          "pos": "Attacker"
+        },
+        {
+          "no": 8,
+          "name": "Khalid Aït Ouarkhane",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Pedro Gonçalves",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Durban City",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Salim Magoola",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 29,
+          "name": "Alou Doumbia",
+          "pos": "Defender"
+        },
+        {
+          "no": 27,
+          "name": "Siya Msomi",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Siphamandla Ncanana",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Fezile Gcaba",
+          "pos": "Defender"
+        },
+        {
+          "no": 18,
+          "name": "Brooklyn Poggenpoel",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Mxolisi Bhengu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Gastón Sirino",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Hasheem Domingo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Kyle Jurgens",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 15,
+          "name": "Bokang Mokwena",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 33,
+          "name": "Fredrick Asare",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 30,
+          "name": "Mfanafuthi Mkhize",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "John Mokone",
+          "pos": "Defender"
+        },
+        {
+          "no": 28,
+          "name": "Ethan Brooks",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 35,
+          "name": "Luphumlo Sifumba",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Thabo Nodada",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Saziso Magawana",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Samkelo Maseko",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Tashreeq Morris",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Eric Tinkler",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade Prince Moulay Abdallah"
+}
