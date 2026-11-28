@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-11-28T19:49:13+02:00",
+  "updated": "2026-11-28T19:51:22+02:00",
   "log": [
     {
       "pos": 1,
@@ -1101,11 +1101,11 @@
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "match_id": "2674063",
       "url": "https://www.psl.co.za/matchcentre/detail/2674063-kruger-united-vs-mamelodi-sundowns",
-      "latest": "81' Sub, Kruger United: Sidney Fakude on for Boitumelo Malatjie",
+      "latest": "84' Penalty scored, Iqraam Rayners (Mamelodi Sundowns)",
       "home_score": 0,
-      "away_score": 4,
+      "away_score": 5,
       "status": "LIVE",
-      "minute": "82'"
+      "minute": "84'"
     }
   ],
   "fixtures": [
