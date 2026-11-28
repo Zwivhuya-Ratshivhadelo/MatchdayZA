@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Mamelodi Sundowns",
-  "updated": "2026-11-28T19:51:22+02:00",
+  "updated": "2026-11-28T19:53:28+02:00",
   "home_score": 0,
   "away_score": 5,
   "status": "LIVE",
-  "minute": "84'",
+  "minute": "86'",
   "events": [
+    {
+      "minute": "84'",
+      "type": "sub",
+      "team": "Mamelodi Sundowns",
+      "player_in": "Aubrey Modiba",
+      "player_out": "Iqraam Rayners"
+    },
+    {
+      "minute": "84'",
+      "type": "sub",
+      "team": "Mamelodi Sundowns",
+      "player_in": "Lebo Mothiba",
+      "player_out": "Divine Lunga"
+    },
     {
       "minute": "84'",
       "type": "penalty_goal",
@@ -149,7 +163,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "9",
+      "home": "10",
       "away": "21"
     },
     {
@@ -170,7 +184,7 @@
     {
       "label": "Fouls",
       "home": "13",
-      "away": "8"
+      "away": "9"
     },
     {
       "label": "Yellow Cards",
