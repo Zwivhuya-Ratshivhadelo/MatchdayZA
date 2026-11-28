@@ -2,7 +2,7 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "33'",
+  "minute": "35'",
   "home_score": 1,
   "away_score": 0,
   "events": [
@@ -26,13 +26,13 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "62%",
-      "away": "38%"
+      "home": "61%",
+      "away": "39%"
     },
     {
       "label": "Attacks",
-      "home": "36",
-      "away": "23"
+      "home": "39",
+      "away": "25"
     },
     {
       "label": "Corners",
@@ -86,8 +86,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "168",
-      "away": "90"
+      "home": "171",
+      "away": "100"
     },
     {
       "label": "Shots Off Target",
@@ -106,8 +106,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "199",
-      "away": "124"
+      "home": "203",
+      "away": "134"
     },
     {
       "label": "Goalkeeper Saves",
@@ -175,13 +175,13 @@
           "pos": "Midfielder"
         },
         {
-          "no": 14,
-          "name": "Allan Okello",
+          "no": 3,
+          "name": "Anas Bach",
           "pos": "Midfielder"
         },
         {
-          "no": 3,
-          "name": "Anas Bach",
+          "no": 14,
+          "name": "Allan Okello",
           "pos": "Midfielder"
         },
         {
