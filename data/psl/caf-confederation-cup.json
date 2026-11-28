@@ -1425,18 +1425,21 @@
       "status": "FT",
       "home_score": 0,
       "away_score": 0
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "AS FAR Rabat",
       "away": "Durban City",
       "date": "2026-11-28T21:00:00+02:00",
       "match_id": "c4886733",
-      "status": "NS",
+      "status": "LIVE",
       "sa": true,
-      "venue": "Stade Prince Moulay Abdallah"
-    },
+      "venue": "Stade Prince Moulay Abdallah",
+      "home_score": 0,
+      "away_score": 0,
+      "minute": "3'"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Raja Casablanca",
       "away": "ASKO Kara",
