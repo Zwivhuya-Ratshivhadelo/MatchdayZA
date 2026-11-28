@@ -2,10 +2,20 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "83'",
+  "minute": "85'",
   "home_score": 3,
   "away_score": 1,
   "events": [
+    {
+      "minute": "83'",
+      "type": "goal",
+      "team": "AS FAR Rabat",
+      "player": "Marouane Louadni",
+      "score": [
+        3,
+        1
+      ]
+    },
     {
       "minute": "81'",
       "type": "yellow",
@@ -64,11 +74,11 @@
     {
       "label": "Attacks",
       "home": "83",
-      "away": "67"
+      "away": "71"
     },
     {
       "label": "Corners",
-      "home": "7",
+      "home": "8",
       "away": "0"
     },
     {
@@ -103,12 +113,12 @@
     },
     {
       "label": "Total Shots",
-      "home": "16",
+      "home": "17",
       "away": "5"
     },
     {
       "label": "Shots On Target",
-      "home": "6",
+      "home": "7",
       "away": "3"
     },
     {
@@ -118,8 +128,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "382",
-      "away": "222"
+      "home": "381",
+      "away": "223"
     },
     {
       "label": "Shots Off Target",
@@ -139,7 +149,7 @@
     {
       "label": "Total Passes",
       "home": "458",
-      "away": "301"
+      "away": "302"
     },
     {
       "label": "Goalkeeper Saves",
@@ -154,7 +164,7 @@
     {
       "label": "Clearances",
       "home": "5",
-      "away": "21"
+      "away": "23"
     },
     {
       "label": "Was Fouled",
