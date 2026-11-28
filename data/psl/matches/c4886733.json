@@ -2,7 +2,7 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "77'",
+  "minute": "79'",
   "home_score": 2,
   "away_score": 1,
   "events": [
@@ -46,13 +46,13 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "61%",
-      "away": "39%"
+      "home": "62%",
+      "away": "38%"
     },
     {
       "label": "Attacks",
       "home": "81",
-      "away": "63"
+      "away": "64"
     },
     {
       "label": "Corners",
@@ -91,7 +91,7 @@
     },
     {
       "label": "Total Shots",
-      "home": "15",
+      "home": "16",
       "away": "5"
     },
     {
@@ -106,7 +106,7 @@
     },
     {
       "label": "Passes Completed",
-      "home": "375",
+      "home": "377",
       "away": "211"
     },
     {
@@ -116,7 +116,7 @@
     },
     {
       "label": "Shots Blocked",
-      "home": "3",
+      "home": "4",
       "away": "0"
     },
     {
@@ -126,8 +126,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "447",
-      "away": "286"
+      "home": "450",
+      "away": "287"
     },
     {
       "label": "Goalkeeper Saves",
@@ -142,7 +142,7 @@
     {
       "label": "Clearances",
       "home": "4",
-      "away": "20"
+      "away": "21"
     },
     {
       "label": "Was Fouled",
@@ -354,6 +354,11 @@
           "pos": "Attacker"
         },
         {
+          "no": 9,
+          "name": "Tashreeq Morris",
+          "pos": "Attacker"
+        },
+        {
           "no": 33,
           "name": "Fredrick Asare",
           "pos": "Goalkeeper"
@@ -376,11 +381,6 @@
         {
           "no": 11,
           "name": "Saziso Magawana",
-          "pos": "Attacker"
-        },
-        {
-          "no": 9,
-          "name": "Tashreeq Morris",
           "pos": "Attacker"
         },
         {
