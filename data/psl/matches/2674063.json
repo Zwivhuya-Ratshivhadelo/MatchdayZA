@@ -3,12 +3,22 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Mamelodi Sundowns",
-  "updated": "2026-11-28T19:23:56+02:00",
+  "updated": "2026-11-28T19:26:02+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "56'",
+  "minute": "58'",
   "events": [
+    {
+      "minute": "58'",
+      "type": "goal",
+      "player": "Iqraam Rayners",
+      "team": "Mamelodi Sundowns",
+      "score": [
+        0,
+        2
+      ]
+    },
     {
       "minute": "45'",
       "type": "second_half"
@@ -50,12 +60,12 @@
     {
       "label": "Shots",
       "home": "7",
-      "away": "13"
+      "away": "15"
     },
     {
       "label": "Shots on target",
       "home": "3",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Corners",
