@@ -2,7 +2,7 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "41'",
+  "minute": "43'",
   "home_score": 1,
   "away_score": 0,
   "events": [
@@ -26,13 +26,13 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "59%",
-      "away": "41%"
+      "home": "60%",
+      "away": "40%"
     },
     {
       "label": "Attacks",
-      "home": "49",
-      "away": "36"
+      "home": "50",
+      "away": "39"
     },
     {
       "label": "Corners",
@@ -41,7 +41,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "7",
+      "home": "8",
       "away": "2"
     },
     {
@@ -52,11 +52,11 @@
     {
       "label": "Throw-Ins",
       "home": "14",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Goal Kicks",
-      "home": "1",
+      "home": "2",
       "away": "4"
     },
     {
@@ -72,7 +72,7 @@
     {
       "label": "Total Shots",
       "home": "8",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Shots On Target",
@@ -86,13 +86,13 @@
     },
     {
       "label": "Passes Completed",
-      "home": "211",
-      "away": "134"
+      "home": "228",
+      "away": "141"
     },
     {
       "label": "Shots Off Target",
       "home": "3",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Shots Blocked",
@@ -106,8 +106,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "250",
-      "away": "175"
+      "home": "269",
+      "away": "182"
     },
     {
       "label": "Goalkeeper Saves",
@@ -116,7 +116,7 @@
     },
     {
       "label": "Tackles Won",
-      "home": "3/3 (100%)",
+      "home": "4/4 (100%)",
       "away": "9/14 (64%)"
     },
     {
@@ -126,7 +126,7 @@
     },
     {
       "label": "Was Fouled",
-      "home": "7",
+      "home": "8",
       "away": "2"
     },
     {
@@ -137,7 +137,7 @@
     {
       "label": "Fouls",
       "home": "3",
-      "away": "7"
+      "away": "8"
     }
   ],
   "lineups": [
@@ -180,23 +180,23 @@
           "pos": "Midfielder"
         },
         {
-          "no": 14,
-          "name": "Allan Okello",
-          "pos": "Midfielder"
-        },
-        {
           "no": 11,
           "name": "Ahmed Hammoudan",
           "pos": "Attacker"
         },
         {
-          "no": 30,
-          "name": "Jephte Kitambala",
-          "pos": "Attacker"
+          "no": 14,
+          "name": "Allan Okello",
+          "pos": "Midfielder"
         },
         {
           "no": 7,
           "name": "Youssef El Fahli",
+          "pos": "Attacker"
+        },
+        {
+          "no": 30,
+          "name": "Jephte Kitambala",
           "pos": "Attacker"
         }
       ],
