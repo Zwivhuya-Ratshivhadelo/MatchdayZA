@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Mamelodi Sundowns",
-  "updated": "2026-11-28T19:26:02+02:00",
+  "updated": "2026-11-28T19:28:09+02:00",
   "home_score": 0,
-  "away_score": 1,
+  "away_score": 2,
   "status": "LIVE",
-  "minute": "58'",
+  "minute": "60'",
   "events": [
+    {
+      "minute": "60'",
+      "type": "yellow",
+      "player": "Ntsako Makhubela",
+      "team": "Kruger United"
+    },
     {
       "minute": "58'",
       "type": "goal",
@@ -79,12 +85,12 @@
     },
     {
       "label": "Fouls",
-      "home": "9",
+      "home": "10",
       "away": "6"
     },
     {
       "label": "Yellow Cards",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
