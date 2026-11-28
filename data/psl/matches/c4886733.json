@@ -2,20 +2,20 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "5'",
+  "minute": "7'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
   "stats": [
     {
       "label": "Possession",
-      "home": "68%",
-      "away": "32%"
+      "home": "65%",
+      "away": "35%"
     },
     {
       "label": "Attacks",
-      "home": "0",
-      "away": "2"
+      "home": "2",
+      "away": "4"
     },
     {
       "label": "Corners",
@@ -24,8 +24,8 @@
     },
     {
       "label": "Free Kicks",
-      "home": "1",
-      "away": "1"
+      "home": "2",
+      "away": "2"
     },
     {
       "label": "Offsides",
@@ -34,8 +34,8 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "0",
-      "away": "0"
+      "home": "1",
+      "away": "1"
     },
     {
       "label": "Goal Kicks",
@@ -54,7 +54,7 @@
     },
     {
       "label": "Total Shots",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
@@ -69,12 +69,12 @@
     },
     {
       "label": "Passes Completed",
-      "home": "15",
-      "away": "5"
+      "home": "26",
+      "away": "9"
     },
     {
       "label": "Shots Off Target",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
@@ -89,8 +89,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "17",
-      "away": "9"
+      "home": "30",
+      "away": "17"
     },
     {
       "label": "Goalkeeper Saves",
@@ -100,12 +100,17 @@
     {
       "label": "Tackles Won",
       "home": "0/0",
-      "away": "1/2 (50%)"
+      "away": "2/3 (67%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "1",
+      "away": "1"
     },
     {
       "label": "Was Fouled",
-      "home": "1",
-      "away": "1"
+      "home": "2",
+      "away": "2"
     },
     {
       "label": "Was Dribbled Past",
@@ -115,7 +120,7 @@
     {
       "label": "Fouls",
       "home": "2",
-      "away": "1"
+      "away": "2"
     }
   ],
   "lineups": [
@@ -128,9 +133,9 @@
           "pos": "Goalkeeper"
         },
         {
-          "no": 3,
-          "name": "Anas Bach",
-          "pos": "Midfielder"
+          "no": 2,
+          "name": "Tó Carneiro",
+          "pos": "Defender"
         },
         {
           "no": 4,
@@ -158,9 +163,9 @@
           "pos": "Midfielder"
         },
         {
-          "no": 2,
-          "name": "Tó Carneiro",
-          "pos": "Defender"
+          "no": 3,
+          "name": "Anas Bach",
+          "pos": "Midfielder"
         },
         {
           "no": 11,
