@@ -2,7 +2,7 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "21'",
+  "minute": "23'",
   "home_score": 1,
   "away_score": 0,
   "events": [
@@ -20,13 +20,13 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "63%",
-      "away": "37%"
+      "home": "60%",
+      "away": "40%"
     },
     {
       "label": "Attacks",
-      "home": "19",
-      "away": "12"
+      "home": "20",
+      "away": "15"
     },
     {
       "label": "Corners",
@@ -45,13 +45,13 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "6",
+      "home": "7",
       "away": "1"
     },
     {
       "label": "Goal Kicks",
       "home": "0",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Yellow Cards",
@@ -65,12 +65,12 @@
     },
     {
       "label": "Total Shots",
-      "home": "5",
+      "home": "6",
       "away": "0"
     },
     {
       "label": "Shots On Target",
-      "home": "2",
+      "home": "3",
       "away": "0"
     },
     {
@@ -80,8 +80,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "88",
-      "away": "43"
+      "home": "104",
+      "away": "56"
     },
     {
       "label": "Shots Off Target",
@@ -100,13 +100,13 @@
     },
     {
       "label": "Total Passes",
-      "home": "106",
-      "away": "64"
+      "home": "125",
+      "away": "83"
     },
     {
       "label": "Goalkeeper Saves",
       "home": "0",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Tackles Won",
@@ -115,7 +115,7 @@
     },
     {
       "label": "Clearances",
-      "home": "1",
+      "home": "2",
       "away": "4"
     },
     {
