@@ -2,7 +2,7 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "65'",
+  "minute": "67'",
   "home_score": 2,
   "away_score": 1,
   "events": [
@@ -56,7 +56,7 @@
     },
     {
       "label": "Corners",
-      "home": "6",
+      "home": "7",
       "away": "0"
     },
     {
@@ -91,12 +91,12 @@
     },
     {
       "label": "Total Shots",
-      "home": "13",
+      "home": "14",
       "away": "5"
     },
     {
       "label": "Shots On Target",
-      "home": "5",
+      "home": "6",
       "away": "3"
     },
     {
