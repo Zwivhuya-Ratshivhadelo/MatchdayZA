@@ -4,10 +4,20 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-11-28T17:52:10+02:00",
+  "updated": "2026-11-28T23:00:26+02:00",
   "log": [
     {
       "pos": 1,
+      "team": "Lerumo Lions",
+      "club": "Lerumo_Lions",
+      "p": 12,
+      "w": 8,
+      "d": 2,
+      "l": 2,
+      "pts": 26
+    },
+    {
+      "pos": 2,
       "team": "Real Native FC",
       "club": "Real_Native_FC",
       "p": 12,
@@ -17,73 +27,63 @@
       "pts": 26
     },
     {
-      "pos": 2,
-      "team": "Lerumo Lions",
-      "club": "Lerumo_Lions",
-      "p": 11,
+      "pos": 3,
+      "team": "Hope FC",
+      "club": "Hope_FC",
+      "p": 12,
       "w": 7,
       "d": 2,
-      "l": 2,
+      "l": 3,
       "pts": 23
-    },
-    {
-      "pos": 3,
-      "team": "Magesi FC",
-      "club": "Magesi_FC",
-      "p": 11,
-      "w": 6,
-      "d": 3,
-      "l": 2,
-      "pts": 21
     },
     {
       "pos": 4,
       "team": "Cape Town City FC",
       "club": "Cape_Town_City_FC",
-      "p": 11,
+      "p": 12,
       "w": 6,
-      "d": 3,
+      "d": 4,
       "l": 2,
-      "pts": 21
+      "pts": 22
     },
     {
       "pos": 5,
-      "team": "Hope FC",
-      "club": "Hope_FC",
-      "p": 11,
+      "team": "Highbury",
+      "club": "Highbury",
+      "p": 12,
       "w": 6,
-      "d": 2,
+      "d": 3,
       "l": 3,
-      "pts": 20
+      "pts": 21
     },
     {
       "pos": 6,
-      "team": "Upington City",
-      "club": "Upington_City",
-      "p": 11,
-      "w": 5,
-      "d": 4,
-      "l": 2,
-      "pts": 19
+      "team": "Magesi FC",
+      "club": "Magesi_FC",
+      "p": 12,
+      "w": 6,
+      "d": 3,
+      "l": 3,
+      "pts": 21
     },
     {
       "pos": 7,
-      "team": "Highbury",
-      "club": "Highbury",
-      "p": 11,
+      "team": "Upington City",
+      "club": "Upington_City",
+      "p": 12,
       "w": 5,
-      "d": 3,
+      "d": 4,
       "l": 3,
-      "pts": 18
+      "pts": 19
     },
     {
       "pos": 8,
       "team": "Hungry Lions",
       "club": "Hungry_Lions",
-      "p": 11,
+      "p": 12,
       "w": 4,
       "d": 5,
-      "l": 2,
+      "l": 3,
       "pts": 17
     },
     {
@@ -108,6 +108,16 @@
     },
     {
       "pos": 11,
+      "team": "Venda Football Club",
+      "club": "Venda_Football_Club",
+      "p": 12,
+      "w": 2,
+      "d": 4,
+      "l": 6,
+      "pts": 10
+    },
+    {
+      "pos": 12,
       "team": "Midlands Wanderers",
       "club": "Midlands_Wanderers",
       "p": 12,
@@ -117,27 +127,27 @@
       "pts": 10
     },
     {
-      "pos": 12,
-      "team": "Leicesterford City FC",
-      "club": "Leicesterford_City_FC",
-      "p": 11,
+      "pos": 13,
+      "team": "The Bees",
+      "club": "The_Bees",
+      "p": 12,
       "w": 3,
       "d": 1,
-      "l": 7,
+      "l": 8,
       "pts": 10
     },
     {
-      "pos": 13,
-      "team": "Venda Football Club",
-      "club": "Venda_Football_Club",
-      "p": 11,
-      "w": 2,
-      "d": 3,
-      "l": 6,
-      "pts": 9
+      "pos": 14,
+      "team": "Leicesterford City FC",
+      "club": "Leicesterford_City_FC",
+      "p": 12,
+      "w": 3,
+      "d": 1,
+      "l": 8,
+      "pts": 10
     },
     {
-      "pos": 14,
+      "pos": 15,
       "team": "University of Pretoria",
       "club": "University_of_Pretoria",
       "p": 12,
@@ -147,7 +157,7 @@
       "pts": 9
     },
     {
-      "pos": 15,
+      "pos": 16,
       "team": "Orbit College FC",
       "club": "Orbit_College_FC",
       "p": 12,
@@ -155,16 +165,6 @@
       "d": 5,
       "l": 6,
       "pts": 8
-    },
-    {
-      "pos": 16,
-      "team": "The Bees",
-      "club": "The_Bees",
-      "p": 11,
-      "w": 2,
-      "d": 1,
-      "l": 8,
-      "pts": 7
     }
   ],
   "results": [
@@ -1043,17 +1043,6 @@
       "status": "FT"
     },
     {
-      "home": "Real Native FC",
-      "away": "University of Pretoria",
-      "date": "2026-11-27",
-      "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
-      "home_score": 3,
-      "away_score": 1,
-      "status": "FT",
-      "match_id": "2682158",
-      "url": "https://www.psl.co.za/matchcentre/detail/2682158-real-native-fc-vs-university-of-preto"
-    },
-    {
       "home": "Gomora United",
       "away": "Midlands Wanderers",
       "date": "2026-11-27",
@@ -1065,62 +1054,69 @@
       "status": "FT"
     },
     {
-      "home": "Magesi FC",
-      "away": "Lerumo Lions",
-      "date": "2026-11-28T15:30:00+02:00",
-      "venue": "Seshego Stadium, Polokwane",
-      "match_id": "3019597",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019597",
-      "home_score": 1,
-      "away_score": 4,
-      "status": "FT",
-      "minute": "90+4'",
-      "latest": "74' Goal, Lerumo Lions"
-    },
-    {
-      "home": "Cape Town City FC",
-      "away": "Venda Football Club",
-      "date": "2026-11-28T15:30:00+02:00",
-      "venue": "Athlone Stadium, Cape Town",
-      "match_id": "3019768",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019768",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "FT",
-      "minute": "90+11'"
-    },
-    {
-      "home": "Hungry Lions",
-      "away": "Highbury",
-      "date": "2026-11-28T15:30:00+02:00",
-      "venue": "Mxolisi Dicky Jacobs Stadium, Upington",
-      "match_id": "3019739",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019739",
-      "home_score": 1,
-      "away_score": 3,
-      "status": "FT",
-      "minute": "90'"
-    },
-    {
-      "home": "The Bees",
-      "away": "Upington City",
-      "date": "2026-11-28T15:30:00+02:00",
-      "venue": "KaNyamazane Stadium, Nelspruit",
-      "match_id": "3019707",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019707",
-      "home_score": 1,
-      "away_score": 0,
+      "home": "Real Native FC",
+      "away": "University of Pretoria",
+      "date": "2026-11-27",
+      "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
+      "match_id": "2682158",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682158-real-native-fc-vs-university-of-preto",
+      "home_score": 3,
+      "away_score": 1,
       "status": "FT"
     },
     {
       "home": "Leicesterford City FC",
       "away": "Hope FC",
-      "date": "2026-11-28T15:30:00+02:00",
+      "date": "2026-11-28",
       "venue": "Global Stadium, Lebowakgomo",
       "match_id": "2682163",
       "url": "https://www.psl.co.za/matchcentre/detail/2682163-leicesterford-city-fc-vs-hope-fc",
       "home_score": 1,
       "away_score": 3,
+      "status": "FT"
+    },
+    {
+      "home": "Magesi FC",
+      "away": "Lerumo Lions",
+      "date": "2026-11-28",
+      "venue": "Seshego Stadium, Polokwane",
+      "match_id": "2682164",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682164-magesi-fc-vs-lerumo-lions",
+      "home_score": 1,
+      "away_score": 4,
+      "status": "FT"
+    },
+    {
+      "home": "Cape Town City FC",
+      "away": "Venda Football Club",
+      "date": "2026-11-28",
+      "venue": "Athlone Stadium, Cape Town",
+      "match_id": "2682161",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682161-cape-town-city-fc-vs-venda-football-c",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Hungry Lions",
+      "away": "Highbury",
+      "date": "2026-11-28",
+      "venue": "Mxolisi Dicky Jacobs Stadium, Upington",
+      "match_id": "2682162",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682162-hungry-lions-vs-highbury",
+      "home_score": 1,
+      "away_score": 3,
+      "status": "FT"
+    },
+    {
+      "home": "The Bees",
+      "away": "Upington City",
+      "date": "2026-11-28",
+      "venue": "KaNyamazane Stadium, Nelspruit",
+      "match_id": "2682165",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682165-the-bees-vs-upington-city",
+      "home_score": 1,
+      "away_score": 0,
       "status": "FT"
     }
   ],
@@ -1128,13 +1124,43 @@
     {
       "home": "Lerumo Lions",
       "away": "Gomora United",
-      "date": "2026-12-04T15:30:00+02:00"
+      "date": "2026-12-04T15:30:00+02:00",
+      "venue": "Dobsonville Stadium, Soweto, Johannesburg",
+      "status": "NS"
     },
     {
       "home": "Highbury",
       "away": "Venda Football Club",
       "date": "2026-12-04T15:30:00+02:00",
       "venue": "Nelson Mandela University Stadium, Port Elizabeth",
+      "status": "NS"
+    },
+    {
+      "home": "Real Native FC",
+      "away": "Orbit College FC",
+      "date": "2026-12-04T15:30:00+02:00",
+      "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
+      "status": "NS"
+    },
+    {
+      "home": "Hope FC",
+      "away": "Upington City",
+      "date": "2026-12-05T15:30:00+02:00",
+      "venue": "Athlone Stadium, Cape Town",
+      "status": "NS"
+    },
+    {
+      "home": "Leicesterford City FC",
+      "away": "The Bees",
+      "date": "2026-12-05T15:30:00+02:00",
+      "venue": "Dobsonville Stadium, Soweto, Johannesburg",
+      "status": "NS"
+    },
+    {
+      "home": "Midlands Wanderers",
+      "away": "Cape Town City FC",
+      "date": "2026-12-05T15:30:00+02:00",
+      "venue": "Harry Gwala Stadium, Pietermaritzburg",
       "status": "NS"
     }
   ],

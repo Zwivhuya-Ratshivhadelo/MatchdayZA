@@ -4,10 +4,20 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-11-28T20:00:49+02:00",
+  "updated": "2026-11-28T23:00:22+02:00",
   "log": [
     {
       "pos": 1,
+      "team": "Mamelodi Sundowns",
+      "club": "Mamelodi_Sundowns",
+      "p": 11,
+      "w": 9,
+      "d": 2,
+      "l": 0,
+      "pts": 29
+    },
+    {
+      "pos": 2,
       "team": "Orlando Pirates",
       "club": "Orlando_Pirates",
       "p": 10,
@@ -15,16 +25,6 @@
       "d": 1,
       "l": 0,
       "pts": 28
-    },
-    {
-      "pos": 2,
-      "team": "Mamelodi Sundowns",
-      "club": "Mamelodi_Sundowns",
-      "p": 10,
-      "w": 8,
-      "d": 2,
-      "l": 0,
-      "pts": 26
     },
     {
       "pos": 3,
@@ -50,10 +50,10 @@
       "pos": 5,
       "team": "Kaizer Chiefs",
       "club": "Kaizer_Chiefs",
-      "p": 9,
+      "p": 10,
       "w": 3,
       "d": 5,
-      "l": 1,
+      "l": 2,
       "pts": 14
     },
     {
@@ -68,6 +68,16 @@
     },
     {
       "pos": 7,
+      "team": "Chippa United",
+      "club": "Chippa_United",
+      "p": 10,
+      "w": 3,
+      "d": 5,
+      "l": 2,
+      "pts": 14
+    },
+    {
+      "pos": 8,
       "team": "Stellenbosch FC",
       "club": "Stellenbosch_FC",
       "p": 10,
@@ -75,16 +85,6 @@
       "d": 4,
       "l": 3,
       "pts": 13
-    },
-    {
-      "pos": 8,
-      "team": "Chippa United",
-      "club": "Chippa_United",
-      "p": 9,
-      "w": 2,
-      "d": 5,
-      "l": 2,
-      "pts": 11
     },
     {
       "pos": 9,
@@ -100,10 +100,10 @@
       "pos": 10,
       "team": "Kruger United",
       "club": "Kruger_United",
-      "p": 9,
+      "p": 10,
       "w": 3,
       "d": 1,
-      "l": 5,
+      "l": 6,
       "pts": 10
     },
     {
@@ -1059,7 +1059,7 @@
     {
       "home": "Chippa United",
       "away": "Kaizer Chiefs",
-      "date": "2026-11-28T15:30:00+02:00",
+      "date": "2026-11-28",
       "venue": "Nelson Mandela Bay Stadium, Gqeberha",
       "match_id": "2674061",
       "url": "https://www.psl.co.za/matchcentre/detail/2674061-chippa-united-vs-kaizer-chiefs",
@@ -1068,6 +1068,19 @@
       "status": "FT",
       "minute": "90+3'",
       "latest": "90+4' Full time"
+    },
+    {
+      "home": "Kruger United",
+      "away": "Mamelodi Sundowns",
+      "date": "2026-11-28",
+      "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
+      "match_id": "2674063",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674063-kruger-united-vs-mamelodi-sundowns",
+      "latest": "90+4' Full time",
+      "home_score": 1,
+      "away_score": 5,
+      "status": "FT",
+      "minute": "90+2'"
     },
     {
       "home": "AmaZulu FC",
@@ -1093,19 +1106,6 @@
       "home_score": 2,
       "away_score": 0,
       "status": "FT"
-    },
-    {
-      "home": "Kruger United",
-      "away": "Mamelodi Sundowns",
-      "date": "2026-11-28T18:00:00+02:00",
-      "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
-      "match_id": "2674063",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674063-kruger-united-vs-mamelodi-sundowns",
-      "latest": "90+4' Full time",
-      "home_score": 1,
-      "away_score": 5,
-      "status": "FT",
-      "minute": "90+2'"
     }
   ],
   "fixtures": [

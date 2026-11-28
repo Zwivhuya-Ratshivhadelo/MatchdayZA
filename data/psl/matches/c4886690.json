@@ -1,0 +1,493 @@
+{
+  "home": "Young Africans",
+  "away": "MC Alger",
+  "status": "FT",
+  "minute": null,
+  "home_score": 0,
+  "away_score": 1,
+  "events": [
+    {
+      "minute": "90'",
+      "type": "goal",
+      "team": "MC Alger",
+      "player": "Soufiane Bayazid",
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "minute": "55'",
+      "type": "yellow",
+      "team": "MC Alger",
+      "player": "Oussama Benhaoua"
+    },
+    {
+      "minute": "32'",
+      "type": "yellow",
+      "team": "MC Alger",
+      "player": "Mohamed Réda Halaïmia"
+    },
+    {
+      "minute": "25'",
+      "type": "yellow",
+      "team": "Young Africans",
+      "player": "Mudathir Yahya"
+    },
+    {
+      "minute": "14'",
+      "type": "yellow",
+      "team": "Young Africans",
+      "player": "Stephane Aziz Ki"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "64%",
+      "away": "36%"
+    },
+    {
+      "label": "Attacks",
+      "home": "79",
+      "away": "65"
+    },
+    {
+      "label": "Corners",
+      "home": "10",
+      "away": "5"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "15",
+      "away": "6"
+    },
+    {
+      "label": "Offsides",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "20",
+      "away": "14"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "7",
+      "away": "6"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "2",
+      "away": "2"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Expected Goals",
+      "home": "1.11",
+      "away": "0.73"
+    },
+    {
+      "label": "Total Shots",
+      "home": "15",
+      "away": "13"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "9",
+      "away": "4"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "425",
+      "away": "209"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "3",
+      "away": "5"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "3",
+      "away": "4"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Expected Goals On Target",
+      "home": "1.54",
+      "away": "1.21"
+    },
+    {
+      "label": "Shots Inside The Box",
+      "home": "8",
+      "away": "8"
+    },
+    {
+      "label": "Total Passes",
+      "home": "494",
+      "away": "284"
+    },
+    {
+      "label": "Shots Outside The Box",
+      "home": "7",
+      "away": "5"
+    },
+    {
+      "label": "Big Chances Missed",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Expected Assists",
+      "home": "1.28",
+      "away": "0.75"
+    },
+    {
+      "label": "Crosses Completed",
+      "home": "7/27 (26%)",
+      "away": "5/8 (62%)"
+    },
+    {
+      "label": "Passes Own Half",
+      "home": "250",
+      "away": "136"
+    },
+    {
+      "label": "Passes Opposition Half",
+      "home": "271",
+      "away": "156"
+    },
+    {
+      "label": "Long Passes Completed",
+      "home": "24/45 (53%)",
+      "away": "24/58 (41%)"
+    },
+    {
+      "label": "Key Passes",
+      "home": "9",
+      "away": "10"
+    },
+    {
+      "label": "Passes Into Final Third",
+      "home": "70",
+      "away": "41"
+    },
+    {
+      "label": "Backward Passes",
+      "home": "88",
+      "away": "50"
+    },
+    {
+      "label": "Interceptions",
+      "home": "5",
+      "away": "14"
+    },
+    {
+      "label": "Expected Goals Conceded",
+      "home": "0.73",
+      "away": "1.11"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "3",
+      "away": "9"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "9/12 (75%)",
+      "away": "12/18 (67%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "11",
+      "away": "39"
+    },
+    {
+      "label": "Duels Won",
+      "home": "47",
+      "away": "41"
+    },
+    {
+      "label": "Aerial Duels Won",
+      "home": "12/28 (43%)",
+      "away": "16/28 (57%)"
+    },
+    {
+      "label": "Ground Duels Won",
+      "home": "35/60 (58%)",
+      "away": "25/60 (42%)"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "15",
+      "away": "6"
+    },
+    {
+      "label": "Successful Dribbles",
+      "home": "8/13 (62%)",
+      "away": "1/5 (20%)"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "5",
+      "away": "4"
+    },
+    {
+      "label": "Final Third Possession Won",
+      "home": "3",
+      "away": "3"
+    },
+    {
+      "label": "Possession Lost",
+      "home": "131",
+      "away": "104"
+    },
+    {
+      "label": "Fouls",
+      "home": "6",
+      "away": "15"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Young Africans",
+      "starting": [
+        {
+          "no": 39,
+          "name": "Djigui Diarra",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 23,
+          "name": "Chadrack Boka",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Ibrahim Hamad",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Dickson Job",
+          "pos": "Defender"
+        },
+        {
+          "no": 21,
+          "name": "Kouassi Yao",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Clement Mzize",
+          "pos": "Attacker"
+        },
+        {
+          "no": 27,
+          "name": "Mudathir Yahya",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 38,
+          "name": "Duke Abuya",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 22,
+          "name": "Albert Kangwanda",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Stephane Aziz Ki",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 13,
+          "name": "Peter Shalulile",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 36,
+          "name": "Ibrahim Kazimoto",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Mohamed Hussein",
+          "pos": "Defender"
+        },
+        {
+          "no": 11,
+          "name": "Housseine Zakouani",
+          "pos": "Attacker"
+        },
+        {
+          "no": 30,
+          "name": "Selemani Mwalimu",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Cheikh Touré",
+          "pos": "Attacker"
+        },
+        {
+          "no": 16,
+          "name": "Abuutwalib Mshary",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 3,
+          "name": "Bakari Mwamnyeto",
+          "pos": "Defender"
+        },
+        {
+          "no": 18,
+          "name": "Salum Abubakar",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 29,
+          "name": "Edson Erick Mwijage",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Fadlu Davids",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "MC Alger",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Abdellatif Ramdane",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 3,
+          "name": "Marwane Khelif",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Ayoub Abdellaoui",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Ayoub Ghezala",
+          "pos": "Defender"
+        },
+        {
+          "no": 20,
+          "name": "Mohamed Réda Halaïmia",
+          "pos": "Defender"
+        },
+        {
+          "no": 12,
+          "name": "Mohamed Zougrana",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Mohamed Benkhemassa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 28,
+          "name": "Oussama Benhaoua",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Zinedine Ferhat",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Mohamed Saliou Bangoura",
+          "pos": "Attacker"
+        },
+        {
+          "no": 24,
+          "name": "Zakaria Naidji",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 27,
+          "name": "Abdelkader Menezla",
+          "pos": "Defender"
+        },
+        {
+          "no": 21,
+          "name": "Mohamed Islam Abdelkader",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 15,
+          "name": "Mehdi Boucherit",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Soufiane Bayazid",
+          "pos": "Attacker"
+        },
+        {
+          "no": 16,
+          "name": "Yassine Gourari Tebaa",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Yakoub Gassi",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Merouane Mehdaoui",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Chahreddine Boukholda",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Ali Al-Azaizeh",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Karim Delhoum",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Amaan Stadium"
+}

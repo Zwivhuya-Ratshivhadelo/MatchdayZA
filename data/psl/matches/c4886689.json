@@ -1,0 +1,520 @@
+{
+  "home": "RSB Berkane",
+  "away": "Colombe",
+  "status": "FT",
+  "minute": null,
+  "home_score": 4,
+  "away_score": 1,
+  "events": [
+    {
+      "minute": "77'",
+      "type": "goal",
+      "team": "RSB Berkane",
+      "player": "Oussama Lamlioui",
+      "score": [
+        5,
+        0
+      ]
+    },
+    {
+      "minute": "75'",
+      "type": "goal",
+      "team": "RSB Berkane",
+      "player": "Oussama Lamlioui",
+      "score": [
+        4,
+        0
+      ]
+    },
+    {
+      "minute": "71'",
+      "type": "goal",
+      "team": "RSB Berkane",
+      "player": "Hamza Raji",
+      "score": [
+        3,
+        0
+      ]
+    },
+    {
+      "minute": "65'",
+      "type": "own_goal",
+      "team": "Colombe",
+      "player": "Munir El Kajoui",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "minute": "22'",
+      "type": "yellow",
+      "team": "Colombe",
+      "player": "Randy Ntuwe"
+    },
+    {
+      "minute": "20'",
+      "type": "goal",
+      "team": "RSB Berkane",
+      "player": "Oussama Lamlioui",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "59%",
+      "away": "41%"
+    },
+    {
+      "label": "Attacks",
+      "home": "86",
+      "away": "77"
+    },
+    {
+      "label": "Corners",
+      "home": "3",
+      "away": "3"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "16",
+      "away": "7"
+    },
+    {
+      "label": "Offsides",
+      "home": "6",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "14",
+      "away": "13"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "7",
+      "away": "5"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Expected Goals",
+      "home": "2.93",
+      "away": "0.18"
+    },
+    {
+      "label": "Total Shots",
+      "home": "12",
+      "away": "7"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "7",
+      "away": "1"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "6",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "429",
+      "away": "271"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "4",
+      "away": "4"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Expected Goals On Target",
+      "home": "3.57",
+      "away": "0.03"
+    },
+    {
+      "label": "Shots Inside The Box",
+      "home": "8",
+      "away": "2"
+    },
+    {
+      "label": "Total Passes",
+      "home": "517",
+      "away": "360"
+    },
+    {
+      "label": "Shots Outside The Box",
+      "home": "4",
+      "away": "5"
+    },
+    {
+      "label": "Big Chances Missed",
+      "home": "3",
+      "away": "0"
+    },
+    {
+      "label": "Expected Assists",
+      "home": "1.24",
+      "away": "0.1"
+    },
+    {
+      "label": "Crosses Completed",
+      "home": "6/15 (40%)",
+      "away": "1/14 (7%)"
+    },
+    {
+      "label": "Passes Own Half",
+      "home": "321",
+      "away": "200"
+    },
+    {
+      "label": "Passes Opposition Half",
+      "home": "211",
+      "away": "174"
+    },
+    {
+      "label": "Long Passes Completed",
+      "home": "35/61 (57%)",
+      "away": "17/62 (27%)"
+    },
+    {
+      "label": "Key Passes",
+      "home": "8",
+      "away": "3"
+    },
+    {
+      "label": "Passes Into Final Third",
+      "home": "63",
+      "away": "34"
+    },
+    {
+      "label": "Backward Passes",
+      "home": "80",
+      "away": "51"
+    },
+    {
+      "label": "Interceptions",
+      "home": "10",
+      "away": "11"
+    },
+    {
+      "label": "Expected Goals Conceded",
+      "home": "0.18",
+      "away": "2.93"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "1",
+      "away": "3"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "9/14 (64%)",
+      "away": "7/10 (70%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "9",
+      "away": "10"
+    },
+    {
+      "label": "Duels Won",
+      "home": "48",
+      "away": "32"
+    },
+    {
+      "label": "Aerial Duels Won",
+      "home": "12/22 (55%)",
+      "away": "10/22 (45%)"
+    },
+    {
+      "label": "Ground Duels Won",
+      "home": "36/58 (62%)",
+      "away": "22/57 (39%)"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "16",
+      "away": "7"
+    },
+    {
+      "label": "Successful Dribbles",
+      "home": "6/10 (60%)",
+      "away": "5/9 (56%)"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "4",
+      "away": "4"
+    },
+    {
+      "label": "Final Third Possession Won",
+      "home": "3",
+      "away": "3"
+    },
+    {
+      "label": "Possession Lost",
+      "home": "131",
+      "away": "134"
+    },
+    {
+      "label": "Fouls",
+      "home": "7",
+      "away": "17"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "RSB Berkane",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Munir El Kajoui",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Jamal Harkass",
+          "pos": "Defender"
+        },
+        {
+          "no": 27,
+          "name": "Ismaël Kandouss",
+          "pos": "Defender"
+        },
+        {
+          "no": 20,
+          "name": "Haytam Manout",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Hamza El Moussaoui",
+          "pos": "Defender"
+        },
+        {
+          "no": 10,
+          "name": "Ryan Mendes",
+          "pos": "Attacker"
+        },
+        {
+          "no": 15,
+          "name": "Abdelghafour Lamirat",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Yassine Labhiri",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Youssef Mehri",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Oussama Lamlioui",
+          "pos": "Attacker"
+        },
+        {
+          "no": 8,
+          "name": "Ayoub Khairi",
+          "pos": "Midfielder"
+        }
+      ],
+      "subs": [
+        {
+          "no": 6,
+          "name": "Youssef Ait Bennasser",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Omar El Manssouri",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "Mohamed Amine Essahel",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Youness El Kaabi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Hamza Raji",
+          "pos": "Attacker"
+        },
+        {
+          "no": 22,
+          "name": "Youssef El Motie",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 30,
+          "name": "Ilyass Mahsoub",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Adil Tahif",
+          "pos": "Defender"
+        },
+        {
+          "no": 32,
+          "name": "Mohamed Ouyahia",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 23,
+          "name": "Mounir Chouiar",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Bubista",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Colombe",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Edouard Sombang",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 12,
+          "name": "J. Fanga",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Y. Aloukou",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Marius Essapa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 22,
+          "name": "Akoh Anjeh",
+          "pos": "Attacker"
+        },
+        {
+          "no": 2,
+          "name": "Casimis Fokou",
+          "pos": "Defender"
+        },
+        {
+          "no": 18,
+          "name": "Randy Ntuwe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 19,
+          "name": "Arthur Yene",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Jean Hughes Enyango",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 35,
+          "name": "Steve Lima Bayebahe",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Adam Musah",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 5,
+          "name": "Marc Essono",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Dieudonné Alex Essono",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Aloys Meyomesse Etoungou",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Ngoumbe Abou Houbed",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 29,
+          "name": "Z. Ndzana",
+          "pos": "Attacker"
+        },
+        {
+          "no": 24,
+          "name": "Asaël Nadjibé Adjim",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 3,
+          "name": "Doyen Bello Zabo",
+          "pos": "Defender"
+        },
+        {
+          "no": 28,
+          "name": "Robert Atsiga",
+          "pos": "Defender"
+        },
+        {
+          "no": 31,
+          "name": "Njuma Ikose",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Richard Towa",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade Municipal de Berkane"
+}

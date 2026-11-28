@@ -1,0 +1,533 @@
+{
+  "home": "Esperance ST",
+  "away": "Wiliete SC",
+  "status": "FT",
+  "minute": null,
+  "home_score": 3,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "90'",
+      "type": "goal",
+      "team": "Esperance ST",
+      "player": "Chiheb Jebali",
+      "score": [
+        3,
+        0
+      ]
+    },
+    {
+      "minute": "79'",
+      "type": "yellow",
+      "team": "Wiliete SC",
+      "player": "Élber Binha"
+    },
+    {
+      "minute": "79'",
+      "type": "yellow",
+      "team": "Wiliete SC",
+      "player": "Júnior Goiano"
+    },
+    {
+      "minute": "38'",
+      "type": "goal",
+      "team": "Esperance ST",
+      "player": "Youcef Belaili",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "minute": "34'",
+      "type": "yellow",
+      "team": "Wiliete SC",
+      "player": "Janderson"
+    },
+    {
+      "minute": "28'",
+      "type": "yellow",
+      "team": "Esperance ST",
+      "player": "Adem Alilet"
+    },
+    {
+      "minute": "19'",
+      "type": "penalty_goal",
+      "team": "Esperance ST",
+      "player": "Lucas Ribeiro",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "50%",
+      "away": "50%"
+    },
+    {
+      "label": "Attacks",
+      "home": "79",
+      "away": "75"
+    },
+    {
+      "label": "Corners",
+      "home": "3",
+      "away": "4"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "15",
+      "away": "19"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "16",
+      "away": "13"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "5",
+      "away": "2"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "3"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Expected Goals",
+      "home": "1.66",
+      "away": "0.52"
+    },
+    {
+      "label": "Total Shots",
+      "home": "15",
+      "away": "8"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "10",
+      "away": "2"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Penalized Corners",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "332",
+      "away": "341"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "4",
+      "away": "5"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Expected Goals On Target",
+      "home": "2.3",
+      "away": "0.24"
+    },
+    {
+      "label": "Shots Inside The Box",
+      "home": "10",
+      "away": "5"
+    },
+    {
+      "label": "Total Passes",
+      "home": "395",
+      "away": "394"
+    },
+    {
+      "label": "Shots Outside The Box",
+      "home": "5",
+      "away": "3"
+    },
+    {
+      "label": "Big Chances Missed",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Expected Assists",
+      "home": "0.67",
+      "away": "0.54"
+    },
+    {
+      "label": "Crosses Completed",
+      "home": "1/6 (17%)",
+      "away": "4/9 (44%)"
+    },
+    {
+      "label": "Passes Own Half",
+      "home": "190",
+      "away": "190"
+    },
+    {
+      "label": "Passes Opposition Half",
+      "home": "211",
+      "away": "213"
+    },
+    {
+      "label": "Long Passes Completed",
+      "home": "20/39 (51%)",
+      "away": "17/44 (39%)"
+    },
+    {
+      "label": "Key Passes",
+      "home": "11",
+      "away": "8"
+    },
+    {
+      "label": "Passes Into Final Third",
+      "home": "84",
+      "away": "60"
+    },
+    {
+      "label": "Backward Passes",
+      "home": "52",
+      "away": "73"
+    },
+    {
+      "label": "Interceptions",
+      "home": "10",
+      "away": "10"
+    },
+    {
+      "label": "Expected Goals Conceded",
+      "home": "0.52",
+      "away": "1.66"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "2",
+      "away": "7"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "11/15 (73%)",
+      "away": "12/13 (92%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "7",
+      "away": "9"
+    },
+    {
+      "label": "Duels Won",
+      "home": "46",
+      "away": "41"
+    },
+    {
+      "label": "Aerial Duels Won",
+      "home": "6/10 (60%)",
+      "away": "4/10 (40%)"
+    },
+    {
+      "label": "Ground Duels Won",
+      "home": "40/77 (52%)",
+      "away": "37/77 (48%)"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "15",
+      "away": "19"
+    },
+    {
+      "label": "Successful Dribbles",
+      "home": "10/18 (56%)",
+      "away": "6/9 (67%)"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "8",
+      "away": "3"
+    },
+    {
+      "label": "Final Third Possession Won",
+      "home": "6",
+      "away": "5"
+    },
+    {
+      "label": "Possession Lost",
+      "home": "92",
+      "away": "100"
+    },
+    {
+      "label": "Fouls",
+      "home": "21",
+      "away": "15"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Esperance ST",
+      "starting": [
+        {
+          "no": 32,
+          "name": "Bechir Ben Said",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 28,
+          "name": "Adem Alilet",
+          "pos": "Defender"
+        },
+        {
+          "no": 10,
+          "name": "Lucas Ribeiro",
+          "pos": "Attacker"
+        },
+        {
+          "no": 13,
+          "name": "Mohamed Dräger",
+          "pos": "Defender"
+        },
+        {
+          "no": 21,
+          "name": "Abdramane Konaté",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Youcef Belaili",
+          "pos": "Attacker"
+        },
+        {
+          "no": 6,
+          "name": "Hamza Jelassi",
+          "pos": "Defender"
+        },
+        {
+          "no": 7,
+          "name": "Imad Faraj",
+          "pos": "Attacker"
+        },
+        {
+          "no": 20,
+          "name": "Hadj Mahmoud",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 16,
+          "name": "Jesús Castillo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Raed Chikhaoui",
+          "pos": "Defender"
+        }
+      ],
+      "subs": [
+        {
+          "no": 2,
+          "name": "Mohamed Ben Ali",
+          "pos": "Defender"
+        },
+        {
+          "no": 18,
+          "name": "Moez Ben Haj Ali",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Hamza Rafia",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 31,
+          "name": "Chiheb Jebali",
+          "pos": "Attacker"
+        },
+        {
+          "no": 19,
+          "name": "Achraf Jabri",
+          "pos": "Attacker"
+        },
+        {
+          "no": 1,
+          "name": "Amanallah Memmich",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 3,
+          "name": "Elies Araar Fernandez",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Khalil Guenichi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 24,
+          "name": "Youssef Becha",
+          "pos": "Midfielder"
+        },
+        {
+          "no": -1,
+          "name": "Maël Fernandez Monyebe",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Marouane Sahraoui",
+          "pos": "Defender"
+        },
+        {
+          "no": 22,
+          "name": "Florian Danho",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Pablo Franco Martín",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Wiliete SC",
+      "starting": [
+        {
+          "no": 31,
+          "name": "Élber Binha",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 17,
+          "name": "Giovani Chipopolo",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Wiwí",
+          "pos": "Defender"
+        },
+        {
+          "no": 27,
+          "name": "Júnior Goiano",
+          "pos": "Defender"
+        },
+        {
+          "no": 7,
+          "name": "Karanga",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "Mabululu",
+          "pos": "Attacker"
+        },
+        {
+          "no": 6,
+          "name": "Janderson",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Mindinho",
+          "pos": "Defender"
+        },
+        {
+          "no": 28,
+          "name": "Bito",
+          "pos": "Attacker"
+        },
+        {
+          "no": 14,
+          "name": "Buba Jammeh",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Gilberto",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 25,
+          "name": "Ningui",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Mule Chitongo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 35,
+          "name": "Valter Monteiro",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "João Julinho",
+          "pos": "Attacker"
+        },
+        {
+          "no": 1,
+          "name": "Nayan",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 26,
+          "name": "Nelo",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Carlos Balsa",
+          "pos": "Defender"
+        },
+        {
+          "no": 34,
+          "name": "César Cangué",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Bello Lukman",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Roberto Luiz Bianchi Pelliser",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade olympique Hammadi-Agrebi"
+}

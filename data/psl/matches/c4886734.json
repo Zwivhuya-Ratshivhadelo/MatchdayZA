@@ -1,0 +1,377 @@
+{
+  "home": "Raja Casablanca",
+  "away": "ASKO Kara",
+  "status": "FT",
+  "minute": null,
+  "home_score": 0,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "90'",
+      "type": "yellow",
+      "team": "ASKO Kara",
+      "player": "Taoufiki Zoulazi"
+    },
+    {
+      "minute": "65'",
+      "type": "yellow",
+      "team": "Raja Casablanca",
+      "player": "Mohamed Boulacsout"
+    },
+    {
+      "minute": "52'",
+      "type": "yellow",
+      "team": "Raja Casablanca",
+      "player": "Aymen Barkok"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "78%",
+      "away": "22%"
+    },
+    {
+      "label": "Attacks",
+      "home": "107",
+      "away": "62"
+    },
+    {
+      "label": "Corners",
+      "home": "13",
+      "away": "0"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "4",
+      "away": "12"
+    },
+    {
+      "label": "Offsides",
+      "home": "3",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "32",
+      "away": "15"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "2",
+      "away": "22"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "26",
+      "away": "3"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "5",
+      "away": "1"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "620",
+      "away": "135"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "12",
+      "away": "2"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "9",
+      "away": "0"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "688",
+      "away": "208"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "1",
+      "away": "5"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "8/15 (53%)",
+      "away": "10/13 (77%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "7",
+      "away": "54"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "4",
+      "away": "12"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "13",
+      "away": "6"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Raja Casablanca",
+      "starting": [
+        {
+          "no": 1,
+          "name": "El Mehdi Al Harrar",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 4,
+          "name": "Ismail Mokadem",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Bouchaib Arrassi",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Amine Khammas",
+          "pos": "Defender"
+        },
+        {
+          "no": 26,
+          "name": "Adam Ennaffati",
+          "pos": "Attacker"
+        },
+        {
+          "no": 6,
+          "name": "Aymen Barkok",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 30,
+          "name": "Michael Agbekpornu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Mohamed Boulacsout",
+          "pos": "Defender"
+        },
+        {
+          "no": 11,
+          "name": "Youness Dahmani",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Ismail Khafi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Mathias Oyewusi",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 17,
+          "name": "Ayoub El Amloud",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Othmane Chraibi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 15,
+          "name": "Azzedine Laftah",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Adel Bettaieb",
+          "pos": "Attacker"
+        },
+        {
+          "no": 32,
+          "name": "Yassine Zoubir",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 13,
+          "name": "Badr Benoun",
+          "pos": "Defender"
+        },
+        {
+          "no": 16,
+          "name": "Anas Benomar",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Mohamed Abu Zraiq Sharara",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Yahya Iguiz",
+          "pos": "Attacker"
+        },
+        {
+          "no": 3,
+          "name": "Chemseddine Knaidil",
+          "pos": "Defender"
+        },
+        {
+          "no": -1,
+          "name": "Abdelkrim Jinani",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "ASKO Kara",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Manane Ouro-Béré",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "",
+          "name": "Taoufiki Zoulazi",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Abdoul-Halimou Sama",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Klousseh Agbozo",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Koffitsè Georges Adjessi",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Moucheri Tchakei",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Abdoul Fatah Ouattara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Faride Tchadenou",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 2,
+          "name": "Marius Akpaho",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Soulemane Ouro-Gafo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 32,
+          "name": "Lamine Ouattara",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "",
+          "name": "Yedoubouame Yabouri",
+          "pos": "Defender"
+        },
+        {
+          "no": 27,
+          "name": "Aude Ahovey",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Selyane Raïb",
+          "pos": "Attacker"
+        },
+        {
+          "no": 16,
+          "name": "Mahadiou Sama",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Zouminhi Kader Alaba Gueo",
+          "pos": "Defender"
+        },
+        {
+          "no": "",
+          "name": "Bourgeois Bouraima",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Kodjo Nutsuley",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Coco Aziadouvo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 35,
+          "name": "Justin Yere",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Kodjo Afiadégnigban",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade Mohamed V (Casablanca)"
+}
