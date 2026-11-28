@@ -3,24 +3,32 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Mamelodi Sundowns",
-  "updated": "2026-11-28T19:38:44+02:00",
+  "updated": "2026-11-28T19:40:50+02:00",
   "home_score": 0,
   "away_score": 3,
   "status": "LIVE",
-  "minute": "71'",
+  "minute": "73'",
   "events": [
+    {
+      "minute": "73'",
+      "type": "sub",
+      "team": "Mamelodi Sundowns",
+      "player_in": "Sphelele Mkhulise",
+      "player_out": "Tsiki Ntsabeleng"
+    },
+    {
+      "minute": "73'",
+      "type": "sub",
+      "team": "Mamelodi Sundowns",
+      "player_in": "Bennet Mokoena",
+      "player_out": "Arthur Sales"
+    },
     {
       "minute": "69'",
       "type": "sub",
       "team": "Kruger United",
       "player_in": "Lesedi Kapinga",
       "player_out": "Ntsako Makhubela"
-    },
-    {
-      "minute": "68'",
-      "type": "yellow",
-      "player": "Marcelo Allende",
-      "team": "Mamelodi Sundowns"
     },
     {
       "minute": "68'",
@@ -31,6 +39,12 @@
         0,
         3
       ]
+    },
+    {
+      "minute": "67'",
+      "type": "yellow",
+      "player": "Marcelo Allende",
+      "team": "Mamelodi Sundowns"
     },
     {
       "minute": "64'",
@@ -105,7 +119,7 @@
     },
     {
       "label": "Corners",
-      "home": "5",
+      "home": "6",
       "away": "8"
     },
     {
