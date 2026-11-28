@@ -2,7 +2,7 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "67'",
+  "minute": "69'",
   "home_score": 2,
   "away_score": 1,
   "events": [
@@ -52,7 +52,7 @@
     {
       "label": "Attacks",
       "home": "70",
-      "away": "58"
+      "away": "59"
     },
     {
       "label": "Corners",
@@ -61,7 +61,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "11",
+      "home": "12",
       "away": "4"
     },
     {
@@ -71,7 +71,7 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "16",
+      "home": "18",
       "away": "7"
     },
     {
@@ -106,7 +106,7 @@
     },
     {
       "label": "Passes Completed",
-      "home": "331",
+      "home": "332",
       "away": "208"
     },
     {
@@ -126,8 +126,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "395",
-      "away": "275"
+      "home": "397",
+      "away": "277"
     },
     {
       "label": "Goalkeeper Saves",
@@ -146,7 +146,7 @@
     },
     {
       "label": "Was Fouled",
-      "home": "11",
+      "home": "12",
       "away": "4"
     },
     {
@@ -157,7 +157,7 @@
     {
       "label": "Fouls",
       "home": "5",
-      "away": "12"
+      "away": "13"
     }
   ],
   "lineups": [
