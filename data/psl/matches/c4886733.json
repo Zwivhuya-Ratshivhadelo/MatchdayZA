@@ -2,30 +2,30 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "3'",
+  "minute": "5'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
   "stats": [
     {
       "label": "Possession",
-      "home": "76%",
-      "away": "24%"
+      "home": "68%",
+      "away": "32%"
     },
     {
       "label": "Attacks",
       "home": "0",
-      "away": "0"
+      "away": "2"
     },
     {
       "label": "Corners",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
       "label": "Free Kicks",
       "home": "1",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Offsides",
@@ -69,8 +69,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "11",
-      "away": "2"
+      "home": "15",
+      "away": "5"
     },
     {
       "label": "Shots Off Target",
@@ -89,8 +89,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "12",
-      "away": "4"
+      "home": "17",
+      "away": "9"
     },
     {
       "label": "Goalkeeper Saves",
@@ -98,9 +98,14 @@
       "away": "0"
     },
     {
+      "label": "Tackles Won",
+      "home": "0/0",
+      "away": "1/2 (50%)"
+    },
+    {
       "label": "Was Fouled",
       "home": "1",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Was Dribbled Past",
@@ -109,7 +114,7 @@
     },
     {
       "label": "Fouls",
-      "home": "0",
+      "home": "2",
       "away": "1"
     }
   ],
@@ -123,8 +128,13 @@
           "pos": "Goalkeeper"
         },
         {
-          "no": 2,
-          "name": "Tó Carneiro",
+          "no": 3,
+          "name": "Anas Bach",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 4,
+          "name": "Fallou Mendy",
           "pos": "Defender"
         },
         {
@@ -133,19 +143,14 @@
           "pos": "Defender"
         },
         {
-          "no": 4,
-          "name": "Fallou Mendy",
-          "pos": "Defender"
-        },
-        {
-          "no": 3,
-          "name": "Anas Bach",
-          "pos": "Midfielder"
-        },
-        {
           "no": 18,
           "name": "Nadir Lougmani",
           "pos": "Attacker"
+        },
+        {
+          "no": 13,
+          "name": "Merveil Ndockyt",
+          "pos": "Midfielder"
         },
         {
           "no": 14,
@@ -153,9 +158,14 @@
           "pos": "Midfielder"
         },
         {
-          "no": 13,
-          "name": "Merveil Ndockyt",
-          "pos": "Midfielder"
+          "no": 2,
+          "name": "Tó Carneiro",
+          "pos": "Defender"
+        },
+        {
+          "no": 11,
+          "name": "Ahmed Hammoudan",
+          "pos": "Attacker"
         },
         {
           "no": 30,
@@ -165,11 +175,6 @@
         {
           "no": 7,
           "name": "Youssef El Fahli",
-          "pos": "Attacker"
-        },
-        {
-          "no": 11,
-          "name": "Ahmed Hammoudan",
           "pos": "Attacker"
         }
       ],
