@@ -2,7 +2,7 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "85'",
+  "minute": "87'",
   "home_score": 3,
   "away_score": 1,
   "events": [
@@ -73,8 +73,8 @@
     },
     {
       "label": "Attacks",
-      "home": "83",
-      "away": "71"
+      "home": "85",
+      "away": "72"
     },
     {
       "label": "Corners",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "15",
+      "home": "16",
       "away": "5"
     },
     {
@@ -93,12 +93,12 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "20",
+      "home": "21",
       "away": "7"
     },
     {
       "label": "Goal Kicks",
-      "home": "5",
+      "home": "6",
       "away": "8"
     },
     {
@@ -114,7 +114,7 @@
     {
       "label": "Total Shots",
       "home": "17",
-      "away": "5"
+      "away": "6"
     },
     {
       "label": "Shots On Target",
@@ -128,13 +128,13 @@
     },
     {
       "label": "Passes Completed",
-      "home": "381",
-      "away": "223"
+      "home": "389",
+      "away": "229"
     },
     {
       "label": "Shots Off Target",
       "home": "6",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Shots Blocked",
@@ -148,8 +148,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "458",
-      "away": "302"
+      "home": "471",
+      "away": "311"
     },
     {
       "label": "Goalkeeper Saves",
@@ -159,16 +159,16 @@
     {
       "label": "Tackles Won",
       "home": "7/8 (88%)",
-      "away": "12/17 (71%)"
+      "away": "14/19 (74%)"
     },
     {
       "label": "Clearances",
       "home": "5",
-      "away": "23"
+      "away": "24"
     },
     {
       "label": "Was Fouled",
-      "home": "15",
+      "home": "16",
       "away": "5"
     },
     {
@@ -179,7 +179,7 @@
     {
       "label": "Fouls",
       "home": "6",
-      "away": "16"
+      "away": "17"
     }
   ],
   "lineups": [
@@ -244,8 +244,18 @@
       ],
       "subs": [
         {
+          "no": 25,
+          "name": "Mohamed Naoufal Tahiri",
+          "pos": "Midfielder"
+        },
+        {
           "no": 40,
           "name": "Abdelfettah Hadraf",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 39,
+          "name": "Achraf Missou",
           "pos": "Midfielder"
         },
         {
@@ -269,18 +279,8 @@
           "pos": "Defender"
         },
         {
-          "no": 25,
-          "name": "Mohamed Naoufal Tahiri",
-          "pos": "Midfielder"
-        },
-        {
           "no": 20,
           "name": "Soulaimane El Bouchqali",
-          "pos": "Midfielder"
-        },
-        {
-          "no": 39,
-          "name": "Achraf Missou",
           "pos": "Midfielder"
         },
         {
