@@ -3,12 +3,22 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Mamelodi Sundowns",
-  "updated": "2026-11-28T19:42:56+02:00",
+  "updated": "2026-11-28T19:45:01+02:00",
   "home_score": 0,
-  "away_score": 3,
+  "away_score": 4,
   "status": "LIVE",
-  "minute": "75'",
+  "minute": "77'",
   "events": [
+    {
+      "minute": "77'",
+      "type": "goal",
+      "player": "Tashreeq Matthews",
+      "team": "Mamelodi Sundowns",
+      "score": [
+        0,
+        4
+      ]
+    },
     {
       "minute": "73'",
       "type": "sub",
@@ -110,12 +120,12 @@
     {
       "label": "Shots",
       "home": "8",
-      "away": "18"
+      "away": "19"
     },
     {
       "label": "Shots on target",
       "home": "3",
-      "away": "5"
+      "away": "6"
     },
     {
       "label": "Corners",
