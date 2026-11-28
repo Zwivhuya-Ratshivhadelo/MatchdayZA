@@ -3,12 +3,23 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Mamelodi Sundowns",
-  "updated": "2026-11-28T19:11:22+02:00",
+  "updated": "2026-11-28T19:13:27+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "45+5'",
+  "minute": "46'",
   "events": [
+    {
+      "minute": "45'",
+      "type": "second_half"
+    },
+    {
+      "minute": "45'",
+      "type": "sub",
+      "team": "Kruger United",
+      "player_in": "Khetukuthula Ndlovu",
+      "player_out": "Morne Nel"
+    },
     {
       "minute": "45+5'",
       "type": "half_time"
@@ -48,7 +59,7 @@
     },
     {
       "label": "Corners",
-      "home": "3",
+      "home": "4",
       "away": "6"
     },
     {
