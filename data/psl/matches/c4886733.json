@@ -2,7 +2,7 @@
   "home": "AS FAR Rabat",
   "away": "Durban City",
   "status": "LIVE",
-  "minute": "63'",
+  "minute": "65'",
   "home_score": 2,
   "away_score": 1,
   "events": [
@@ -46,12 +46,12 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "59%",
-      "away": "41%"
+      "home": "60%",
+      "away": "40%"
     },
     {
       "label": "Attacks",
-      "home": "68",
+      "home": "70",
       "away": "58"
     },
     {
@@ -72,7 +72,7 @@
     {
       "label": "Throw-Ins",
       "home": "16",
-      "away": "6"
+      "away": "7"
     },
     {
       "label": "Goal Kicks",
@@ -91,7 +91,7 @@
     },
     {
       "label": "Total Shots",
-      "home": "12",
+      "home": "13",
       "away": "5"
     },
     {
@@ -106,12 +106,12 @@
     },
     {
       "label": "Passes Completed",
-      "home": "327",
-      "away": "206"
+      "home": "331",
+      "away": "208"
     },
     {
       "label": "Shots Off Target",
-      "home": "4",
+      "home": "5",
       "away": "2"
     },
     {
@@ -126,13 +126,13 @@
     },
     {
       "label": "Total Passes",
-      "home": "388",
-      "away": "271"
+      "home": "395",
+      "away": "275"
     },
     {
       "label": "Goalkeeper Saves",
       "home": "2",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Tackles Won",
@@ -142,7 +142,7 @@
     {
       "label": "Clearances",
       "home": "4",
-      "away": "16"
+      "away": "17"
     },
     {
       "label": "Was Fouled",
@@ -222,6 +222,11 @@
       ],
       "subs": [
         {
+          "no": 5,
+          "name": "Salaheddine Errahouli",
+          "pos": "Attacker"
+        },
+        {
           "no": 22,
           "name": "Mohamed Jemjami",
           "pos": "Goalkeeper"
@@ -259,11 +264,6 @@
         {
           "no": 24,
           "name": "Yazid Faffa",
-          "pos": "Attacker"
-        },
-        {
-          "no": 5,
-          "name": "Salaheddine Errahouli",
           "pos": "Attacker"
         },
         {
