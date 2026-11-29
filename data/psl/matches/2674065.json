@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Marumo Gallants",
   "away": "Richards Bay",
-  "updated": "2026-11-29T17:11:02+02:00",
+  "updated": "2026-11-29T17:13:07+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "79'",
+  "minute": "82'",
   "events": [
+    {
+      "minute": "81'",
+      "type": "sub",
+      "team": "Richards Bay",
+      "player_in": "Lundi Mahala",
+      "player_out": "Nqaba Xulu"
+    },
     {
       "minute": "78'",
       "type": "sub",
@@ -56,7 +63,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "16",
+      "home": "17",
       "away": "5"
     },
     {
@@ -77,7 +84,7 @@
     {
       "label": "Fouls",
       "home": "8",
-      "away": "12"
+      "away": "13"
     },
     {
       "label": "Yellow Cards",
@@ -120,6 +127,11 @@
           "pos": "Defender"
         },
         {
+          "no": "12",
+          "name": "Katlego Otladisa",
+          "pos": "Midfielder"
+        },
+        {
           "no": "15",
           "name": "Ndabayithethwa Ndlondlo",
           "pos": "Midfielder"
@@ -138,11 +150,6 @@
           "no": "19",
           "name": "T Pheeha",
           "pos": "Midfielder"
-        },
-        {
-          "no": "12",
-          "name": "Katlego Otladisa",
-          "pos": "Striker"
         },
         {
           "no": "38",

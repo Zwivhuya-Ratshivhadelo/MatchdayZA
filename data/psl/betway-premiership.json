@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-11-29T17:11:02+02:00",
+  "updated": "2026-11-29T17:13:07+02:00",
   "log": [
     {
       "pos": 1,
@@ -1114,11 +1114,11 @@
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "match_id": "2674065",
       "url": "https://www.psl.co.za/matchcentre/detail/2674065-marumo-gallants-vs-richards-bay",
-      "latest": "78' Sub, Richards Bay: Siyabonga Nzama on for Thulani Gumede",
+      "latest": "81' Sub, Richards Bay: Lundi Mahala on for Nqaba Xulu",
       "home_score": 0,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "79'"
+      "minute": "82'"
     }
   ],
   "fixtures": [
