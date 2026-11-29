@@ -2,10 +2,20 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "53'",
+  "minute": "55'",
   "home_score": 2,
-  "away_score": 0,
+  "away_score": 1,
   "events": [
+    {
+      "minute": "53'",
+      "type": "goal",
+      "team": "Orlando Pirates",
+      "player": "Tshepang Moremi",
+      "score": [
+        2,
+        1
+      ]
+    },
     {
       "minute": "42'",
       "type": "goal",
@@ -40,12 +50,12 @@
     },
     {
       "label": "Corners",
-      "home": "3",
+      "home": "4",
       "away": "2"
     },
     {
       "label": "Free Kicks",
-      "home": "5",
+      "home": "6",
       "away": "6"
     },
     {
@@ -61,7 +71,7 @@
     {
       "label": "Goal Kicks",
       "home": "6",
-      "away": "5"
+      "away": "6"
     },
     {
       "label": "Yellow Cards",
@@ -75,32 +85,32 @@
     },
     {
       "label": "Expected Goals",
-      "home": "0.94",
+      "home": "0.98",
       "away": "0.18"
     },
     {
       "label": "Total Shots",
-      "home": "8",
-      "away": "4"
+      "home": "9",
+      "away": "5"
     },
     {
       "label": "Shots On Target",
       "home": "3",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Big Chances Created",
       "home": "2",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Passes Completed",
       "home": "172",
-      "away": "229"
+      "away": "233"
     },
     {
       "label": "Shots Off Target",
-      "home": "2",
+      "home": "3",
       "away": "3"
     },
     {
@@ -120,13 +130,13 @@
     },
     {
       "label": "Shots Inside The Box",
-      "home": "5",
-      "away": "3"
+      "home": "6",
+      "away": "4"
     },
     {
       "label": "Total Passes",
-      "home": "197",
-      "away": "273"
+      "home": "199",
+      "away": "278"
     },
     {
       "label": "Shots Outside The Box",
@@ -140,42 +150,42 @@
     },
     {
       "label": "Expected Assists",
-      "home": "0.58",
+      "home": "0.62",
       "away": "0.2"
     },
     {
       "label": "Crosses Completed",
-      "home": "2/8 (25%)",
+      "home": "3/9 (33%)",
       "away": "2/6 (33%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "113",
-      "away": "123"
+      "home": "114",
+      "away": "125"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "92",
-      "away": "156"
+      "home": "94",
+      "away": "159"
     },
     {
       "label": "Long Passes Completed",
       "home": "19/36 (53%)",
-      "away": "11/25 (44%)"
+      "away": "11/26 (42%)"
     },
     {
       "label": "Key Passes",
-      "home": "6",
-      "away": "4"
+      "home": "7",
+      "away": "5"
     },
     {
       "label": "Passes Into Final Third",
       "home": "38",
-      "away": "53"
+      "away": "54"
     },
     {
       "label": "Backward Passes",
-      "home": "32",
+      "home": "33",
       "away": "49"
     },
     {
@@ -186,7 +196,7 @@
     {
       "label": "Expected Goals Conceded",
       "home": "0.18",
-      "away": "0.94"
+      "away": "0.98"
     },
     {
       "label": "Goalkeeper Saves",
@@ -210,22 +220,22 @@
     },
     {
       "label": "Duels Won",
-      "home": "19",
+      "home": "22",
       "away": "18"
     },
     {
       "label": "Aerial Duels Won",
-      "home": "2/4 (50%)",
-      "away": "2/4 (50%)"
+      "home": "4/6 (67%)",
+      "away": "2/6 (33%)"
     },
     {
       "label": "Ground Duels Won",
-      "home": "17/33 (52%)",
+      "home": "18/34 (53%)",
       "away": "16/33 (48%)"
     },
     {
       "label": "Was Fouled",
-      "home": "5",
+      "home": "6",
       "away": "6"
     },
     {
@@ -245,8 +255,8 @@
     },
     {
       "label": "Possession Lost",
-      "home": "52",
-      "away": "66"
+      "home": "54",
+      "away": "67"
     },
     {
       "label": "Fouls",
