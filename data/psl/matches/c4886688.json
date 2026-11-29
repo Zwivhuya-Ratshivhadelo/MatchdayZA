@@ -2,9 +2,9 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "61'",
+  "minute": "63'",
   "home_score": 2,
-  "away_score": 1,
+  "away_score": 2,
   "events": [
     {
       "minute": "53'",
@@ -135,7 +135,7 @@
     },
     {
       "label": "Total Passes",
-      "home": "245",
+      "home": "244",
       "away": "297"
     },
     {
@@ -160,7 +160,7 @@
     },
     {
       "label": "Passes Own Half",
-      "home": "129",
+      "home": "128",
       "away": "136"
     },
     {
@@ -255,7 +255,7 @@
     },
     {
       "label": "Possession Lost",
-      "home": "63",
+      "home": "62",
       "away": "73"
     },
     {
