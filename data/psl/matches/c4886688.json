@@ -2,20 +2,20 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "4'",
+  "minute": "6'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
   "stats": [
     {
       "label": "Possession",
-      "home": "27%",
-      "away": "73%"
+      "home": "40%",
+      "away": "60%"
     },
     {
       "label": "Attacks",
-      "home": "1",
-      "away": "5"
+      "home": "3",
+      "away": "8"
     },
     {
       "label": "Corners",
@@ -24,7 +24,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "1",
+      "home": "2",
       "away": "0"
     },
     {
@@ -34,13 +34,13 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "1",
+      "home": "3",
       "away": "0"
     },
     {
       "label": "Goal Kicks",
       "home": "0",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Yellow Cards",
@@ -69,8 +69,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "5",
-      "away": "16"
+      "home": "13",
+      "away": "21"
     },
     {
       "label": "Shots Off Target",
@@ -89,8 +89,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "6",
-      "away": "19"
+      "home": "17",
+      "away": "27"
     },
     {
       "label": "Expected Assists",
@@ -99,33 +99,38 @@
     },
     {
       "label": "Passes Own Half",
-      "home": "5",
-      "away": "11"
+      "home": "15",
+      "away": "13"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "2",
-      "away": "8"
+      "home": "3",
+      "away": "14"
     },
     {
       "label": "Long Passes Completed",
-      "home": "1/2 (50%)",
-      "away": "0/2 (0%)"
+      "home": "2/5 (40%)",
+      "away": "0/3 (0%)"
     },
     {
       "label": "Passes Into Final Third",
-      "home": "0",
-      "away": "1"
+      "home": "1",
+      "away": "3"
     },
     {
       "label": "Backward Passes",
-      "home": "1",
+      "home": "2",
       "away": "7"
     },
     {
       "label": "Interceptions",
       "home": "1",
       "away": "0"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "0/0",
+      "away": "1/1 (100%)"
     },
     {
       "label": "Clearances",
@@ -135,11 +140,11 @@
     {
       "label": "Duels Won",
       "home": "2",
-      "away": "0"
+      "away": "2"
     },
     {
       "label": "Was Fouled",
-      "home": "1",
+      "home": "2",
       "away": "0"
     },
     {
@@ -154,13 +159,13 @@
     },
     {
       "label": "Possession Lost",
-      "home": "3",
-      "away": "3"
+      "home": "8",
+      "away": "6"
     },
     {
       "label": "Fouls",
       "home": "0",
-      "away": "1"
+      "away": "2"
     }
   ],
   "lineups": [
