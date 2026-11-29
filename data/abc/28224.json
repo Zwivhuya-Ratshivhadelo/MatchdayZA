@@ -5,22 +5,46 @@
   "name": "EC Inland Stream",
   "slug": "ec-inland-stream",
   "source": "https://inqaku.com/leagues/view/?season_id=17741&stream_id=28224",
-  "updated": "2026-11-28T12:30:44+02:00",
+  "updated": "2026-11-29T06:00:41+02:00",
   "log": [
     {
       "pos": 1,
       "team": "Komani United FC",
-      "p": 7,
+      "p": 8,
       "w": 6,
-      "d": 0,
+      "d": 1,
       "l": 1,
       "gf": 12,
       "ga": 5,
       "gd": 7,
-      "pts": 18
+      "pts": 19
     },
     {
       "pos": 2,
+      "team": "Bizana Pondo City FC",
+      "p": 8,
+      "w": 5,
+      "d": 2,
+      "l": 1,
+      "gf": 21,
+      "ga": 5,
+      "gd": 16,
+      "pts": 17
+    },
+    {
+      "pos": 3,
+      "team": "Sinenkani FC",
+      "p": 8,
+      "w": 5,
+      "d": 2,
+      "l": 1,
+      "gf": 11,
+      "ga": 7,
+      "gd": 4,
+      "pts": 17
+    },
+    {
+      "pos": 4,
       "team": "FC Ravens",
       "p": 8,
       "w": 5,
@@ -30,30 +54,6 @@
       "ga": 5,
       "gd": 11,
       "pts": 16
-    },
-    {
-      "pos": 3,
-      "team": "Bizana Pondo City FC",
-      "p": 7,
-      "w": 4,
-      "d": 2,
-      "l": 1,
-      "gf": 14,
-      "ga": 4,
-      "gd": 10,
-      "pts": 14
-    },
-    {
-      "pos": 4,
-      "team": "Sinenkani FC",
-      "p": 7,
-      "w": 4,
-      "d": 2,
-      "l": 1,
-      "gf": 10,
-      "ga": 7,
-      "gd": 3,
-      "pts": 14
     },
     {
       "pos": 5,
@@ -70,26 +70,26 @@
     {
       "pos": 6,
       "team": "United FC",
-      "p": 7,
+      "p": 8,
       "w": 2,
       "d": 3,
-      "l": 2,
-      "gf": 8,
-      "ga": 9,
-      "gd": -1,
+      "l": 3,
+      "gf": 9,
+      "ga": 16,
+      "gd": -7,
       "pts": 9
     },
     {
       "pos": 7,
       "team": "Matta Milan",
-      "p": 7,
+      "p": 8,
       "w": 1,
-      "d": 4,
+      "d": 5,
       "l": 2,
       "gf": 4,
       "ga": 7,
       "gd": -3,
-      "pts": 7
+      "pts": 8
     },
     {
       "pos": 8,
@@ -106,13 +106,13 @@
     {
       "pos": 9,
       "team": "SA Spear of the Nation FC",
-      "p": 6,
+      "p": 7,
       "w": 0,
       "d": 2,
-      "l": 4,
+      "l": 5,
       "gf": 2,
-      "ga": 14,
-      "gd": -12,
+      "ga": 15,
+      "gd": -13,
       "pts": 2
     },
     {
@@ -478,49 +478,39 @@
       "home_score": 1,
       "away_score": 1,
       "status": "FT"
-    }
-  ],
-  "fixtures": [
-    {
-      "home": "Sinenkani FC",
-      "away": "SA Spear of the Nation FC",
-      "match_no": 36,
-      "url": "https://inqaku.com/match/view?stream_id=28224&match_no=36&s=l",
-      "date": "2026-11-28T13:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "University of Fort Hare FC",
-      "away": "Amaxesibe FC",
-      "match_no": 37,
-      "url": "https://inqaku.com/match/view?stream_id=28224&match_no=37&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Bush Bucks FC",
-      "away": "FC Ravens",
-      "match_no": 38,
-      "url": "https://inqaku.com/match/view?stream_id=28224&match_no=38&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Bizana Pondo City FC",
-      "away": "United FC",
-      "match_no": 39,
-      "url": "https://inqaku.com/match/view?stream_id=28224&match_no=39&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
     },
     {
       "home": "Matta Milan",
       "away": "Komani United FC",
       "match_no": 40,
       "url": "https://inqaku.com/match/view?stream_id=28224&match_no=40&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
+      "date": "2026-11-28",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "FT"
     },
+    {
+      "home": "Bizana Pondo City FC",
+      "away": "United FC",
+      "match_no": 39,
+      "url": "https://inqaku.com/match/view?stream_id=28224&match_no=39&s=l",
+      "date": "2026-11-28",
+      "home_score": 7,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Sinenkani FC",
+      "away": "SA Spear of the Nation FC",
+      "match_no": 36,
+      "url": "https://inqaku.com/match/view?stream_id=28224&match_no=36&s=l",
+      "date": "2026-11-28",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "FT"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Sinenkani FC",
       "away": "Bush Bucks FC",

@@ -5,7 +5,7 @@
   "name": "FS Group 1A",
   "slug": "fs-group-1a",
   "source": "https://inqaku.com/leagues/view/?season_id=17713&stream_id=28594",
-  "updated": "2026-11-28T12:30:50+02:00",
+  "updated": "2026-11-29T06:00:45+02:00",
   "log": [
     {
       "pos": 1,
@@ -389,22 +389,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Remember Elite Soccer Academy",
-      "away": "Mkabadeli Heroes FC",
-      "match_no": 31,
-      "url": "https://inqaku.com/match/view?stream_id=28594&match_no=31&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Tower United",
-      "away": "Elite Athletics FC",
-      "match_no": 32,
-      "url": "https://inqaku.com/match/view?stream_id=28594&match_no=32&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "African Warriors FC",
       "away": "Young Boys FC",

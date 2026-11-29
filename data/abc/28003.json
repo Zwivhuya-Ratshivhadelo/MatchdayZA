@@ -5,7 +5,7 @@
   "name": "WC Stream B",
   "slug": "wc-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17738&stream_id=28003",
-  "updated": "2026-11-28T12:33:54+02:00",
+  "updated": "2026-11-29T06:01:55+02:00",
   "log": [
     {
       "pos": 1,
@@ -675,54 +675,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Mbekweni Cosmos FC",
-      "away": "Grassy Park United",
-      "match_no": 69,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=69&s=l",
-      "date": "2026-11-28T12:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "One Football Club",
-      "away": "Maties FC",
-      "match_no": 70,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=70&s=l",
-      "date": "2026-11-28T14:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "FC Kayamandi",
-      "away": "Diadora FC",
-      "match_no": 67,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=67&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Relentless Football",
-      "away": "Ammar Soccer Academy",
-      "match_no": 68,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=68&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Batalions FC",
-      "away": "Royal Blues FC",
-      "match_no": 71,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=71&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Ubuntu Spartans FC",
-      "away": "Barcelona FC",
-      "match_no": 72,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=72&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Maties FC",
       "away": "Ubuntu Spartans FC",

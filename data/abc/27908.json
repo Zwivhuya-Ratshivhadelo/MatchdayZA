@@ -5,30 +5,30 @@
   "name": "MP Stream A",
   "slug": "mp-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17712&stream_id=27908",
-  "updated": "2026-11-28T12:33:17+02:00",
+  "updated": "2026-11-29T06:01:23+02:00",
   "log": [
     {
       "pos": 1,
       "team": "Secunda M Stars FC",
-      "p": 10,
-      "w": 10,
+      "p": 11,
+      "w": 11,
       "d": 0,
       "l": 0,
-      "gf": 26,
+      "gf": 27,
       "ga": 4,
-      "gd": 22,
-      "pts": 30
+      "gd": 23,
+      "pts": 33
     },
     {
       "pos": 2,
       "team": "Phezulu FC",
-      "p": 10,
+      "p": 11,
       "w": 8,
       "d": 2,
-      "l": 0,
+      "l": 1,
       "gf": 24,
-      "ga": 8,
-      "gd": 16,
+      "ga": 9,
+      "gd": 15,
       "pts": 26
     },
     {
@@ -58,25 +58,25 @@
     {
       "pos": 5,
       "team": "Phaphama Football Club",
-      "p": 9,
-      "w": 5,
+      "p": 10,
+      "w": 6,
       "d": 2,
       "l": 2,
-      "gf": 14,
-      "ga": 10,
-      "gd": 4,
-      "pts": 17
+      "gf": 16,
+      "ga": 11,
+      "gd": 5,
+      "pts": 20
     },
     {
       "pos": 6,
       "team": "Witbank City Lads FC",
-      "p": 10,
+      "p": 11,
       "w": 5,
       "d": 2,
-      "l": 3,
+      "l": 4,
       "gf": 14,
-      "ga": 10,
-      "gd": 4,
+      "ga": 11,
+      "gd": 3,
       "pts": 17
     },
     {
@@ -93,74 +93,74 @@
     },
     {
       "pos": 8,
-      "team": "Home Culture Express FC",
+      "team": "Armory Football Club",
       "p": 11,
-      "w": 3,
-      "d": 2,
+      "w": 4,
+      "d": 1,
       "l": 6,
-      "gf": 16,
-      "ga": 25,
-      "gd": -9,
-      "pts": 11
+      "gf": 11,
+      "ga": 16,
+      "gd": -5,
+      "pts": 13
     },
     {
       "pos": 9,
-      "team": "Armory Football Club",
-      "p": 10,
+      "team": "Home Culture Express FC",
+      "p": 12,
       "w": 3,
-      "d": 1,
+      "d": 3,
       "l": 6,
-      "gf": 10,
-      "ga": 16,
-      "gd": -6,
-      "pts": 10
+      "gf": 17,
+      "ga": 26,
+      "gd": -9,
+      "pts": 12
     },
     {
       "pos": 10,
       "team": "Amsterdam United FC",
-      "p": 10,
+      "p": 11,
       "w": 3,
-      "d": 0,
+      "d": 1,
       "l": 7,
-      "gf": 11,
-      "ga": 20,
+      "gf": 12,
+      "ga": 21,
       "gd": -9,
-      "pts": 9
+      "pts": 10
     },
     {
       "pos": 11,
       "team": "Shimadel Football Club",
-      "p": 10,
+      "p": 11,
       "w": 2,
       "d": 2,
-      "l": 6,
-      "gf": 15,
-      "ga": 18,
-      "gd": -3,
+      "l": 7,
+      "gf": 16,
+      "ga": 20,
+      "gd": -4,
       "pts": 8
     },
     {
       "pos": 12,
       "team": "Carolina Young Boys FC",
-      "p": 9,
-      "w": 1,
+      "p": 10,
+      "w": 2,
       "d": 0,
       "l": 8,
-      "gf": 5,
-      "ga": 20,
-      "gd": -15,
-      "pts": 3
+      "gf": 9,
+      "ga": 23,
+      "gd": -14,
+      "pts": 6
     },
     {
       "pos": 13,
       "team": "Home Defenders",
-      "p": 10,
+      "p": 11,
       "w": 0,
       "d": 0,
-      "l": 10,
-      "gf": 4,
-      "ga": 29,
-      "gd": -25,
+      "l": 11,
+      "gf": 7,
+      "ga": 33,
+      "gd": -26,
       "pts": 0
     }
   ],
@@ -814,57 +814,59 @@
       "home_score": 1,
       "away_score": 1,
       "status": "FT"
-    }
-  ],
-  "fixtures": [
-    {
-      "home": "Shimadel Football Club",
-      "away": "Phaphama Football Club",
-      "match_no": 71,
-      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=71&s=l",
-      "date": "2026-11-28T13:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Home Culture Express FC",
-      "away": "Amsterdam United FC",
-      "match_no": 67,
-      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=67&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Carolina Young Boys FC",
-      "away": "Home Defenders",
-      "match_no": 68,
-      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=68&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Witbank City Lads FC",
-      "away": "Armory Football Club",
-      "match_no": 69,
-      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=69&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Mjali All Stars",
-      "away": "Middelburg United",
-      "match_no": 70,
-      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=70&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
     },
     {
       "home": "Secunda M Stars FC",
       "away": "Phezulu FC",
       "match_no": 72,
       "url": "https://inqaku.com/match/view?stream_id=27908&match_no=72&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
+      "date": "2026-11-28",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "FT"
     },
+    {
+      "home": "Witbank City Lads FC",
+      "away": "Armory Football Club",
+      "match_no": 69,
+      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=69&s=l",
+      "date": "2026-11-28",
+      "home_score": 0,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Carolina Young Boys FC",
+      "away": "Home Defenders",
+      "match_no": 68,
+      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=68&s=l",
+      "date": "2026-11-28",
+      "home_score": 4,
+      "away_score": 3,
+      "status": "FT"
+    },
+    {
+      "home": "Home Culture Express FC",
+      "away": "Amsterdam United FC",
+      "match_no": 67,
+      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=67&s=l",
+      "date": "2026-11-28",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Shimadel Football Club",
+      "away": "Phaphama Football Club",
+      "match_no": 71,
+      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=71&s=l",
+      "date": "2026-11-28",
+      "home_score": 1,
+      "away_score": 2,
+      "status": "FT"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Mjali All Stars",
       "away": "Middelburg United",

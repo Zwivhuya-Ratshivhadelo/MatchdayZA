@@ -5,10 +5,22 @@
   "name": "MP Stream B",
   "slug": "mp-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17712&stream_id=27909",
-  "updated": "2026-11-28T12:33:23+02:00",
+  "updated": "2026-11-29T06:01:28+02:00",
   "log": [
     {
       "pos": 1,
+      "team": "Luthuli Brigades FC",
+      "p": 10,
+      "w": 7,
+      "d": 2,
+      "l": 1,
+      "gf": 18,
+      "ga": 4,
+      "gd": 14,
+      "pts": 23
+    },
+    {
+      "pos": 2,
       "team": "Oriental Spurs FC",
       "p": 10,
       "w": 7,
@@ -20,28 +32,16 @@
       "pts": 23
     },
     {
-      "pos": 2,
-      "team": "Luthuli Brigades FC",
-      "p": 9,
-      "w": 6,
-      "d": 2,
-      "l": 1,
-      "gf": 15,
-      "ga": 4,
-      "gd": 11,
-      "pts": 20
-    },
-    {
       "pos": 3,
       "team": "Fernie Battalion FC",
-      "p": 9,
-      "w": 6,
+      "p": 10,
+      "w": 7,
       "d": 1,
       "l": 2,
-      "gf": 15,
+      "gf": 17,
       "ga": 10,
-      "gd": 5,
-      "pts": 19
+      "gd": 7,
+      "pts": 22
     },
     {
       "pos": 4,
@@ -58,13 +58,13 @@
     {
       "pos": 5,
       "team": "Liver Brothers FC",
-      "p": 8,
+      "p": 9,
       "w": 5,
       "d": 1,
-      "l": 2,
+      "l": 3,
       "gf": 14,
-      "ga": 10,
-      "gd": 4,
+      "ga": 13,
+      "gd": 1,
       "pts": 16
     },
     {
@@ -105,38 +105,38 @@
     },
     {
       "pos": 9,
-      "team": "Zebras FC",
-      "p": 10,
-      "w": 2,
-      "d": 0,
-      "l": 8,
-      "gf": 16,
-      "ga": 28,
-      "gd": -12,
+      "team": "Dankie Son FC",
+      "p": 9,
+      "w": 1,
+      "d": 3,
+      "l": 5,
+      "gf": 10,
+      "ga": 18,
+      "gd": -8,
       "pts": 6
     },
     {
       "pos": 10,
-      "team": "Dankie Son FC",
-      "p": 8,
-      "w": 0,
-      "d": 3,
-      "l": 5,
-      "gf": 9,
-      "ga": 18,
-      "gd": -9,
-      "pts": 3
+      "team": "Zebras FC",
+      "p": 11,
+      "w": 2,
+      "d": 0,
+      "l": 9,
+      "gf": 16,
+      "ga": 29,
+      "gd": -13,
+      "pts": 6
     },
     {
       "pos": 11,
       "team": "Sibange Young Bucks FC",
-      "p": 10,
+      "p": 11,
       "w": 0,
       "d": 2,
-      "l": 8,
+      "l": 9,
       "gf": 9,
-      "ga": 20,
-      "gd": -11,
+      "ga": 22,
+      "gd": -13,
       "pts": 2
     }
   ],
@@ -640,41 +640,39 @@
       "home_score": 2,
       "away_score": 2,
       "status": "FT"
-    }
-  ],
-  "fixtures": [
-    {
-      "home": "Zebras FC",
-      "away": "Dankie Son FC",
-      "match_no": 56,
-      "url": "https://inqaku.com/match/view?stream_id=27909&match_no=56&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Sibange Young Bucks FC",
-      "away": "Fernie Battalion FC",
-      "match_no": 57,
-      "url": "https://inqaku.com/match/view?stream_id=27909&match_no=57&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Oriental Spurs FC",
-      "away": "Junior Callies FC",
-      "match_no": 58,
-      "url": "https://inqaku.com/match/view?stream_id=27909&match_no=58&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
     },
     {
       "home": "Luthuli Brigades FC",
       "away": "Liver Brothers FC",
       "match_no": 60,
       "url": "https://inqaku.com/match/view?stream_id=27909&match_no=60&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
+      "date": "2026-11-28",
+      "home_score": 3,
+      "away_score": 0,
+      "status": "FT"
     },
+    {
+      "home": "Sibange Young Bucks FC",
+      "away": "Fernie Battalion FC",
+      "match_no": 57,
+      "url": "https://inqaku.com/match/view?stream_id=27909&match_no=57&s=l",
+      "date": "2026-11-28",
+      "home_score": 0,
+      "away_score": 2,
+      "status": "FT"
+    },
+    {
+      "home": "Zebras FC",
+      "away": "Dankie Son FC",
+      "match_no": 56,
+      "url": "https://inqaku.com/match/view?stream_id=27909&match_no=56&s=l",
+      "date": "2026-11-28",
+      "home_score": 0,
+      "away_score": 1,
+      "status": "FT"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Matsulu Chelsea FC",
       "away": "KaMhlushwa Real Madrid",

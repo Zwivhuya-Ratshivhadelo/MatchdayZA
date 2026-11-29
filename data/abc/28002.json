@@ -5,7 +5,7 @@
   "name": "WC Stream A",
   "slug": "wc-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17738&stream_id=28002",
-  "updated": "2026-11-28T12:33:49+02:00",
+  "updated": "2026-11-29T06:01:50+02:00",
   "log": [
     {
       "pos": 1,
@@ -755,30 +755,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Saxon Rovers FC",
-      "away": "Santos FC",
-      "match_no": 6,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=6&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Ubuntu Football Club",
-      "away": "Hanover Park",
-      "match_no": 68,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=68&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Young Bafana",
-      "away": "Cape Town Spurs",
-      "match_no": 69,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=69&s=l",
-      "date": "2026-11-28T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Inter City FFC",
       "away": "Young Bafana",
