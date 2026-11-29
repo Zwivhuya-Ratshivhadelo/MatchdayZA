@@ -2,7 +2,7 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "90+4'",
+  "minute": "90+6'",
   "home_score": 2,
   "away_score": 2,
   "events": [
@@ -66,7 +66,7 @@
     },
     {
       "label": "Corners",
-      "home": "5",
+      "home": "6",
       "away": "3"
     },
     {
@@ -101,7 +101,7 @@
     },
     {
       "label": "Expected Goals",
-      "home": "1.42",
+      "home": "1.93",
       "away": "1.14"
     },
     {
@@ -121,8 +121,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "322",
-      "away": "325"
+      "home": "323",
+      "away": "331"
     },
     {
       "label": "Shots Off Target",
@@ -141,7 +141,7 @@
     },
     {
       "label": "Expected Goals On Target",
-      "home": "1.03",
+      "home": "1.87",
       "away": "1.07"
     },
     {
@@ -151,8 +151,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "379",
-      "away": "395"
+      "home": "383",
+      "away": "402"
     },
     {
       "label": "Shots Outside The Box",
@@ -167,27 +167,27 @@
     {
       "label": "Expected Assists",
       "home": "1.19",
-      "away": "0.61"
+      "away": "0.62"
     },
     {
       "label": "Crosses Completed",
-      "home": "6/14 (43%)",
+      "home": "6/15 (40%)",
       "away": "3/9 (33%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "190",
-      "away": "180"
+      "home": "191",
+      "away": "181"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "203",
-      "away": "224"
+      "home": "207",
+      "away": "230"
     },
     {
       "label": "Long Passes Completed",
-      "home": "34/59 (58%)",
-      "away": "18/43 (42%)"
+      "home": "34/62 (55%)",
+      "away": "19/45 (42%)"
     },
     {
       "label": "Key Passes",
@@ -197,12 +197,12 @@
     {
       "label": "Passes Into Final Third",
       "home": "80",
-      "away": "78"
+      "away": "80"
     },
     {
       "label": "Backward Passes",
-      "home": "72",
-      "away": "65"
+      "home": "73",
+      "away": "66"
     },
     {
       "label": "Interceptions",
@@ -212,7 +212,7 @@
     {
       "label": "Expected Goals Conceded",
       "home": "1.14",
-      "away": "1.42"
+      "away": "1.93"
     },
     {
       "label": "Goalkeeper Saves",
@@ -222,12 +222,12 @@
     {
       "label": "Tackles Won",
       "home": "7/11 (64%)",
-      "away": "9/14 (64%)"
+      "away": "9/15 (60%)"
     },
     {
       "label": "Clearances",
       "home": "16",
-      "away": "18"
+      "away": "19"
     },
     {
       "label": "Error Led To Goal",
@@ -237,7 +237,7 @@
     {
       "label": "Duels Won",
       "home": "34",
-      "away": "31"
+      "away": "32"
     },
     {
       "label": "Aerial Duels Won",
@@ -246,8 +246,8 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "28/56 (50%)",
-      "away": "28/56 (50%)"
+      "home": "28/57 (49%)",
+      "away": "29/57 (51%)"
     },
     {
       "label": "Was Fouled",
@@ -271,8 +271,8 @@
     },
     {
       "label": "Possession Lost",
-      "home": "97",
-      "away": "106"
+      "home": "102",
+      "away": "109"
     },
     {
       "label": "Fouls",
@@ -469,6 +469,11 @@
           "pos": "Attacker"
         },
         {
+          "no": 38,
+          "name": "Mpho Padime",
+          "pos": "Attacker"
+        },
+        {
           "no": 17,
           "name": "Evidence Makgopa",
           "pos": "Attacker"
@@ -491,11 +496,6 @@
         {
           "no": 34,
           "name": "Kabelo Kgostlile",
-          "pos": "Attacker"
-        },
-        {
-          "no": 38,
-          "name": "Mpho Padime",
           "pos": "Attacker"
         },
         {
