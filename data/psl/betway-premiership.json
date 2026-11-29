@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-11-29T19:27:05+02:00",
+  "updated": "2026-11-29T19:29:11+02:00",
   "log": [
     {
       "pos": 1,
@@ -1127,11 +1127,11 @@
       "venue": "Peter Mokaba Stadium, Polokwane",
       "match_id": "2674064",
       "url": "https://www.psl.co.za/matchcentre/detail/2674064-sekhukhune-united-vs-siwelele",
-      "latest": "54' Sub, Siwelele: Manelis Mazibuko on for Maliele Pule",
+      "latest": "68' Sub, Siwelele: Christian Saile on for Hamza Issah",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "65'"
+      "minute": "68'"
     }
   ],
   "fixtures": [
