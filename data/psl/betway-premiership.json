@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-11-29T19:06:00+02:00",
+  "updated": "2026-11-29T19:08:06+02:00",
   "log": [
     {
       "pos": 1,
@@ -1127,11 +1127,11 @@
       "venue": "Peter Mokaba Stadium, Polokwane",
       "match_id": "2674064",
       "url": "https://www.psl.co.za/matchcentre/detail/2674064-sekhukhune-united-vs-siwelele",
-      "latest": "45' Sub, Sekhukhune United: Bethuel Muzeu on for Lehlogonolo Mojela",
+      "latest": "45' Second half under way",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "45'"
+      "minute": "47'"
     }
   ],
   "fixtures": [
