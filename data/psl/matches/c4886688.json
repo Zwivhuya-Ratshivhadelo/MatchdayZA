@@ -1,0 +1,273 @@
+{
+  "home": "Simba SC",
+  "away": "Orlando Pirates",
+  "status": "NS",
+  "minute": null,
+  "home_score": null,
+  "away_score": null,
+  "events": [],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "50%",
+      "away": "50%"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Simba SC",
+      "starting": [
+        {
+          "no": 39,
+          "name": "Mahamadou Tanja",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Anthony Richard Mligo",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Rushine De Reuck",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Olivier Touré",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Ibraheem Jabaar",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 35,
+          "name": "Neo Maema",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Yusuph Kagoma",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Clatous Chama",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 20,
+          "name": "Anicet Oura",
+          "pos": "Attacker"
+        },
+        {
+          "no": 34,
+          "name": "Elie Mpanzu",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Libasse Guèye",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 28,
+          "name": "Hussein Abel Thomas",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 4,
+          "name": "Vedastus Masinde",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "David Kameta",
+          "pos": "Defender"
+        },
+        {
+          "no": 12,
+          "name": "Shomari Kapombe",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Nickson Kibabage",
+          "pos": "Defender"
+        },
+        {
+          "no": 37,
+          "name": "Hussein Semfuko",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "Morice Abraham",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Keletso Makgalwa",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Ibrahim Doumbia",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Steve Robert Barker",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Orlando Pirates",
+      "starting": [
+        {
+          "no": 24,
+          "name": "Sipho Chaine",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 7,
+          "name": "Deon Hotto",
+          "pos": "Attacker"
+        },
+        {
+          "no": 6,
+          "name": "Lebone Seema",
+          "pos": "Defender"
+        },
+        {
+          "no": 37,
+          "name": "Sbangani Zulu",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Christian Derbyshire",
+          "pos": "Defender"
+        },
+        {
+          "no": 20,
+          "name": "Simphiwe Selepe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 29,
+          "name": "Mthetheleli Mthiyane",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Oswin Appollis",
+          "pos": "Attacker"
+        },
+        {
+          "no": 39,
+          "name": "Simphiwe Masilela",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Tshepang Moremi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Yanela Mbuthuma",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 32,
+          "name": "Siyabonga Dladla",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Mpho Chabatsane",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Nkosikhona Ndaba",
+          "pos": "Defender"
+        },
+        {
+          "no": 16,
+          "name": "Thalente Mbatha",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Matome Mmolai",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 34,
+          "name": "Kabelo Kgostlile",
+          "pos": "Attacker"
+        },
+        {
+          "no": 21,
+          "name": "Bheki Mabuza",
+          "pos": "Attacker"
+        },
+        {
+          "no": 38,
+          "name": "Mpho Padime",
+          "pos": "Attacker"
+        },
+        {
+          "no": 17,
+          "name": "Evidence Makgopa",
+          "pos": "Attacker"
+        },
+        {
+          "no": 33,
+          "name": "Thapelo Mokobodi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 5,
+          "name": "Nkosinathi Sibisi",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Ghampani Lungu",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Abdeslam Ouaddou",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Uhuru Stadium"
+}

@@ -1,10 +1,11 @@
 {
-  "time": "2026-11-29T14:50:11+02:00",
+  "time": "2026-11-29T15:00:13+02:00",
   "links_found": 0,
   "games": [
     {
       "game": "Simba SC v Orlando Pirates",
-      "kickoff": "2026-11-29T15:00:00+02:00"
+      "kickoff": "2026-11-29T15:00:00+02:00",
+      "365scores": "NS None-None "
     }
   ]
 }
