@@ -95,7 +95,7 @@
     },
     {
       "label": "Passes Completed",
-      "home": "166",
+      "home": "165",
       "away": "200"
     },
     {
@@ -170,7 +170,7 @@
     },
     {
       "label": "Passes Into Final Third",
-      "home": "37",
+      "home": "36",
       "away": "42"
     },
     {
@@ -180,8 +180,8 @@
     },
     {
       "label": "Interceptions",
-      "home": "12",
-      "away": "1"
+      "home": "13",
+      "away": "0"
     },
     {
       "label": "Expected Goals Conceded",
@@ -221,7 +221,7 @@
     {
       "label": "Ground Duels Won",
       "home": "17/30 (57%)",
-      "away": "13/31 (42%)"
+      "away": "13/30 (43%)"
     },
     {
       "label": "Was Fouled",
@@ -241,11 +241,11 @@
     {
       "label": "Final Third Possession Won",
       "home": "0",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Possession Lost",
-      "home": "43",
+      "home": "45",
       "away": "58"
     },
     {
