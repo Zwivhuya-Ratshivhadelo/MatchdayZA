@@ -1,0 +1,380 @@
+{
+  "home": "AS Maniema Union",
+  "away": "Singida Black Stars SC",
+  "status": "FT",
+  "minute": null,
+  "home_score": 2,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "66'",
+      "type": "yellow",
+      "team": "Singida Black Stars SC",
+      "player": "James Mwashinga"
+    },
+    {
+      "minute": "45'",
+      "type": "goal",
+      "team": "AS Maniema Union",
+      "player": "Beni Namboka",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "minute": "39'",
+      "type": "goal",
+      "team": "AS Maniema Union",
+      "player": "Edouard Apataki Tumbela",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "46%",
+      "away": "54%"
+    },
+    {
+      "label": "Attacks",
+      "home": "131",
+      "away": "106"
+    },
+    {
+      "label": "Corners",
+      "home": "3",
+      "away": "3"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "15",
+      "away": "11"
+    },
+    {
+      "label": "Offsides",
+      "home": "5",
+      "away": "1"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "17",
+      "away": "21"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "7",
+      "away": "8"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "16",
+      "away": "4"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "7",
+      "away": "0"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "284",
+      "away": "339"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "6",
+      "away": "4"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "3",
+      "away": "0"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "368",
+      "away": "415"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "0",
+      "away": "5"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "16/19 (84%)",
+      "away": "7/11 (64%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "14",
+      "away": "21"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "15",
+      "away": "11"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "11",
+      "away": "15"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "AS Maniema Union",
+      "starting": [
+        {
+          "no": 30,
+          "name": "Detan Ogundare",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 40,
+          "name": "A. Djakalé",
+          "pos": "Defender"
+        },
+        {
+          "no": 12,
+          "name": "Jeancy Lita",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Steve Binene",
+          "pos": "Defender"
+        },
+        {
+          "no": 22,
+          "name": "Edouard Apataki Tumbela",
+          "pos": "Defender"
+        },
+        {
+          "no": 10,
+          "name": "Clément Pitroipa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Onoya Sangana",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 37,
+          "name": "Prince Soussou",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Mola Otinga",
+          "pos": "Attacker"
+        },
+        {
+          "no": 36,
+          "name": "Beni Namboka",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Obed Mbala Titan",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 15,
+          "name": "Rodrigue Fassinou",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Barclet Bakadi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Andy Junior Magagula",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "Israël Mudiayi Ekofo",
+          "pos": "Attacker"
+        },
+        {
+          "no": 32,
+          "name": "Souleymane Kane",
+          "pos": "Attacker"
+        },
+        {
+          "no": 33,
+          "name": "V. Mboma",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "T. Nitu",
+          "pos": "Defender"
+        },
+        {
+          "no": 26,
+          "name": "Jacques Mwimba Kapanga",
+          "pos": "Defender"
+        },
+        {
+          "no": 38,
+          "name": "Amos Ngoyi Ngabangu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Mauril Mesack Njoya",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Singida Black Stars SC",
+      "starting": [
+        {
+          "no": 16,
+          "name": "Yonna Geoffrey",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Ibrahim Imoro",
+          "pos": "Defender"
+        },
+        {
+          "no": 40,
+          "name": "Hussein Bakari",
+          "pos": "Defender"
+        },
+        {
+          "no": 28,
+          "name": "Benjamin Tanimu",
+          "pos": "Defender"
+        },
+        {
+          "no": 37,
+          "name": "Abdul Nasir Asaa Mohammed",
+          "pos": "Attacker"
+        },
+        {
+          "no": 6,
+          "name": "Emmanuel Keyekeh",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 35,
+          "name": "Ahmed Bakari Pipino",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "James Mwashinga",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Jeancy Mboma Kinda",
+          "pos": "Attacker"
+        },
+        {
+          "no": 3,
+          "name": "Jonathan Sowah",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Pomi Nzaou",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 2,
+          "name": "Said Hemed",
+          "pos": "Defender"
+        },
+        {
+          "no": 22,
+          "name": "Shekhani Khamis",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 39,
+          "name": "Adam Yusuph",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Henry David",
+          "pos": "Attacker"
+        },
+        {
+          "no": 23,
+          "name": "Metacha Mnata",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 13,
+          "name": "Abdulmalik Zakaria",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Raheem Shomari",
+          "pos": "Defender"
+        },
+        {
+          "no": 33,
+          "name": "Mirajy Hassan",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Deus Kaseke",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Papy Kimoto",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade des Martyrs de la Pentecôte"
+}

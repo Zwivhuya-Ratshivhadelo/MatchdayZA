@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-11-29T19:55:44+02:00",
+  "updated": "2026-11-29T20:00:21+02:00",
   "log": [
     {
       "pos": 1,
@@ -48,22 +48,22 @@
     },
     {
       "pos": 5,
+      "team": "Sekhukhune United",
+      "club": "Sekhukhune_United",
+      "p": 10,
+      "w": 4,
+      "d": 3,
+      "l": 3,
+      "pts": 15
+    },
+    {
+      "pos": 6,
       "team": "Kaizer Chiefs",
       "club": "Kaizer_Chiefs",
       "p": 10,
       "w": 3,
       "d": 5,
       "l": 2,
-      "pts": 14
-    },
-    {
-      "pos": 6,
-      "team": "Sekhukhune United",
-      "club": "Sekhukhune_United",
-      "p": 9,
-      "w": 4,
-      "d": 2,
-      "l": 3,
       "pts": 14
     },
     {
@@ -140,31 +140,31 @@
       "pos": 14,
       "team": "Siwelele",
       "club": "Siwelele",
-      "p": 9,
+      "p": 10,
       "w": 1,
-      "d": 3,
+      "d": 4,
       "l": 5,
-      "pts": 6
+      "pts": 7
     },
     {
       "pos": 15,
-      "team": "Marumo Gallants",
-      "club": "Marumo_Gallants",
-      "p": 9,
+      "team": "Richards Bay",
+      "club": "Richards_Bay",
+      "p": 10,
       "w": 1,
-      "d": 2,
+      "d": 3,
       "l": 6,
-      "pts": 5
+      "pts": 6
     },
     {
       "pos": 16,
-      "team": "Richards Bay",
-      "club": "Richards_Bay",
-      "p": 9,
-      "w": 0,
-      "d": 3,
-      "l": 6,
-      "pts": 3
+      "team": "Marumo Gallants",
+      "club": "Marumo_Gallants",
+      "p": 10,
+      "w": 1,
+      "d": 2,
+      "l": 7,
+      "pts": 5
     }
   ],
   "results": [
@@ -1110,7 +1110,7 @@
     {
       "home": "Marumo Gallants",
       "away": "Richards Bay",
-      "date": "2026-11-29T15:30:00+02:00",
+      "date": "2026-11-29",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "match_id": "2674065",
       "url": "https://www.psl.co.za/matchcentre/detail/2674065-marumo-gallants-vs-richards-bay",
@@ -1123,10 +1123,10 @@
     {
       "home": "Sekhukhune United",
       "away": "Siwelele",
-      "date": "2026-11-29T18:00:00+02:00",
+      "date": "2026-11-29",
       "venue": "Peter Mokaba Stadium, Polokwane",
       "match_id": "2674064",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674064",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674064-sekhukhune-united-vs-siwelele",
       "latest": "90+4' Full time",
       "home_score": 0,
       "away_score": 0,

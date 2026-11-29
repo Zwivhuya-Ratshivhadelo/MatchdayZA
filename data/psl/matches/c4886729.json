@@ -1,0 +1,383 @@
+{
+  "home": "CS Sfaxien",
+  "away": "Black Bulls Maputo",
+  "status": "FT",
+  "minute": null,
+  "home_score": 1,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "84'",
+      "type": "yellow",
+      "team": "CS Sfaxien",
+      "player": "Josna Epifani Loulendo"
+    },
+    {
+      "minute": "77'",
+      "type": "red",
+      "team": "Black Bulls Maputo",
+      "player": "Pascal Eze"
+    },
+    {
+      "minute": "47'",
+      "type": "yellow",
+      "team": "CS Sfaxien",
+      "player": "Hasamadou Ouédraogo"
+    },
+    {
+      "minute": "33'",
+      "type": "penalty_goal",
+      "team": "CS Sfaxien",
+      "player": "Ali Maaloul",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "minute": "27'",
+      "type": "yellow",
+      "team": "Black Bulls Maputo",
+      "player": "Wisdom Mpinganjira"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "59%",
+      "away": "41%"
+    },
+    {
+      "label": "Attacks",
+      "home": "71",
+      "away": "81"
+    },
+    {
+      "label": "Corners",
+      "home": "3",
+      "away": "3"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "23",
+      "away": "11"
+    },
+    {
+      "label": "Offsides",
+      "home": "5",
+      "away": "2"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "11",
+      "away": "13"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "11",
+      "away": "6"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Total Shots",
+      "home": "10",
+      "away": "9"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "3",
+      "away": "2"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "398",
+      "away": "248"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "3",
+      "away": "6"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "4",
+      "away": "1"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "480",
+      "away": "325"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "2",
+      "away": "2"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "9/14 (64%)",
+      "away": "4/7 (57%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "26",
+      "away": "21"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "23",
+      "away": "11"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "13",
+      "away": "24"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "CS Sfaxien",
+      "starting": [
+        {
+          "no": 22,
+          "name": "Abdessalem Hallaoui",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 10,
+          "name": "Ali Maaloul",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Youssef Habchia",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Kévin Mondeko",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Hamza Mathlouthi",
+          "pos": "Defender"
+        },
+        {
+          "no": 33,
+          "name": "Mohamed Trabelsi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Ghaith Sghaier",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Iyed Belwafi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 14,
+          "name": "Jacques Mbé",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Hakim Mutebi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "Emmanuel Ogbole",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 17,
+          "name": "Mohamed Salah Mhadhebi",
+          "pos": "Defender"
+        },
+        {
+          "no": 32,
+          "name": "Hasamadou Ouédraogo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Travis Mutyaba",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Bouara Diarra",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Josna Epifani Loulendo",
+          "pos": "Attacker"
+        },
+        {
+          "no": 31,
+          "name": "Mohamed Ali Jamiaa",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Abdessalem Akid",
+          "pos": "Defender"
+        },
+        {
+          "no": 36,
+          "name": "Mohamed Amine Ben Ncir",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 28,
+          "name": "Rayan Chaabane",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Mohamed Kouki",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Black Bulls Maputo",
+      "starting": [
+        {
+          "no": 16,
+          "name": "José Paulino Guirrugo",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Danilo Muzé",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Martinho",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Pascal Eze",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Celton",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Rume",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Wisdom Mpinganjira",
+          "pos": "Attacker"
+        },
+        {
+          "no": 30,
+          "name": "Candinho",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Cremildo Anuário",
+          "pos": "Defender"
+        },
+        {
+          "no": 21,
+          "name": "Khadre Guèye",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Mouctar Ndiaye",
+          "pos": "Defender"
+        }
+      ],
+      "subs": [
+        {
+          "no": 19,
+          "name": "Stephen Seameh",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 38,
+          "name": "Mangal",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Mouhamed Mané",
+          "pos": "Attacker"
+        },
+        {
+          "no": 1,
+          "name": "Teixeira",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 34,
+          "name": "Guebuza",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Armando Mandevo",
+          "pos": "Defender"
+        },
+        {
+          "no": 37,
+          "name": "Fanuel Lucrécia Macuàcua",
+          "pos": "Defender"
+        },
+        {
+          "no": 10,
+          "name": "Hammed Oluwasegun Jeleel",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Nélson Santos",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade Taïeb Mhiri (Sfax)"
+}

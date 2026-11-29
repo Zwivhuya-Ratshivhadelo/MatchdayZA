@@ -3,14 +3,14 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-11-29T13:00:32+02:00",
+  "updated": "2026-11-29T20:00:29+02:00",
   "log": [],
   "groups": [
     {
       "name": "",
       "log": [
         {
-          "pos": 6,
+          "pos": 10,
           "team": "Mamelodi Sundowns",
           "p": 0,
           "w": 0,
@@ -22,7 +22,7 @@
           "pts": 0
         },
         {
-          "pos": 7,
+          "pos": 11,
           "team": "TP Mazembe",
           "p": 0,
           "w": 0,
@@ -34,7 +34,7 @@
           "pts": 0
         },
         {
-          "pos": 8,
+          "pos": 12,
           "team": "Aigles du Congo",
           "p": 0,
           "w": 0,
@@ -46,7 +46,7 @@
           "pts": 0
         },
         {
-          "pos": 9,
+          "pos": 13,
           "team": "Merreikh Al Sudan",
           "p": 0,
           "w": 0,
@@ -58,7 +58,7 @@
           "pts": 0
         },
         {
-          "pos": 10,
+          "pos": 14,
           "team": "Djoliba AC",
           "p": 0,
           "w": 0,
@@ -70,7 +70,7 @@
           "pts": 0
         },
         {
-          "pos": 11,
+          "pos": 15,
           "team": "Stade Malien",
           "p": 0,
           "w": 0,
@@ -82,7 +82,7 @@
           "pts": 0
         },
         {
-          "pos": 12,
+          "pos": 16,
           "team": "Enugu Rangers",
           "p": 0,
           "w": 0,
@@ -94,7 +94,7 @@
           "pts": 0
         },
         {
-          "pos": 13,
+          "pos": 17,
           "team": "Rivers United",
           "p": 0,
           "w": 0,
@@ -106,7 +106,7 @@
           "pts": 0
         },
         {
-          "pos": 14,
+          "pos": 18,
           "team": "JS Saoura",
           "p": 0,
           "w": 0,
@@ -118,7 +118,7 @@
           "pts": 0
         },
         {
-          "pos": 15,
+          "pos": 19,
           "team": "San Pédro",
           "p": 0,
           "w": 0,
@@ -130,7 +130,7 @@
           "pts": 0
         },
         {
-          "pos": 16,
+          "pos": 20,
           "team": "ASEC Mimosas",
           "p": 0,
           "w": 0,
@@ -142,7 +142,7 @@
           "pts": 0
         },
         {
-          "pos": 17,
+          "pos": 21,
           "team": "AC Leopards de Dolisie",
           "p": 0,
           "w": 0,
@@ -154,7 +154,7 @@
           "pts": 0
         },
         {
-          "pos": 18,
+          "pos": 22,
           "team": "Power Dynamos",
           "p": 0,
           "w": 0,
@@ -166,7 +166,7 @@
           "pts": 0
         },
         {
-          "pos": 19,
+          "pos": 23,
           "team": "Medeama SC",
           "p": 0,
           "w": 0,
@@ -178,7 +178,7 @@
           "pts": 0
         },
         {
-          "pos": 20,
+          "pos": 24,
           "team": "Gaborone United",
           "p": 0,
           "w": 0,
@@ -190,7 +190,7 @@
           "pts": 0
         },
         {
-          "pos": 21,
+          "pos": 25,
           "team": "Teungueth",
           "p": 0,
           "w": 0,
@@ -202,7 +202,7 @@
           "pts": 0
         },
         {
-          "pos": 22,
+          "pos": 26,
           "team": "Gor Mahia",
           "p": 0,
           "w": 0,
@@ -214,7 +214,7 @@
           "pts": 0
         },
         {
-          "pos": 23,
+          "pos": 27,
           "team": "HCB Songo",
           "p": 0,
           "w": 0,
@@ -226,7 +226,7 @@
           "pts": 0
         },
         {
-          "pos": 24,
+          "pos": 28,
           "team": "ASC Kara",
           "p": 0,
           "w": 0,
@@ -238,7 +238,7 @@
           "pts": 0
         },
         {
-          "pos": 25,
+          "pos": 29,
           "team": "Vipers",
           "p": 0,
           "w": 0,
@@ -250,7 +250,7 @@
           "pts": 0
         },
         {
-          "pos": 26,
+          "pos": 30,
           "team": "Nsingizini Hotspurs",
           "p": 0,
           "w": 0,
@@ -262,7 +262,7 @@
           "pts": 0
         },
         {
-          "pos": 27,
+          "pos": 31,
           "team": "AS Nigelec",
           "p": 0,
           "w": 0,
@@ -274,7 +274,7 @@
           "pts": 0
         },
         {
-          "pos": 28,
+          "pos": 32,
           "team": "Aigle Noir",
           "p": 0,
           "w": 0,
@@ -286,7 +286,7 @@
           "pts": 0
         },
         {
-          "pos": 29,
+          "pos": 33,
           "team": "Rahimo",
           "p": 0,
           "w": 0,
@@ -298,7 +298,7 @@
           "pts": 0
         },
         {
-          "pos": 30,
+          "pos": 34,
           "team": "Olympique Réal De Bangui",
           "p": 0,
           "w": 0,
@@ -310,7 +310,7 @@
           "pts": 0
         },
         {
-          "pos": 31,
+          "pos": 35,
           "team": "Foullah Edifice",
           "p": 0,
           "w": 0,
@@ -322,7 +322,7 @@
           "pts": 0
         },
         {
-          "pos": 32,
+          "pos": 36,
           "team": "Mangasport",
           "p": 0,
           "w": 0,
@@ -334,7 +334,7 @@
           "pts": 0
         },
         {
-          "pos": 33,
+          "pos": 37,
           "team": "Watanga",
           "p": 0,
           "w": 0,
@@ -346,7 +346,7 @@
           "pts": 0
         },
         {
-          "pos": 34,
+          "pos": 38,
           "team": "CFFA",
           "p": 0,
           "w": 0,
@@ -358,7 +358,7 @@
           "pts": 0
         },
         {
-          "pos": 35,
+          "pos": 39,
           "team": "Mighty Wanderers Be Forward FC",
           "p": 0,
           "w": 0,
@@ -370,7 +370,7 @@
           "pts": 0
         },
         {
-          "pos": 36,
+          "pos": 40,
           "team": "African Stars",
           "p": 0,
           "w": 0,
@@ -382,7 +382,7 @@
           "pts": 0
         },
         {
-          "pos": 37,
+          "pos": 41,
           "team": "AS PORT",
           "p": 0,
           "w": 0,
@@ -394,7 +394,7 @@
           "pts": 0
         },
         {
-          "pos": 38,
+          "pos": 42,
           "team": "Foresters",
           "p": 0,
           "w": 0,
@@ -406,7 +406,7 @@
           "pts": 0
         },
         {
-          "pos": 39,
+          "pos": 43,
           "team": "Merriekh Bentiu",
           "p": 0,
           "w": 0,
@@ -418,7 +418,7 @@
           "pts": 0
         },
         {
-          "pos": 40,
+          "pos": 44,
           "team": "KVZ",
           "p": 0,
           "w": 0,
@@ -430,7 +430,7 @@
           "pts": 0
         },
         {
-          "pos": 41,
+          "pos": 45,
           "team": "Al Swehly SC",
           "p": 0,
           "w": 0,
@@ -442,7 +442,7 @@
           "pts": 0
         },
         {
-          "pos": 42,
+          "pos": 46,
           "team": "Sidama Bunna",
           "p": 0,
           "w": 0,
@@ -454,7 +454,7 @@
           "pts": 0
         },
         {
-          "pos": 43,
+          "pos": 47,
           "team": "Scottland FC",
           "p": 0,
           "w": 0,
@@ -466,7 +466,7 @@
           "pts": 0
         },
         {
-          "pos": 44,
+          "pos": 48,
           "team": "Armée Patriotique Rwandaise",
           "p": 0,
           "w": 0,
@@ -478,7 +478,7 @@
           "pts": 0
         },
         {
-          "pos": 45,
+          "pos": 49,
           "team": "AS Sobemap",
           "p": 0,
           "w": 0,
@@ -490,7 +490,7 @@
           "pts": 0
         },
         {
-          "pos": 46,
+          "pos": 50,
           "team": "Aiglons FC",
           "p": 0,
           "w": 0,
@@ -502,7 +502,7 @@
           "pts": 0
         },
         {
-          "pos": 47,
+          "pos": 51,
           "team": "Medina United",
           "p": 0,
           "w": 0,
@@ -514,7 +514,7 @@
           "pts": 0
         },
         {
-          "pos": 48,
+          "pos": 52,
           "team": "Lijabatho",
           "p": 0,
           "w": 0,
@@ -526,7 +526,7 @@
           "pts": 0
         },
         {
-          "pos": 49,
+          "pos": 53,
           "team": "La Cure Waves",
           "p": 0,
           "w": 0,
@@ -538,7 +538,7 @@
           "pts": 0
         },
         {
-          "pos": 50,
+          "pos": 54,
           "team": "15 de Agosto",
           "p": 0,
           "w": 0,
@@ -550,7 +550,7 @@
           "pts": 0
         },
         {
-          "pos": 51,
+          "pos": 55,
           "team": "Fomboni",
           "p": 0,
           "w": 0,
@@ -562,7 +562,7 @@
           "pts": 0
         },
         {
-          "pos": 52,
+          "pos": 56,
           "team": "Heegan",
           "p": 0,
           "w": 0,
@@ -574,7 +574,7 @@
           "pts": 0
         },
         {
-          "pos": 53,
+          "pos": 57,
           "team": "Star Sport Academy",
           "p": 0,
           "w": 0,
@@ -586,7 +586,7 @@
           "pts": 0
         },
         {
-          "pos": 54,
+          "pos": 58,
           "team": "FC Canchungo",
           "p": 0,
           "w": 0,
@@ -598,7 +598,7 @@
           "pts": 0
         },
         {
-          "pos": 55,
+          "pos": 59,
           "team": "Armée Patriotique Rwandaise FC",
           "p": 0,
           "w": 0,
@@ -629,26 +629,26 @@
         {
           "pos": 2,
           "team": "FC Nouadhibou",
-          "p": 0,
+          "p": 1,
           "w": 0,
-          "d": 0,
+          "d": 1,
           "l": 0,
           "gf": 0,
           "ga": 0,
           "gd": 0,
-          "pts": 0
+          "pts": 1
         },
         {
           "pos": 3,
           "team": "Petro Luanda",
-          "p": 0,
+          "p": 1,
           "w": 0,
-          "d": 0,
+          "d": 1,
           "l": 0,
           "gf": 0,
           "ga": 0,
           "gd": 0,
-          "pts": 0
+          "pts": 1
         },
         {
           "pos": 4,
@@ -735,26 +735,26 @@
         {
           "pos": 2,
           "team": "Orlando Pirates",
-          "p": 0,
+          "p": 1,
           "w": 0,
-          "d": 0,
+          "d": 1,
           "l": 0,
-          "gf": 0,
-          "ga": 0,
+          "gf": 2,
+          "ga": 2,
           "gd": 0,
-          "pts": 0
+          "pts": 1
         },
         {
           "pos": 3,
           "team": "Simba SC",
-          "p": 0,
+          "p": 1,
           "w": 0,
-          "d": 0,
+          "d": 1,
           "l": 0,
-          "gf": 0,
-          "ga": 0,
+          "gf": 2,
+          "ga": 2,
           "gd": 0,
-          "pts": 0
+          "pts": 1
         },
         {
           "pos": 4,
@@ -1697,21 +1697,24 @@
       "date": "2026-11-29T15:00:00+02:00",
       "match_id": "c4886688",
       "status": "FT",
-      "sa": true,
-      "venue": "Uhuru Stadium",
       "home_score": 2,
-      "away_score": 2
-    }
-  ],
-  "fixtures": [
+      "away_score": 2,
+      "sa": true,
+      "venue": "Uhuru Stadium"
+    },
     {
       "home": "Petro Luanda",
       "away": "FC Nouadhibou",
       "date": "2026-11-29T18:00:00+02:00",
       "match_id": "c4886692",
-      "status": "NS",
+      "status": "LIVE",
+      "home_score": 0,
+      "away_score": 0,
+      "minute": "90+12'",
       "venue": "Estádio 11 de Novembro"
-    },
+    }
+  ],
+  "fixtures": [
     {
       "home": "Al Hilal Omdurman",
       "away": "Horoya AC",

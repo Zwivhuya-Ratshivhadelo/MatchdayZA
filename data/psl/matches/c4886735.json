@@ -1,0 +1,421 @@
+{
+  "home": "Al Ahly SC",
+  "away": "Primeiro de Agosto",
+  "status": "FT",
+  "minute": null,
+  "home_score": 4,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "84'",
+      "type": "goal",
+      "team": "Al Ahly SC",
+      "player": "Taher Mohamed Taher",
+      "score": [
+        4,
+        0
+      ]
+    },
+    {
+      "minute": "55'",
+      "type": "yellow",
+      "team": "Primeiro de Agosto",
+      "player": "Nuno"
+    },
+    {
+      "minute": "53'",
+      "type": "yellow",
+      "team": "Al Ahly SC",
+      "player": "Yasser Ibrahim"
+    },
+    {
+      "minute": "46'",
+      "type": "goal",
+      "team": "Al Ahly SC",
+      "player": "Taher Mohamed Taher",
+      "score": [
+        3,
+        0
+      ]
+    },
+    {
+      "minute": "32'",
+      "type": "goal",
+      "team": "Al Ahly SC",
+      "player": "Achraf Bencharki",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "minute": "15'",
+      "type": "goal",
+      "team": "Al Ahly SC",
+      "player": "Mahmoud Salah",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "58%",
+      "away": "42%"
+    },
+    {
+      "label": "Attacks",
+      "home": "109",
+      "away": "87"
+    },
+    {
+      "label": "Corners",
+      "home": "4",
+      "away": "3"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "7",
+      "away": "14"
+    },
+    {
+      "label": "Offsides",
+      "home": "2",
+      "away": "2"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "18",
+      "away": "14"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "7",
+      "away": "7"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "18",
+      "away": "8"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "8",
+      "away": "1"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "492",
+      "away": "344"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "6",
+      "away": "6"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "4",
+      "away": "1"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "569",
+      "away": "415"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "1",
+      "away": "3"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "8/14 (57%)",
+      "away": "8/11 (73%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "16",
+      "away": "22"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "7",
+      "away": "14"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "15",
+      "away": "7"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Al Ahly SC",
+      "starting": [
+        {
+          "no": 31,
+          "name": "Mostafa Shobeir Oufa",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 3,
+          "name": "Achraf Dari",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Yasser Ibrahim",
+          "pos": "Defender"
+        },
+        {
+          "no": 30,
+          "name": "Mohamed Hany",
+          "pos": "Defender"
+        },
+        {
+          "no": 21,
+          "name": "Ali Mahmoud",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 24,
+          "name": "Tawfik Mohamed",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Omar El Saaiy",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Achraf Bencharki",
+          "pos": "Attacker"
+        },
+        {
+          "no": 13,
+          "name": "Marwan Ateya",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 39,
+          "name": "Mahmoud Salah",
+          "pos": "Attacker"
+        },
+        {
+          "no": 25,
+          "name": "Ahmed Sayed Zizo",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 28,
+          "name": "Karim Fouad",
+          "pos": "Defender"
+        },
+        {
+          "no": 12,
+          "name": "Akram Tawfik",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Hussein El Shahat",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Taher Mohamed Taher",
+          "pos": "Attacker"
+        },
+        {
+          "no": 27,
+          "name": "Aqtay Abdallah",
+          "pos": "Attacker"
+        },
+        {
+          "no": 1,
+          "name": "Mohamed El Shenawy",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Yassin Marei",
+          "pos": "Defender"
+        },
+        {
+          "no": 22,
+          "name": "Emam Ashour",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "Omar Moawad",
+          "pos": "Attacker"
+        },
+        {
+          "no": 26,
+          "name": "Amr El Gazar",
+          "pos": "Defender"
+        },
+        {
+          "no": 38,
+          "name": "Mohamed Abdallah",
+          "pos": "Attacker"
+        },
+        {
+          "no": 20,
+          "name": "Youssef Belammari",
+          "pos": "Defender"
+        },
+        {
+          "no": "",
+          "name": "Samy Komsan",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Primeiro de Agosto",
+      "starting": [
+        {
+          "no": 22,
+          "name": "Anselmo Mbala",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Milton",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Venâncio Kukula",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Bonifácio Caetano",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Mabele",
+          "pos": "Defender"
+        },
+        {
+          "no": 7,
+          "name": "Mabilson",
+          "pos": "Attacker"
+        },
+        {
+          "no": 8,
+          "name": "Axel Gaudencio",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 16,
+          "name": "José Macaia",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Fernandinho",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Dago Tshibamba",
+          "pos": "Attacker"
+        },
+        {
+          "no": 19,
+          "name": "Paxi",
+          "pos": "Defender"
+        }
+      ],
+      "subs": [
+        {
+          "no": 1,
+          "name": "Nuno",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 10,
+          "name": "Calebi Yanda",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 28,
+          "name": "Felix Bulaya",
+          "pos": "Attacker"
+        },
+        {
+          "no": 20,
+          "name": "Tombé",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Robson",
+          "pos": "Attacker"
+        },
+        {
+          "no": 21,
+          "name": "Paulo Costa",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Luciano Santos",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Clíver",
+          "pos": "Attacker"
+        },
+        {
+          "no": 23,
+          "name": "Aspirina",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Filipe Nzanza",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Cairo International Stadium"
+}
