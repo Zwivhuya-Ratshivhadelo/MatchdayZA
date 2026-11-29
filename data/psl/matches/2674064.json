@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Siwelele",
-  "updated": "2026-11-29T18:07:22+02:00",
+  "updated": "2026-11-29T18:09:27+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "4'",
+  "minute": "7'",
   "events": [
     {
       "minute": "0'",
@@ -17,7 +17,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
@@ -32,13 +32,13 @@
     },
     {
       "label": "Offsides",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
       "label": "Fouls",
       "home": "0",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Yellow Cards",
