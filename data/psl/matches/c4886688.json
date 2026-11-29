@@ -2,7 +2,7 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "71'",
+  "minute": "73'",
   "home_score": 2,
   "away_score": 2,
   "events": [
@@ -115,8 +115,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "251",
-      "away": "269"
+      "home": "260",
+      "away": "272"
     },
     {
       "label": "Shots Off Target",
@@ -145,8 +145,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "293",
-      "away": "323"
+      "home": "303",
+      "away": "327"
     },
     {
       "label": "Shots Outside The Box",
@@ -161,7 +161,7 @@
     {
       "label": "Expected Assists",
       "home": "0.83",
-      "away": "0.51"
+      "away": "0.52"
     },
     {
       "label": "Crosses Completed",
@@ -170,17 +170,17 @@
     },
     {
       "label": "Passes Own Half",
-      "home": "152",
-      "away": "145"
+      "home": "157",
+      "away": "147"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "151",
-      "away": "184"
+      "home": "156",
+      "away": "186"
     },
     {
       "label": "Long Passes Completed",
-      "home": "27/49 (55%)",
+      "home": "28/50 (56%)",
       "away": "14/33 (42%)"
     },
     {
@@ -191,12 +191,12 @@
     {
       "label": "Passes Into Final Third",
       "home": "63",
-      "away": "65"
+      "away": "66"
     },
     {
       "label": "Backward Passes",
-      "home": "56",
-      "away": "53"
+      "home": "60",
+      "away": "54"
     },
     {
       "label": "Interceptions",
@@ -220,7 +220,7 @@
     },
     {
       "label": "Clearances",
-      "home": "11",
+      "home": "12",
       "away": "13"
     },
     {
@@ -265,8 +265,8 @@
     },
     {
       "label": "Possession Lost",
-      "home": "73",
-      "away": "82"
+      "home": "74",
+      "away": "83"
     },
     {
       "label": "Fouls",
