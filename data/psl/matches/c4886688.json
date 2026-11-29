@@ -2,10 +2,16 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "83'",
+  "minute": "85'",
   "home_score": 2,
   "away_score": 2,
   "events": [
+    {
+      "minute": "84'",
+      "type": "yellow",
+      "team": "Orlando Pirates",
+      "player": "Simphiwe Masilela"
+    },
     {
       "minute": "63'",
       "type": "goal",
@@ -65,7 +71,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "9",
+      "home": "10",
       "away": "10"
     },
     {
@@ -75,8 +81,8 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "11",
-      "away": "14"
+      "home": "12",
+      "away": "15"
     },
     {
       "label": "Goal Kicks",
@@ -86,7 +92,7 @@
     {
       "label": "Yellow Cards",
       "home": "0",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Red Cards",
@@ -115,8 +121,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "280",
-      "away": "290"
+      "home": "286",
+      "away": "293"
     },
     {
       "label": "Shots Off Target",
@@ -145,8 +151,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "329",
-      "away": "348"
+      "home": "337",
+      "away": "356"
     },
     {
       "label": "Shots Outside The Box",
@@ -170,18 +176,18 @@
     },
     {
       "label": "Passes Own Half",
-      "home": "169",
-      "away": "157"
+      "home": "171",
+      "away": "161"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "174",
-      "away": "198"
+      "home": "180",
+      "away": "202"
     },
     {
       "label": "Long Passes Completed",
-      "home": "29/52 (56%)",
-      "away": "16/37 (43%)"
+      "home": "29/53 (55%)",
+      "away": "17/40 (42%)"
     },
     {
       "label": "Key Passes",
@@ -190,17 +196,17 @@
     },
     {
       "label": "Passes Into Final Third",
-      "home": "72",
+      "home": "74",
       "away": "69"
     },
     {
       "label": "Backward Passes",
-      "home": "62",
-      "away": "57"
+      "home": "64",
+      "away": "58"
     },
     {
       "label": "Interceptions",
-      "home": "18",
+      "home": "21",
       "away": "1"
     },
     {
@@ -216,11 +222,11 @@
     {
       "label": "Tackles Won",
       "home": "7/11 (64%)",
-      "away": "6/11 (55%)"
+      "away": "7/12 (58%)"
     },
     {
       "label": "Clearances",
-      "home": "13",
+      "home": "14",
       "away": "16"
     },
     {
@@ -230,32 +236,32 @@
     },
     {
       "label": "Duels Won",
-      "home": "30",
-      "away": "25"
+      "home": "33",
+      "away": "26"
     },
     {
       "label": "Aerial Duels Won",
-      "home": "5/8 (62%)",
-      "away": "3/8 (38%)"
+      "home": "6/10 (60%)",
+      "away": "3/10 (30%)"
     },
     {
       "label": "Ground Duels Won",
-      "home": "25/47 (53%)",
-      "away": "22/47 (47%)"
+      "home": "27/50 (54%)",
+      "away": "23/50 (46%)"
     },
     {
       "label": "Was Fouled",
-      "home": "9",
+      "home": "10",
       "away": "10"
     },
     {
       "label": "Successful Dribbles",
-      "home": "5/7 (71%)",
+      "home": "6/9 (67%)",
       "away": "2/5 (40%)"
     },
     {
       "label": "Was Dribbled Past",
-      "home": "2",
+      "home": "3",
       "away": "3"
     },
     {
@@ -265,13 +271,13 @@
     },
     {
       "label": "Possession Lost",
-      "home": "84",
-      "away": "89"
+      "home": "87",
+      "away": "95"
     },
     {
       "label": "Fouls",
-      "home": "11",
-      "away": "9"
+      "home": "12",
+      "away": "10"
     }
   ],
   "lineups": [
@@ -453,6 +459,11 @@
           "pos": "Defender"
         },
         {
+          "no": 16,
+          "name": "Thalente Mbatha",
+          "pos": "Midfielder"
+        },
+        {
           "no": 21,
           "name": "Bheki Mabuza",
           "pos": "Attacker"
@@ -471,11 +482,6 @@
           "no": 2,
           "name": "Mpho Chabatsane",
           "pos": "Defender"
-        },
-        {
-          "no": 16,
-          "name": "Thalente Mbatha",
-          "pos": "Midfielder"
         },
         {
           "no": 26,
