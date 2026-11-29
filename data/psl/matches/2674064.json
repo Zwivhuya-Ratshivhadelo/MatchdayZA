@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Siwelele",
-  "updated": "2026-11-29T19:46:04+02:00",
+  "updated": "2026-11-29T19:48:10+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "84'",
+  "minute": "86'",
   "events": [
+    {
+      "minute": "86'",
+      "type": "sub",
+      "team": "Siwelele",
+      "player_in": "Zakhele Lepasa",
+      "player_out": "Sphesihle Jeza"
+    },
+    {
+      "minute": "85'",
+      "type": "sub",
+      "team": "Siwelele",
+      "player_in": "Relebogile Mokhuoane",
+      "player_out": "Shadrack Kobedi"
+    },
     {
       "minute": "81'",
       "type": "sub",
@@ -75,7 +89,7 @@
     {
       "label": "Shots",
       "home": "14",
-      "away": "6"
+      "away": "7"
     },
     {
       "label": "Shots on target",
