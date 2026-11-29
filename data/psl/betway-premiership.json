@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-11-29T19:54:25+02:00",
+  "updated": "2026-11-29T19:55:29+02:00",
   "log": [
     {
       "pos": 1,
@@ -1127,10 +1127,10 @@
       "venue": "Peter Mokaba Stadium, Polokwane",
       "match_id": "2674064",
       "url": "https://www.psl.co.za/matchcentre/detail/2674064-sekhukhune-united-vs-siwelele",
-      "latest": "86' Sub, Siwelele: Zakhele Lepasa on for Sphesihle Jeza",
+      "latest": "90+4' Full time",
       "home_score": 0,
       "away_score": 0,
-      "status": "LIVE",
+      "status": "FT",
       "minute": "90+1'"
     }
   ],
