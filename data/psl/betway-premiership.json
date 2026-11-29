@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-11-29T18:01:06+02:00",
+  "updated": "2026-11-29T18:03:11+02:00",
   "log": [
     {
       "pos": 1,
@@ -1119,18 +1119,22 @@
       "away_score": 1,
       "status": "FT",
       "minute": "90+1'"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "Sekhukhune United",
       "away": "Siwelele",
       "date": "2026-11-29T18:00:00+02:00",
       "venue": "Peter Mokaba Stadium, Polokwane",
-      "status": "NS",
       "match_id": "2674064",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674064"
-    },
+      "url": "https://www.psl.co.za/matchcentre/detail/2674064-sekhukhune-united-vs-siwelele",
+      "latest": "0' Kick-off",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "0'"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Marumo Gallants",
       "away": "Chippa United",

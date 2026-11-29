@@ -1,13 +1,12 @@
 {
-  "time": "2026-11-29T18:00:32+02:00",
-  "links_found": 5,
+  "time": "2026-11-29T18:03:10+02:00",
+  "links_found": 6,
   "games": [
     {
       "game": "Sekhukhune United v Siwelele",
       "kickoff": "2026-11-29T18:00:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674064",
-      "page": "NS None-None, line-ups 2",
-      "365scores": "NS None-None "
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674064-sekhukhune-united-vs-siwelele",
+      "page": "LIVE 0-0, line-ups 2"
     }
   ]
 }
