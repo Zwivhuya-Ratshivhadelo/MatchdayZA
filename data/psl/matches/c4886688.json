@@ -2,7 +2,7 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "57'",
+  "minute": "59'",
   "home_score": 2,
   "away_score": 1,
   "events": [
@@ -55,7 +55,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "6",
+      "home": "7",
       "away": "6"
     },
     {
@@ -90,7 +90,7 @@
     },
     {
       "label": "Total Shots",
-      "home": "9",
+      "home": "10",
       "away": "5"
     },
     {
@@ -105,12 +105,12 @@
     },
     {
       "label": "Passes Completed",
-      "home": "201",
+      "home": "203",
       "away": "234"
     },
     {
       "label": "Shots Off Target",
-      "home": "3",
+      "home": "4",
       "away": "3"
     },
     {
@@ -130,12 +130,12 @@
     },
     {
       "label": "Shots Inside The Box",
-      "home": "6",
+      "home": "7",
       "away": "4"
     },
     {
       "label": "Total Passes",
-      "home": "229",
+      "home": "232",
       "away": "279"
     },
     {
@@ -165,7 +165,7 @@
     },
     {
       "label": "Passes Opposition Half",
-      "home": "120",
+      "home": "123",
       "away": "159"
     },
     {
@@ -180,7 +180,7 @@
     },
     {
       "label": "Passes Into Final Third",
-      "home": "51",
+      "home": "52",
       "away": "54"
     },
     {
@@ -211,7 +211,7 @@
     {
       "label": "Clearances",
       "home": "10",
-      "away": "11"
+      "away": "12"
     },
     {
       "label": "Error Led To Goal",
@@ -220,7 +220,7 @@
     },
     {
       "label": "Duels Won",
-      "home": "22",
+      "home": "23",
       "away": "18"
     },
     {
@@ -230,12 +230,12 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "18/34 (53%)",
-      "away": "16/34 (47%)"
+      "home": "19/35 (54%)",
+      "away": "16/35 (46%)"
     },
     {
       "label": "Was Fouled",
-      "home": "6",
+      "home": "7",
       "away": "6"
     },
     {
@@ -255,13 +255,13 @@
     },
     {
       "label": "Possession Lost",
-      "home": "57",
+      "home": "58",
       "away": "68"
     },
     {
       "label": "Fouls",
       "home": "7",
-      "away": "6"
+      "away": "7"
     }
   ],
   "lineups": [
@@ -326,6 +326,11 @@
       ],
       "subs": [
         {
+          "no": 12,
+          "name": "Shomari Kapombe",
+          "pos": "Defender"
+        },
+        {
           "no": 28,
           "name": "Hussein Abel Thomas",
           "pos": "Goalkeeper"
@@ -338,11 +343,6 @@
         {
           "no": 15,
           "name": "David Kameta",
-          "pos": "Defender"
-        },
-        {
-          "no": 12,
-          "name": "Shomari Kapombe",
           "pos": "Defender"
         },
         {
