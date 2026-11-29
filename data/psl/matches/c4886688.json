@@ -2,7 +2,7 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "43'",
+  "minute": "45'",
   "home_score": 2,
   "away_score": 0,
   "events": [
@@ -35,8 +35,8 @@
     },
     {
       "label": "Attacks",
-      "home": "34",
-      "away": "37"
+      "home": "36",
+      "away": "40"
     },
     {
       "label": "Corners",
@@ -75,28 +75,28 @@
     },
     {
       "label": "Expected Goals",
-      "home": "0.16",
+      "home": "0.32",
       "away": "0.05"
     },
     {
       "label": "Total Shots",
-      "home": "5",
+      "home": "6",
       "away": "2"
     },
     {
       "label": "Shots On Target",
-      "home": "1",
+      "home": "2",
       "away": "0"
     },
     {
       "label": "Big Chances Created",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
       "label": "Passes Completed",
       "home": "150",
-      "away": "166"
+      "away": "167"
     },
     {
       "label": "Shots Off Target",
@@ -115,18 +115,18 @@
     },
     {
       "label": "Expected Goals On Target",
-      "home": "0.54",
+      "home": "0.77",
       "away": "0"
     },
     {
       "label": "Shots Inside The Box",
-      "home": "2",
+      "home": "3",
       "away": "1"
     },
     {
       "label": "Total Passes",
       "home": "168",
-      "away": "199"
+      "away": "200"
     },
     {
       "label": "Shots Outside The Box",
@@ -146,7 +146,7 @@
     {
       "label": "Passes Own Half",
       "home": "101",
-      "away": "105"
+      "away": "106"
     },
     {
       "label": "Passes Opposition Half",
@@ -171,7 +171,7 @@
     {
       "label": "Backward Passes",
       "home": "25",
-      "away": "33"
+      "away": "34"
     },
     {
       "label": "Interceptions",
@@ -181,7 +181,7 @@
     {
       "label": "Expected Goals Conceded",
       "home": "0.05",
-      "away": "0.16"
+      "away": "0.32"
     },
     {
       "label": "Tackles Won",
