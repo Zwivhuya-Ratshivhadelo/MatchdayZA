@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Siwelele",
-  "updated": "2026-11-29T19:41:54+02:00",
+  "updated": "2026-11-29T19:43:59+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "79'",
+  "minute": "81'",
   "events": [
+    {
+      "minute": "81'",
+      "type": "sub",
+      "team": "Sekhukhune United",
+      "player_in": "Mcedi Vandala",
+      "player_out": "Ellis Rammala"
+    },
+    {
+      "minute": "81'",
+      "type": "sub",
+      "team": "Sekhukhune United",
+      "player_in": "Siyabonga Ndlozi",
+      "player_out": "Nyiko Mobbie"
+    },
     {
       "minute": "67'",
       "type": "sub",
@@ -60,17 +74,17 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "13",
+      "home": "14",
       "away": "6"
     },
     {
       "label": "Shots on target",
-      "home": "3",
+      "home": "4",
       "away": "1"
     },
     {
       "label": "Corners",
-      "home": "12",
+      "home": "13",
       "away": "3"
     },
     {
@@ -80,7 +94,7 @@
     },
     {
       "label": "Fouls",
-      "home": "7",
+      "home": "8",
       "away": "11"
     },
     {
