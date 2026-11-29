@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-11-29T22:00:37+02:00",
+  "updated": "2026-11-29T23:00:33+02:00",
   "log": [],
   "groups": [
     {
@@ -1717,10 +1717,9 @@
       "away": "Horoya AC",
       "date": "2026-11-29T21:00:00+02:00",
       "match_id": "c4886686",
-      "status": "LIVE",
+      "status": "FT",
       "home_score": 0,
       "away_score": 0,
-      "minute": "HT",
       "venue": "Stade Amahoro"
     }
   ],
@@ -1789,6 +1788,63 @@
       "match_id": "c4886685",
       "status": "NS",
       "venue": "Stade Olympique de Nouakchott"
+    },
+    {
+      "home": "Pyramids",
+      "away": "Al Hilal Omdurman",
+      "date": "2026-12-18T19:00:00+02:00",
+      "match_id": "c4886669",
+      "status": "NS"
+    },
+    {
+      "home": "Maghreb Fès",
+      "away": "Horoya AC",
+      "date": "2026-12-18T19:00:00+02:00",
+      "match_id": "c4886671",
+      "status": "NS"
+    },
+    {
+      "home": "RSB Berkane",
+      "away": "Simba SC",
+      "date": "2026-12-18T19:00:00+02:00",
+      "match_id": "c4886672",
+      "status": "NS"
+    },
+    {
+      "home": "Colombe",
+      "away": "Orlando Pirates",
+      "date": "2026-12-18T19:00:00+02:00",
+      "match_id": "c4886673",
+      "status": "NS",
+      "sa": true
+    },
+    {
+      "home": "Zamalek SC",
+      "away": "Young Africans",
+      "date": "2026-12-18T19:00:00+02:00",
+      "match_id": "c4886674",
+      "status": "NS"
+    },
+    {
+      "home": "Club Africain Tunis",
+      "away": "MC Alger",
+      "date": "2026-12-18T19:00:00+02:00",
+      "match_id": "c4886675",
+      "status": "NS"
+    },
+    {
+      "home": "Esperance ST",
+      "away": "Petro Luanda",
+      "date": "2026-12-18T19:00:00+02:00",
+      "match_id": "c4886676",
+      "status": "NS"
+    },
+    {
+      "home": "Wiliete SC",
+      "away": "FC Nouadhibou",
+      "date": "2026-12-18T19:00:00+02:00",
+      "match_id": "c4886677",
+      "status": "NS"
     }
   ]
 }

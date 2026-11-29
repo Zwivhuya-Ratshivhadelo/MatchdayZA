@@ -2,10 +2,26 @@
   "home": "USM Alger",
   "away": "AS Real Bamako",
   "status": "LIVE",
-  "minute": "HT",
-  "home_score": 0,
+  "minute": "90+10'",
+  "home_score": 1,
   "away_score": 0,
   "events": [
+    {
+      "minute": "80'",
+      "type": "goal",
+      "team": "USM Alger",
+      "player": "Ahmed Khaldi",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "minute": "52'",
+      "type": "yellow",
+      "team": "AS Real Bamako",
+      "player": "Boubacar Junior Traoré"
+    },
     {
       "minute": "24'",
       "type": "yellow",
@@ -22,43 +38,43 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "70%",
-      "away": "30%"
+      "home": "68%",
+      "away": "32%"
     },
     {
       "label": "Attacks",
-      "home": "34",
-      "away": "30"
+      "home": "67",
+      "away": "61"
     },
     {
       "label": "Corners",
-      "home": "4",
-      "away": "4"
-    },
-    {
-      "label": "Free Kicks",
       "home": "12",
       "away": "5"
     },
     {
+      "label": "Free Kicks",
+      "home": "18",
+      "away": "8"
+    },
+    {
       "label": "Offsides",
-      "home": "1",
+      "home": "2",
       "away": "1"
     },
     {
       "label": "Throw-Ins",
-      "home": "10",
-      "away": "8"
+      "home": "19",
+      "away": "19"
     },
     {
       "label": "Goal Kicks",
-      "home": "4",
-      "away": "7"
+      "home": "11",
+      "away": "14"
     },
     {
       "label": "Yellow Cards",
       "home": "1",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Red Cards",
@@ -67,13 +83,13 @@
     },
     {
       "label": "Total Shots",
-      "home": "9",
-      "away": "3"
+      "home": "19",
+      "away": "12"
     },
     {
       "label": "Shots On Target",
-      "home": "1",
-      "away": "0"
+      "home": "5",
+      "away": "3"
     },
     {
       "label": "Big Chances Created",
@@ -82,17 +98,17 @@
     },
     {
       "label": "Passes Completed",
-      "home": "228",
-      "away": "79"
+      "home": "445",
+      "away": "168"
     },
     {
       "label": "Shots Off Target",
-      "home": "7",
-      "away": "3"
+      "home": "12",
+      "away": "9"
     },
     {
       "label": "Shots Blocked",
-      "home": "1",
+      "home": "2",
       "away": "0"
     },
     {
@@ -102,28 +118,28 @@
     },
     {
       "label": "Total Passes",
-      "home": "264",
-      "away": "111"
+      "home": "541",
+      "away": "247"
     },
     {
       "label": "Goalkeeper Saves",
-      "home": "0",
-      "away": "1"
+      "home": "3",
+      "away": "4"
     },
     {
       "label": "Tackles Won",
-      "home": "8/10 (80%)",
-      "away": "6/13 (46%)"
+      "home": "13/18 (72%)",
+      "away": "12/22 (55%)"
     },
     {
       "label": "Clearances",
-      "home": "11",
-      "away": "20"
+      "home": "21",
+      "away": "36"
     },
     {
       "label": "Was Fouled",
-      "home": "12",
-      "away": "5"
+      "home": "18",
+      "away": "8"
     },
     {
       "label": "Was Dribbled Past",
@@ -132,8 +148,8 @@
     },
     {
       "label": "Fouls",
-      "home": "5",
-      "away": "12"
+      "home": "8",
+      "away": "18"
     }
   ],
   "lineups": [
@@ -198,18 +214,8 @@
       ],
       "subs": [
         {
-          "no": 16,
-          "name": "Mohamed Hadid",
-          "pos": "Goalkeeper"
-        },
-        {
           "no": 19,
           "name": "Saâdi Radouani",
-          "pos": "Defender"
-        },
-        {
-          "no": 23,
-          "name": "Ilyes Chetti",
           "pos": "Defender"
         },
         {
@@ -223,13 +229,23 @@
           "pos": "Midfielder"
         },
         {
-          "no": 11,
-          "name": "Glody Likonza",
+          "no": 9,
+          "name": "Farid Boulaya",
           "pos": "Midfielder"
         },
         {
-          "no": 9,
-          "name": "Farid Boulaya",
+          "no": 16,
+          "name": "Mohamed Hadid",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 23,
+          "name": "Ilyes Chetti",
+          "pos": "Defender"
+        },
+        {
+          "no": 11,
+          "name": "Glody Likonza",
           "pos": "Midfielder"
         },
         {
@@ -310,6 +326,16 @@
       ],
       "subs": [
         {
+          "no": 21,
+          "name": "Souraka Camara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Souleymane Kaba",
+          "pos": "Attacker"
+        },
+        {
           "no": 22,
           "name": "Sory Ibourahim Diallo",
           "pos": "Goalkeeper"
@@ -320,11 +346,6 @@
           "pos": "Defender"
         },
         {
-          "no": 21,
-          "name": "Souraka Camara",
-          "pos": "Midfielder"
-        },
-        {
           "no": 27,
           "name": "Abdoulaye Gueye",
           "pos": "Midfielder"
@@ -332,11 +353,6 @@
         {
           "no": 10,
           "name": "Sidy Diarra",
-          "pos": "Attacker"
-        },
-        {
-          "no": 7,
-          "name": "Souleymane Kaba",
           "pos": "Attacker"
         },
         {
