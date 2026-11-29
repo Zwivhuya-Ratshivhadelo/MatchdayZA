@@ -2,20 +2,20 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "2'",
+  "minute": "4'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
   "stats": [
     {
       "label": "Possession",
-      "home": "29%",
-      "away": "71%"
+      "home": "27%",
+      "away": "73%"
     },
     {
       "label": "Attacks",
       "home": "1",
-      "away": "3"
+      "away": "5"
     },
     {
       "label": "Corners",
@@ -24,7 +24,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
@@ -69,13 +69,28 @@
     },
     {
       "label": "Passes Completed",
-      "home": "2",
-      "away": "4"
+      "home": "5",
+      "away": "16"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
     },
     {
       "label": "Total Passes",
-      "home": "2",
-      "away": "5"
+      "home": "6",
+      "away": "19"
     },
     {
       "label": "Expected Assists",
@@ -84,13 +99,28 @@
     },
     {
       "label": "Passes Own Half",
+      "home": "5",
+      "away": "11"
+    },
+    {
+      "label": "Passes Opposition Half",
       "home": "2",
-      "away": "5"
+      "away": "8"
+    },
+    {
+      "label": "Long Passes Completed",
+      "home": "1/2 (50%)",
+      "away": "0/2 (0%)"
+    },
+    {
+      "label": "Passes Into Final Third",
+      "home": "0",
+      "away": "1"
     },
     {
       "label": "Backward Passes",
       "home": "1",
-      "away": "2"
+      "away": "7"
     },
     {
       "label": "Interceptions",
@@ -103,13 +133,33 @@
       "away": "1"
     },
     {
+      "label": "Duels Won",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "1",
+      "away": "0"
+    },
+    {
       "label": "Was Dribbled Past",
       "home": "0",
       "away": "0"
     },
     {
+      "label": "Final Third Possession Won",
+      "home": "0",
+      "away": "1"
+    },
+    {
       "label": "Possession Lost",
-      "home": "1",
+      "home": "3",
+      "away": "3"
+    },
+    {
+      "label": "Fouls",
+      "home": "0",
       "away": "1"
     }
   ],
