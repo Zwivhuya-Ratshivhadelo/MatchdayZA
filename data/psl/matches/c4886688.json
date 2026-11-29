@@ -1,19 +1,64 @@
 {
   "home": "Simba SC",
   "away": "Orlando Pirates",
-  "status": "NS",
-  "minute": null,
-  "home_score": null,
-  "away_score": null,
+  "status": "LIVE",
+  "minute": "2'",
+  "home_score": 0,
+  "away_score": 0,
   "events": [],
   "stats": [
     {
       "label": "Possession",
-      "home": "50%",
-      "away": "50%"
+      "home": "29%",
+      "away": "71%"
+    },
+    {
+      "label": "Attacks",
+      "home": "1",
+      "away": "3"
+    },
+    {
+      "label": "Corners",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "0",
+      "away": "0"
     },
     {
       "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Shots On Target",
       "home": "0",
       "away": "0"
     },
@@ -23,9 +68,49 @@
       "away": "0"
     },
     {
+      "label": "Passes Completed",
+      "home": "2",
+      "away": "4"
+    },
+    {
+      "label": "Total Passes",
+      "home": "2",
+      "away": "5"
+    },
+    {
+      "label": "Expected Assists",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Own Half",
+      "home": "2",
+      "away": "5"
+    },
+    {
+      "label": "Backward Passes",
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "label": "Interceptions",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Clearances",
+      "home": "0",
+      "away": "1"
+    },
+    {
       "label": "Was Dribbled Past",
       "home": "0",
       "away": "0"
+    },
+    {
+      "label": "Possession Lost",
+      "home": "1",
+      "away": "1"
     }
   ],
   "lineups": [
@@ -155,13 +240,13 @@
           "pos": "Attacker"
         },
         {
-          "no": 6,
-          "name": "Lebone Seema",
+          "no": 37,
+          "name": "Sbangani Zulu",
           "pos": "Defender"
         },
         {
-          "no": 37,
-          "name": "Sbangani Zulu",
+          "no": 6,
+          "name": "Lebone Seema",
           "pos": "Defender"
         },
         {
@@ -180,8 +265,8 @@
           "pos": "Midfielder"
         },
         {
-          "no": 12,
-          "name": "Oswin Appollis",
+          "no": 11,
+          "name": "Tshepang Moremi",
           "pos": "Attacker"
         },
         {
@@ -190,8 +275,8 @@
           "pos": "Midfielder"
         },
         {
-          "no": 11,
-          "name": "Tshepang Moremi",
+          "no": 12,
+          "name": "Oswin Appollis",
           "pos": "Attacker"
         },
         {
