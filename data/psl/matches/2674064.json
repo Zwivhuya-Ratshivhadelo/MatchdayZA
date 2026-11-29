@@ -3,7 +3,7 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Siwelele",
-  "updated": "2026-11-29T18:51:23+02:00",
+  "updated": "2026-11-29T18:53:28+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
@@ -207,11 +207,6 @@
           "pos": "Midfielder"
         },
         {
-          "no": "17",
-          "name": "S Jeza",
-          "pos": "Midfielder"
-        },
-        {
           "no": "36",
           "name": "T Letshedi",
           "pos": "Midfielder"
@@ -219,6 +214,11 @@
         {
           "no": "19",
           "name": "H Issah",
+          "pos": "Striker"
+        },
+        {
+          "no": "17",
+          "name": "S Jeza",
           "pos": "Striker"
         }
       ],
