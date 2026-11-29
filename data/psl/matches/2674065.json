@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Marumo Gallants",
   "away": "Richards Bay",
-  "updated": "2026-11-29T17:00:33+02:00",
+  "updated": "2026-11-29T17:02:39+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "67'",
+  "minute": "72'",
   "events": [
+    {
+      "minute": "72'",
+      "type": "sub",
+      "team": "Marumo Gallants",
+      "player_in": "Onke Moletshe",
+      "player_out": "Samkele Sihlali"
+    },
     {
       "minute": "67'",
       "type": "goal",
@@ -42,8 +49,8 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "11",
-      "away": "4"
+      "home": "13",
+      "away": "5"
     },
     {
       "label": "Shots on target",

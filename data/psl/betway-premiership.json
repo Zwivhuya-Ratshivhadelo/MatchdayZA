@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-11-29T17:00:33+02:00",
+  "updated": "2026-11-29T17:02:39+02:00",
   "log": [
     {
       "pos": 1,
@@ -1114,11 +1114,11 @@
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "match_id": "2674065",
       "url": "https://www.psl.co.za/matchcentre/detail/2674065-marumo-gallants-vs-richards-bay",
-      "latest": "67' Goal, Nqaba Xulu (Richards Bay)",
+      "latest": "72' Sub, Marumo Gallants: Onke Moletshe on for Samkele Sihlali",
       "home_score": 0,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "67'"
+      "minute": "72'"
     }
   ],
   "fixtures": [
