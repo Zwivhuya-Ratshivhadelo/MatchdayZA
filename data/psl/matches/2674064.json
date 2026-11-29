@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Siwelele",
-  "updated": "2026-11-29T19:14:32+02:00",
+  "updated": "2026-11-29T19:16:37+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "52'",
+  "minute": "54'",
   "events": [
+    {
+      "minute": "54'",
+      "type": "sub",
+      "team": "Siwelele",
+      "player_in": "Manelis Mazibuko",
+      "player_out": "Maliele Pule"
+    },
     {
       "minute": "45'",
       "type": "second_half"
@@ -32,7 +39,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "9",
+      "home": "10",
       "away": "3"
     },
     {
