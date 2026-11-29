@@ -1,12 +1,12 @@
 {
-  "time": "2026-11-29T17:24:38+02:00",
-  "links_found": 6,
+  "time": "2026-11-29T17:29:55+02:00",
+  "links_found": 5,
   "games": [
     {
-      "game": "Marumo Gallants v Richards Bay",
-      "kickoff": "2026-11-29T15:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674065-marumo-gallants-vs-richards-bay",
-      "page": "FT 0-1, line-ups 2"
+      "game": "Sekhukhune United v Siwelele",
+      "kickoff": "2026-11-29T18:00:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674064",
+      "page": "NS None-None, line-ups 0"
     }
   ]
 }
