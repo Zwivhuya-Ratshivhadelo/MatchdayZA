@@ -2,7 +2,7 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "47'",
+  "minute": "49'",
   "home_score": 2,
   "away_score": 0,
   "events": [
@@ -41,12 +41,12 @@
     {
       "label": "Corners",
       "home": "3",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Free Kicks",
       "home": "5",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Offsides",
@@ -60,7 +60,7 @@
     },
     {
       "label": "Goal Kicks",
-      "home": "3",
+      "home": "4",
       "away": "5"
     },
     {
@@ -76,12 +76,12 @@
     {
       "label": "Expected Goals",
       "home": "0.94",
-      "away": "0.05"
+      "away": "0.14"
     },
     {
       "label": "Total Shots",
       "home": "8",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Shots On Target",
@@ -95,8 +95,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "167",
-      "away": "200"
+      "home": "169",
+      "away": "204"
     },
     {
       "label": "Shots Off Target",
@@ -106,7 +106,7 @@
     {
       "label": "Shots Blocked",
       "home": "3",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Hit Woodwork",
@@ -121,12 +121,12 @@
     {
       "label": "Shots Inside The Box",
       "home": "5",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Total Passes",
-      "home": "189",
-      "away": "240"
+      "home": "193",
+      "away": "244"
     },
     {
       "label": "Shots Outside The Box",
@@ -141,41 +141,41 @@
     {
       "label": "Expected Assists",
       "home": "0.58",
-      "away": "0.09"
+      "away": "0.17"
     },
     {
       "label": "Crosses Completed",
       "home": "2/8 (25%)",
-      "away": "0/1 (0%)"
+      "away": "2/3 (67%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "108",
-      "away": "120"
+      "home": "111",
+      "away": "122"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "89",
-      "away": "121"
+      "home": "90",
+      "away": "125"
     },
     {
       "label": "Long Passes Completed",
-      "home": "18/32 (56%)",
-      "away": "9/22 (41%)"
+      "home": "18/34 (53%)",
+      "away": "10/23 (43%)"
     },
     {
       "label": "Key Passes",
       "home": "6",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Passes Into Final Third",
       "home": "38",
-      "away": "42"
+      "away": "43"
     },
     {
       "label": "Backward Passes",
-      "home": "31",
+      "home": "32",
       "away": "42"
     },
     {
@@ -185,7 +185,7 @@
     },
     {
       "label": "Expected Goals Conceded",
-      "home": "0.05",
+      "home": "0.14",
       "away": "0.94"
     },
     {
@@ -211,12 +211,12 @@
     {
       "label": "Duels Won",
       "home": "19",
-      "away": "14"
+      "away": "15"
     },
     {
       "label": "Aerial Duels Won",
-      "home": "2/3 (67%)",
-      "away": "1/3 (33%)"
+      "home": "2/4 (50%)",
+      "away": "2/4 (50%)"
     },
     {
       "label": "Ground Duels Won",
@@ -226,7 +226,7 @@
     {
       "label": "Was Fouled",
       "home": "5",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Successful Dribbles",
@@ -245,12 +245,12 @@
     },
     {
       "label": "Possession Lost",
-      "home": "46",
-      "away": "58"
+      "home": "48",
+      "away": "59"
     },
     {
       "label": "Fouls",
-      "home": "5",
+      "home": "6",
       "away": "5"
     }
   ],
