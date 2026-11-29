@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Marumo Gallants",
   "away": "Richards Bay",
-  "updated": "2026-11-29T17:08:56+02:00",
+  "updated": "2026-11-29T17:11:02+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "78'",
+  "minute": "79'",
   "events": [
     {
       "minute": "78'",
@@ -77,7 +77,7 @@
     {
       "label": "Fouls",
       "home": "8",
-      "away": "11"
+      "away": "12"
     },
     {
       "label": "Yellow Cards",
