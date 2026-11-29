@@ -2,7 +2,7 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "81'",
+  "minute": "83'",
   "home_score": 2,
   "away_score": 2,
   "events": [
@@ -66,7 +66,7 @@
     {
       "label": "Free Kicks",
       "home": "9",
-      "away": "9"
+      "away": "10"
     },
     {
       "label": "Offsides",
@@ -75,7 +75,7 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "10",
+      "home": "11",
       "away": "14"
     },
     {
@@ -115,7 +115,7 @@
     },
     {
       "label": "Passes Completed",
-      "home": "278",
+      "home": "280",
       "away": "290"
     },
     {
@@ -145,7 +145,7 @@
     },
     {
       "label": "Total Passes",
-      "home": "327",
+      "home": "329",
       "away": "348"
     },
     {
@@ -160,22 +160,22 @@
     },
     {
       "label": "Expected Assists",
-      "home": "1.13",
+      "home": "1.15",
       "away": "0.54"
     },
     {
       "label": "Crosses Completed",
-      "home": "5/13 (38%)",
+      "home": "6/14 (43%)",
       "away": "2/7 (29%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "168",
+      "home": "169",
       "away": "157"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "172",
+      "home": "174",
       "away": "198"
     },
     {
@@ -190,7 +190,7 @@
     },
     {
       "label": "Passes Into Final Third",
-      "home": "71",
+      "home": "72",
       "away": "69"
     },
     {
@@ -231,7 +231,7 @@
     {
       "label": "Duels Won",
       "home": "30",
-      "away": "24"
+      "away": "25"
     },
     {
       "label": "Aerial Duels Won",
@@ -240,13 +240,13 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "25/46 (54%)",
-      "away": "21/46 (46%)"
+      "home": "25/47 (53%)",
+      "away": "22/47 (47%)"
     },
     {
       "label": "Was Fouled",
       "home": "9",
-      "away": "9"
+      "away": "10"
     },
     {
       "label": "Successful Dribbles",
@@ -265,12 +265,12 @@
     },
     {
       "label": "Possession Lost",
-      "home": "83",
+      "home": "84",
       "away": "89"
     },
     {
       "label": "Fouls",
-      "home": "10",
+      "home": "11",
       "away": "9"
     }
   ],
