@@ -1,0 +1,328 @@
+{
+  "home": "USM Alger",
+  "away": "AS Real Bamako",
+  "status": "LIVE",
+  "minute": "1'",
+  "home_score": 0,
+  "away_score": 0,
+  "events": [],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Attacks",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Corners",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "USM Alger",
+      "starting": [
+        {
+          "no": 30,
+          "name": "Oussama Benbot",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 20,
+          "name": "Rayane Abdelmadjid Mahrouz",
+          "pos": "Defender"
+        },
+        {
+          "no": 28,
+          "name": "Achref Abada",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Che Malone Junior",
+          "pos": "Defender"
+        },
+        {
+          "no": 12,
+          "name": "Haithem Loucif",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Abdelraouf Benguit",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Dhirar Bensaadallah",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Ghiles Guenaoui",
+          "pos": "Attacker"
+        },
+        {
+          "no": 17,
+          "name": "Aimé Tendeng",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Ahmed Khaldi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 15,
+          "name": "Mohamed El Amine Ramdaoui",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 16,
+          "name": "Mohamed Hadid",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 19,
+          "name": "Saâdi Radouani",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Ilyes Chetti",
+          "pos": "Defender"
+        },
+        {
+          "no": 14,
+          "name": "S. Bouziani",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Zakaria Draoui",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Glody Likonza",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "Farid Boulaya",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 22,
+          "name": "Mohamed Amine Gherbi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Dramane Kamagaté",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Lamine N'Diaye",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "AS Real Bamako",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Youssouf Koita",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 3,
+          "name": "Oumar Maiga",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 5,
+          "name": "Émile Koné",
+          "pos": "Defender"
+        },
+        {
+          "no": 32,
+          "name": "Abdoulaye Sissoko",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Ali Keita",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Labasse Diallo",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Bourama Diallo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Fousseyni Tangara",
+          "pos": "Attacker"
+        },
+        {
+          "no": 20,
+          "name": "Andre Kamate",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "Boubacar Junior Traoré",
+          "pos": "Attacker"
+        },
+        {
+          "no": 14,
+          "name": "Moussa Coulibaly",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 22,
+          "name": "Sory Ibourahim Diallo",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Yoro Diawara",
+          "pos": "Defender"
+        },
+        {
+          "no": 21,
+          "name": "Souraka Camara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 19,
+          "name": "Kader Coulibaly",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Abdoulaye Gueye",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Sidy Diarra",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Souleymane Kaba",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Mohamed Coumbassa",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Baye Bah",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade du 5 Juillet 1962"
+}

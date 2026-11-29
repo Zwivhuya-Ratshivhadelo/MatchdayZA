@@ -1,0 +1,293 @@
+{
+  "home": "Al Hilal Omdurman",
+  "away": "Horoya AC",
+  "status": "LIVE",
+  "minute": "1'",
+  "home_score": 0,
+  "away_score": 0,
+  "events": [],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "100%",
+      "away": "0%"
+    },
+    {
+      "label": "Attacks",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Corners",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Passes Own Half",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Backward Passes",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Al Hilal Omdurman",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Farid Ouédraogo",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 12,
+          "name": "Ernest Luzolo",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Mustafa Karshoum",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Yaser Awad",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 23,
+          "name": "Ahmed M'Bracek",
+          "pos": "Attacker"
+        },
+        {
+          "no": 15,
+          "name": "Salaheldin Adil",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Abdelrazig Abderraouf Omer",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Aprocius Petrus",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 4,
+          "name": "Altayeb Abaker",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Mohamed Abdelrahman",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Adama Coulibaly",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 33,
+          "name": "Mohamed Moustapha",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 29,
+          "name": "Babé Diarra",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Omar Tamba",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Steven Ebuela",
+          "pos": "Defender"
+        },
+        {
+          "no": 26,
+          "name": "Mohammed Rawa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 38,
+          "name": "Ivan Jordan Nana",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Ansumana Samura",
+          "pos": "Attacker"
+        },
+        {
+          "no": 31,
+          "name": "Sunday Adetunji",
+          "pos": "Attacker"
+        },
+        {
+          "no": 39,
+          "name": "Ahmed Moctar",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Joe Zinnbauer",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Horoya AC",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Sekou Salifou Sylla",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 3,
+          "name": "Ibrahima Kaba",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Salif Coulibaly",
+          "pos": "Defender"
+        },
+        {
+          "no": 14,
+          "name": "Boubacar Samassekou",
+          "pos": "Defender"
+        },
+        {
+          "no": 9,
+          "name": "Daouda Camara",
+          "pos": "Attacker"
+        },
+        {
+          "no": 36,
+          "name": "Mohamed Conté",
+          "pos": "Defender"
+        },
+        {
+          "no": 32,
+          "name": "Seydouba Camara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Morlaye Sylla",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Alya Toure",
+          "pos": "Attacker"
+        },
+        {
+          "no": 28,
+          "name": "Ismaël Camara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 15,
+          "name": "Yakhouba Barry",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 22,
+          "name": "Kerfala Sanoh",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "",
+          "name": "M'Bemba Soumah",
+          "pos": "Defender"
+        },
+        {
+          "no": "",
+          "name": "Fode Camara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Ibrahima Dramé",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Mamadou Bah",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Nouhoum Diané",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade Amahoro"
+}
