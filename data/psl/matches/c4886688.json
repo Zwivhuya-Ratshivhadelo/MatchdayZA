@@ -2,7 +2,7 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "75'",
+  "minute": "77'",
   "home_score": 2,
   "away_score": 2,
   "events": [
@@ -66,7 +66,7 @@
     {
       "label": "Free Kicks",
       "home": "8",
-      "away": "7"
+      "away": "9"
     },
     {
       "label": "Offsides",
@@ -80,8 +80,8 @@
     },
     {
       "label": "Goal Kicks",
-      "home": "7",
-      "away": "9"
+      "home": "8",
+      "away": "10"
     },
     {
       "label": "Yellow Cards",
@@ -95,13 +95,13 @@
     },
     {
       "label": "Expected Goals",
-      "home": "1.1",
+      "home": "1.31",
       "away": "0.92"
     },
     {
       "label": "Total Shots",
-      "home": "11",
-      "away": "8"
+      "home": "12",
+      "away": "9"
     },
     {
       "label": "Shots On Target",
@@ -115,13 +115,13 @@
     },
     {
       "label": "Passes Completed",
-      "home": "260",
-      "away": "274"
+      "home": "264",
+      "away": "281"
     },
     {
       "label": "Shots Off Target",
-      "home": "5",
-      "away": "4"
+      "home": "6",
+      "away": "5"
     },
     {
       "label": "Shots Blocked",
@@ -140,18 +140,18 @@
     },
     {
       "label": "Shots Inside The Box",
-      "home": "8",
+      "home": "9",
       "away": "6"
     },
     {
       "label": "Total Passes",
-      "home": "305",
-      "away": "329"
+      "home": "309",
+      "away": "336"
     },
     {
       "label": "Shots Outside The Box",
       "home": "3",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Big Chances Missed",
@@ -160,43 +160,43 @@
     },
     {
       "label": "Expected Assists",
-      "home": "0.83",
+      "home": "1.09",
       "away": "0.54"
     },
     {
       "label": "Crosses Completed",
-      "home": "4/10 (40%)",
+      "home": "5/11 (45%)",
       "away": "2/7 (29%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "159",
-      "away": "147"
+      "home": "160",
+      "away": "151"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "156",
-      "away": "189"
+      "home": "160",
+      "away": "192"
     },
     {
       "label": "Long Passes Completed",
-      "home": "28/51 (55%)",
-      "away": "14/33 (42%)"
+      "home": "29/52 (56%)",
+      "away": "15/34 (44%)"
     },
     {
       "label": "Key Passes",
-      "home": "8",
-      "away": "8"
+      "home": "9",
+      "away": "9"
     },
     {
       "label": "Passes Into Final Third",
-      "home": "63",
-      "away": "68"
+      "home": "65",
+      "away": "69"
     },
     {
       "label": "Backward Passes",
       "home": "60",
-      "away": "54"
+      "away": "55"
     },
     {
       "label": "Interceptions",
@@ -206,7 +206,7 @@
     {
       "label": "Expected Goals Conceded",
       "home": "0.92",
-      "away": "1.1"
+      "away": "1.31"
     },
     {
       "label": "Goalkeeper Saves",
@@ -231,7 +231,7 @@
     {
       "label": "Duels Won",
       "home": "26",
-      "away": "21"
+      "away": "23"
     },
     {
       "label": "Aerial Duels Won",
@@ -240,13 +240,13 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "22/40 (55%)",
-      "away": "18/40 (45%)"
+      "home": "22/42 (52%)",
+      "away": "20/42 (48%)"
     },
     {
       "label": "Was Fouled",
       "home": "8",
-      "away": "7"
+      "away": "9"
     },
     {
       "label": "Successful Dribbles",
@@ -270,7 +270,7 @@
     },
     {
       "label": "Fouls",
-      "home": "8",
+      "home": "10",
       "away": "8"
     }
   ],
@@ -453,6 +453,11 @@
           "pos": "Defender"
         },
         {
+          "no": 17,
+          "name": "Evidence Makgopa",
+          "pos": "Attacker"
+        },
+        {
           "no": 32,
           "name": "Siyabonga Dladla",
           "pos": "Goalkeeper"
@@ -485,11 +490,6 @@
         {
           "no": 38,
           "name": "Mpho Padime",
-          "pos": "Attacker"
-        },
-        {
-          "no": 17,
-          "name": "Evidence Makgopa",
           "pos": "Attacker"
         },
         {
