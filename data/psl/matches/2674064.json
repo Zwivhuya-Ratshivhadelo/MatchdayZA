@@ -3,12 +3,227 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Siwelele",
-  "updated": "2026-11-29T17:50:08+02:00",
+  "updated": "2026-11-29T18:01:06+02:00",
   "home_score": null,
   "away_score": null,
   "status": "NS",
   "minute": null,
   "events": [],
   "stats": [],
-  "lineups": []
+  "lineups": [
+    {
+      "team": "Sekhukhune United",
+      "starting": [
+        {
+          "no": "23",
+          "name": "M Sapunga Mbara",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "14",
+          "name": "S O’Neil",
+          "pos": "Defender"
+        },
+        {
+          "no": "2",
+          "name": "Nyiko Mobbie",
+          "pos": "Defender"
+        },
+        {
+          "no": "26",
+          "name": "A Mcaba",
+          "pos": "Defender"
+        },
+        {
+          "no": "28",
+          "name": "T Matsimbi",
+          "pos": "Defender"
+        },
+        {
+          "no": "33",
+          "name": "Givemore Khupe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "15",
+          "name": "Siphesihle Mkhize",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "11",
+          "name": "N Rammala",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "5",
+          "name": "T Nkwana",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "31",
+          "name": "T Mokoane",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "21",
+          "name": "L Mojela",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "12",
+          "name": "Thato Khiba",
+          "pos": "Substitute"
+        },
+        {
+          "no": "30",
+          "name": "Melusi Buthelezi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "34",
+          "name": "Chibuike Ohizu",
+          "pos": "Substitute"
+        },
+        {
+          "no": "29",
+          "name": "D Kazeem",
+          "pos": "Substitute"
+        },
+        {
+          "no": "41",
+          "name": "B Muzeu",
+          "pos": "Substitute"
+        },
+        {
+          "no": "27",
+          "name": "T Makubo",
+          "pos": "Substitute"
+        },
+        {
+          "no": "36",
+          "name": "S Ndlozi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "19",
+          "name": "M Thokolo",
+          "pos": "Substitute"
+        },
+        {
+          "no": "13",
+          "name": "M Vandala",
+          "pos": "Substitute"
+        }
+      ]
+    },
+    {
+      "team": "Siwelele",
+      "starting": [
+        {
+          "no": "1",
+          "name": "Jody February",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "80",
+          "name": "Njabulo Ngcobo",
+          "pos": "Defender"
+        },
+        {
+          "no": "4",
+          "name": "T Sesane",
+          "pos": "Defender"
+        },
+        {
+          "no": "2",
+          "name": "Y Mfolozi",
+          "pos": "Defender"
+        },
+        {
+          "no": "29",
+          "name": "A Baliti",
+          "pos": "Defender"
+        },
+        {
+          "no": "10",
+          "name": "Vincent Pule",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "16",
+          "name": "Tebogo Potsane",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "26",
+          "name": "Shadrack Kobedi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "17",
+          "name": "S Jeza",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "36",
+          "name": "T Letshedi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "19",
+          "name": "H Issah",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "35",
+          "name": "R Makhuvele",
+          "pos": "Substitute"
+        },
+        {
+          "no": "22",
+          "name": "K Lupalulele",
+          "pos": "Substitute"
+        },
+        {
+          "no": "12",
+          "name": "M Mazibuko",
+          "pos": "Substitute"
+        },
+        {
+          "no": "5",
+          "name": "K Khonyane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "50",
+          "name": "T Mthombeni",
+          "pos": "Substitute"
+        },
+        {
+          "no": "11",
+          "name": "C Basomboli",
+          "pos": "Substitute"
+        },
+        {
+          "no": "9",
+          "name": "Zakhele Lepasa",
+          "pos": "Substitute"
+        },
+        {
+          "no": "70",
+          "name": "J Clifford",
+          "pos": "Substitute"
+        },
+        {
+          "no": "8",
+          "name": "Relebogile Mokhuoane",
+          "pos": "Substitute"
+        }
+      ]
+    }
+  ]
 }
