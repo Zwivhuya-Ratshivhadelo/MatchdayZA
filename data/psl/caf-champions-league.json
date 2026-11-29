@@ -1696,12 +1696,11 @@
       "away": "Orlando Pirates",
       "date": "2026-11-29T15:00:00+02:00",
       "match_id": "c4886688",
-      "status": "LIVE",
+      "status": "FT",
       "sa": true,
       "venue": "Uhuru Stadium",
       "home_score": 2,
-      "away_score": 2,
-      "minute": "90+6'"
+      "away_score": 2
     }
   ],
   "fixtures": [
