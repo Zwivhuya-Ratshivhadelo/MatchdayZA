@@ -2,7 +2,7 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "73'",
+  "minute": "75'",
   "home_score": 2,
   "away_score": 2,
   "events": [
@@ -96,12 +96,12 @@
     {
       "label": "Expected Goals",
       "home": "1.1",
-      "away": "0.86"
+      "away": "0.92"
     },
     {
       "label": "Total Shots",
       "home": "11",
-      "away": "7"
+      "away": "8"
     },
     {
       "label": "Shots On Target",
@@ -116,12 +116,12 @@
     {
       "label": "Passes Completed",
       "home": "260",
-      "away": "272"
+      "away": "274"
     },
     {
       "label": "Shots Off Target",
       "home": "5",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Shots Blocked",
@@ -145,13 +145,13 @@
     },
     {
       "label": "Total Passes",
-      "home": "303",
-      "away": "327"
+      "home": "305",
+      "away": "329"
     },
     {
       "label": "Shots Outside The Box",
       "home": "3",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Big Chances Missed",
@@ -161,37 +161,37 @@
     {
       "label": "Expected Assists",
       "home": "0.83",
-      "away": "0.52"
+      "away": "0.54"
     },
     {
       "label": "Crosses Completed",
       "home": "4/10 (40%)",
-      "away": "2/6 (33%)"
+      "away": "2/7 (29%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "157",
+      "home": "159",
       "away": "147"
     },
     {
       "label": "Passes Opposition Half",
       "home": "156",
-      "away": "186"
+      "away": "189"
     },
     {
       "label": "Long Passes Completed",
-      "home": "28/50 (56%)",
+      "home": "28/51 (55%)",
       "away": "14/33 (42%)"
     },
     {
       "label": "Key Passes",
       "home": "8",
-      "away": "7"
+      "away": "8"
     },
     {
       "label": "Passes Into Final Third",
       "home": "63",
-      "away": "66"
+      "away": "68"
     },
     {
       "label": "Backward Passes",
@@ -205,7 +205,7 @@
     },
     {
       "label": "Expected Goals Conceded",
-      "home": "0.86",
+      "home": "0.92",
       "away": "1.1"
     },
     {
@@ -220,7 +220,7 @@
     },
     {
       "label": "Clearances",
-      "home": "12",
+      "home": "13",
       "away": "13"
     },
     {
@@ -265,8 +265,8 @@
     },
     {
       "label": "Possession Lost",
-      "home": "74",
-      "away": "83"
+      "home": "76",
+      "away": "85"
     },
     {
       "label": "Fouls",
@@ -346,6 +346,21 @@
           "pos": "Defender"
         },
         {
+          "no": 18,
+          "name": "Morice Abraham",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Keletso Makgalwa",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Ibrahim Doumbia",
+          "pos": "Attacker"
+        },
+        {
           "no": 28,
           "name": "Hussein Abel Thomas",
           "pos": "Goalkeeper"
@@ -364,21 +379,6 @@
           "no": 37,
           "name": "Hussein Semfuko",
           "pos": "Midfielder"
-        },
-        {
-          "no": 18,
-          "name": "Morice Abraham",
-          "pos": "Midfielder"
-        },
-        {
-          "no": 11,
-          "name": "Keletso Makgalwa",
-          "pos": "Attacker"
-        },
-        {
-          "no": 29,
-          "name": "Ibrahim Doumbia",
-          "pos": "Attacker"
         },
         {
           "no": -1,
