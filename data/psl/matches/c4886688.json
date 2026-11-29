@@ -2,20 +2,20 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "6'",
+  "minute": "8'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
   "stats": [
     {
       "label": "Possession",
-      "home": "40%",
-      "away": "60%"
+      "home": "50%",
+      "away": "50%"
     },
     {
       "label": "Attacks",
-      "home": "3",
-      "away": "8"
+      "home": "5",
+      "away": "9"
     },
     {
       "label": "Corners",
@@ -24,7 +24,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "2",
+      "home": "3",
       "away": "0"
     },
     {
@@ -69,7 +69,7 @@
     },
     {
       "label": "Passes Completed",
-      "home": "13",
+      "home": "22",
       "away": "21"
     },
     {
@@ -89,8 +89,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "17",
-      "away": "27"
+      "home": "28",
+      "away": "29"
     },
     {
       "label": "Expected Assists",
@@ -99,27 +99,27 @@
     },
     {
       "label": "Passes Own Half",
-      "home": "15",
-      "away": "13"
-    },
-    {
-      "label": "Passes Opposition Half",
-      "home": "3",
+      "home": "24",
       "away": "14"
     },
     {
+      "label": "Passes Opposition Half",
+      "home": "5",
+      "away": "15"
+    },
+    {
       "label": "Long Passes Completed",
-      "home": "2/5 (40%)",
+      "home": "4/9 (44%)",
       "away": "0/3 (0%)"
     },
     {
       "label": "Passes Into Final Third",
       "home": "1",
-      "away": "3"
+      "away": "2"
     },
     {
       "label": "Backward Passes",
-      "home": "2",
+      "home": "5",
       "away": "7"
     },
     {
@@ -135,16 +135,16 @@
     {
       "label": "Clearances",
       "home": "0",
-      "away": "1"
+      "away": "3"
     },
     {
       "label": "Duels Won",
-      "home": "2",
+      "home": "3",
       "away": "2"
     },
     {
       "label": "Was Fouled",
-      "home": "2",
+      "home": "3",
       "away": "0"
     },
     {
@@ -159,13 +159,13 @@
     },
     {
       "label": "Possession Lost",
-      "home": "8",
-      "away": "6"
+      "home": "11",
+      "away": "8"
     },
     {
       "label": "Fouls",
       "home": "0",
-      "away": "2"
+      "away": "3"
     }
   ],
   "lineups": [
