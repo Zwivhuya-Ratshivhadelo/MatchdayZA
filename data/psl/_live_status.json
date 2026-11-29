@@ -1,11 +1,12 @@
 {
-  "time": "2026-11-29T16:57:08+02:00",
-  "links_found": 0,
+  "time": "2026-11-29T16:58:25+02:00",
+  "links_found": 6,
   "games": [
     {
-      "game": "Simba SC v Orlando Pirates",
-      "kickoff": "2026-11-29T15:00:00+02:00",
-      "365scores": "FT 2-2 "
+      "game": "Marumo Gallants v Richards Bay",
+      "kickoff": "2026-11-29T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674065-marumo-gallants-vs-richards-bay",
+      "page": "LIVE 0-1, line-ups 2"
     }
   ]
 }

@@ -1,0 +1,295 @@
+{
+  "match_id": "2674065",
+  "comp": "betway-premiership",
+  "home": "Marumo Gallants",
+  "away": "Richards Bay",
+  "updated": "2026-11-29T16:58:27+02:00",
+  "home_score": 0,
+  "away_score": 1,
+  "status": "LIVE",
+  "minute": "67'",
+  "events": [
+    {
+      "minute": "67'",
+      "type": "goal",
+      "player": "Nqaba Xulu",
+      "team": "Richards Bay",
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "minute": "56'",
+      "type": "sub",
+      "team": "Marumo Gallants",
+      "player_in": "Thabiso Mkhwanazi",
+      "player_out": "Sibusiso Ncube"
+    },
+    {
+      "minute": "45'",
+      "type": "second_half"
+    },
+    {
+      "minute": "45+2'",
+      "type": "half_time"
+    },
+    {
+      "minute": "0'",
+      "type": "kickoff"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Shots",
+      "home": "11",
+      "away": "4"
+    },
+    {
+      "label": "Shots on target",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Corners",
+      "home": "4",
+      "away": "4"
+    },
+    {
+      "label": "Offsides",
+      "home": "4",
+      "away": "3"
+    },
+    {
+      "label": "Fouls",
+      "home": "7",
+      "away": "10"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Marumo Gallants",
+      "starting": [
+        {
+          "no": "30",
+          "name": "E Lako",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "22",
+          "name": "Mbhazima Rikhotso",
+          "pos": "Defender"
+        },
+        {
+          "no": "3",
+          "name": "Siphosakhe Ntiya-Ntiya",
+          "pos": "Defender"
+        },
+        {
+          "no": "17",
+          "name": "P Motsoeneng",
+          "pos": "Defender"
+        },
+        {
+          "no": "20",
+          "name": "P Manku",
+          "pos": "Defender"
+        },
+        {
+          "no": "15",
+          "name": "Ndabayithethwa Ndlondlo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "18",
+          "name": "M Ndlovu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "13",
+          "name": "S Ncube",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "19",
+          "name": "T Pheeha",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "12",
+          "name": "Katlego Otladisa",
+          "pos": "Striker"
+        },
+        {
+          "no": "38",
+          "name": "S Sihlali",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "40",
+          "name": "D Lukhele",
+          "pos": "Substitute"
+        },
+        {
+          "no": "21",
+          "name": "T Mkhwanazi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "29",
+          "name": "L Button",
+          "pos": "Substitute"
+        },
+        {
+          "no": "24",
+          "name": "Y Madiba",
+          "pos": "Substitute"
+        },
+        {
+          "no": "93",
+          "name": "Thabiso Kutumela",
+          "pos": "Substitute"
+        },
+        {
+          "no": "8",
+          "name": "S Mbhele",
+          "pos": "Substitute"
+        },
+        {
+          "no": "16",
+          "name": "Kagiso Mlambo",
+          "pos": "Substitute"
+        },
+        {
+          "no": "9",
+          "name": "Onke Moletshe",
+          "pos": "Substitute"
+        },
+        {
+          "no": "5",
+          "name": "Diala Manaka",
+          "pos": "Substitute"
+        }
+      ]
+    },
+    {
+      "team": "Richards Bay",
+      "starting": [
+        {
+          "no": "16",
+          "name": "N Ngcobo",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "5",
+          "name": "Thembela Sikhakhane",
+          "pos": "Defender"
+        },
+        {
+          "no": "3",
+          "name": "S Khumalo",
+          "pos": "Defender"
+        },
+        {
+          "no": "22",
+          "name": "L Mabuya",
+          "pos": "Defender"
+        },
+        {
+          "no": "25",
+          "name": "Simphiwe Mcineka",
+          "pos": "Defender"
+        },
+        {
+          "no": "30",
+          "name": "Sanele Barns",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "20",
+          "name": "M Mthembu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "45",
+          "name": "B Nashixwa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "17",
+          "name": "T Gumede",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "8",
+          "name": "L Zikhali",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "27",
+          "name": "N Xulu",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "24",
+          "name": "S Gumede",
+          "pos": "Substitute"
+        },
+        {
+          "no": "12",
+          "name": "S Gumbi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "19",
+          "name": "S Nzama",
+          "pos": "Substitute"
+        },
+        {
+          "no": "37",
+          "name": "S Gwele",
+          "pos": "Substitute"
+        },
+        {
+          "no": "1",
+          "name": "I Otieno",
+          "pos": "Substitute"
+        },
+        {
+          "no": "33",
+          "name": "W Ngema",
+          "pos": "Substitute"
+        },
+        {
+          "no": "14",
+          "name": "L Mahala",
+          "pos": "Substitute"
+        },
+        {
+          "no": "77",
+          "name": "L Khumalo",
+          "pos": "Substitute"
+        },
+        {
+          "no": "15",
+          "name": "M Ndelu",
+          "pos": "Substitute"
+        }
+      ]
+    }
+  ]
+}
