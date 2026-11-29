@@ -2,50 +2,57 @@
   "home": "Al Hilal Omdurman",
   "away": "Horoya AC",
   "status": "LIVE",
-  "minute": "1'",
+  "minute": "HT",
   "home_score": 0,
   "away_score": 0,
-  "events": [],
+  "events": [
+    {
+      "minute": "25'",
+      "type": "yellow",
+      "team": "Horoya AC",
+      "player": "Boubacar Samassekou"
+    }
+  ],
   "stats": [
     {
       "label": "Possession",
-      "home": "100%",
-      "away": "0%"
+      "home": "69%",
+      "away": "31%"
     },
     {
       "label": "Attacks",
-      "home": "2",
-      "away": "1"
+      "home": "68",
+      "away": "69"
     },
     {
       "label": "Corners",
-      "home": "0",
-      "away": "0"
+      "home": "3",
+      "away": "1"
     },
     {
       "label": "Free Kicks",
-      "home": "1",
-      "away": "0"
+      "home": "8",
+      "away": "6"
     },
     {
       "label": "Offsides",
-      "home": "0",
-      "away": "0"
+      "home": "1",
+      "away": "1"
     },
     {
       "label": "Throw-Ins",
-      "home": "1",
-      "away": "0"
+      "home": "10",
+      "away": "10"
     },
     {
       "label": "Goal Kicks",
-      "home": "0",
-      "away": "0"
+      "home": "4",
+      "away": "12"
     },
     {
       "label": "Yellow Cards",
       "home": "0",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Red Cards",
@@ -53,34 +60,169 @@
       "away": "0"
     },
     {
-      "label": "Big Chances Created",
+      "label": "Expected Goals",
+      "home": "0.63",
+      "away": "0.03"
+    },
+    {
+      "label": "Total Shots",
+      "home": "10",
+      "away": "2"
+    },
+    {
+      "label": "Shots On Target",
       "home": "0",
       "away": "0"
     },
     {
-      "label": "Passes Completed",
-      "home": "2",
-      "away": "0"
-    },
-    {
-      "label": "Total Passes",
-      "home": "2",
-      "away": "0"
-    },
-    {
-      "label": "Passes Own Half",
-      "home": "2",
-      "away": "0"
-    },
-    {
-      "label": "Backward Passes",
+      "label": "Big Chances Created",
       "home": "1",
       "away": "0"
     },
     {
-      "label": "Was Dribbled Past",
+      "label": "Passes Completed",
+      "home": "203",
+      "away": "71"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "8",
+      "away": "2"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Hit Woodwork",
       "home": "0",
       "away": "0"
+    },
+    {
+      "label": "Shots Inside The Box",
+      "home": "4",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "251",
+      "away": "113"
+    },
+    {
+      "label": "Shots Outside The Box",
+      "home": "6",
+      "away": "2"
+    },
+    {
+      "label": "Big Chances Missed",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Expected Assists",
+      "home": "0.48",
+      "away": "0.02"
+    },
+    {
+      "label": "Crosses Completed",
+      "home": "2/11 (18%)",
+      "away": "0/3 (0%)"
+    },
+    {
+      "label": "Passes Own Half",
+      "home": "140",
+      "away": "54"
+    },
+    {
+      "label": "Passes Opposition Half",
+      "home": "122",
+      "away": "62"
+    },
+    {
+      "label": "Long Passes Completed",
+      "home": "17/38 (45%)",
+      "away": "3/21 (14%)"
+    },
+    {
+      "label": "Key Passes",
+      "home": "8",
+      "away": "2"
+    },
+    {
+      "label": "Passes Into Final Third",
+      "home": "36",
+      "away": "8"
+    },
+    {
+      "label": "Backward Passes",
+      "home": "34",
+      "away": "7"
+    },
+    {
+      "label": "Interceptions",
+      "home": "6",
+      "away": "7"
+    },
+    {
+      "label": "Expected Goals Conceded",
+      "home": "0.03",
+      "away": "0.63"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "5/10 (50%)",
+      "away": "2/4 (50%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "5",
+      "away": "11"
+    },
+    {
+      "label": "Duels Won",
+      "home": "27",
+      "away": "18"
+    },
+    {
+      "label": "Aerial Duels Won",
+      "home": "9/14 (64%)",
+      "away": "5/14 (36%)"
+    },
+    {
+      "label": "Ground Duels Won",
+      "home": "18/31 (58%)",
+      "away": "13/31 (42%)"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "8",
+      "away": "6"
+    },
+    {
+      "label": "Successful Dribbles",
+      "home": "0/1 (0%)",
+      "away": "3/5 (60%)"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "label": "Final Third Possession Won",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Possession Lost",
+      "home": "70",
+      "away": "68"
+    },
+    {
+      "label": "Fouls",
+      "home": "6",
+      "away": "9"
     }
   ],
   "lineups": [

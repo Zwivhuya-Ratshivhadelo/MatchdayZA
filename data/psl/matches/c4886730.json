@@ -2,50 +2,63 @@
   "home": "USM Alger",
   "away": "AS Real Bamako",
   "status": "LIVE",
-  "minute": "1'",
+  "minute": "HT",
   "home_score": 0,
   "away_score": 0,
-  "events": [],
+  "events": [
+    {
+      "minute": "24'",
+      "type": "yellow",
+      "team": "USM Alger",
+      "player": "Dhirar Bensaadallah"
+    },
+    {
+      "minute": "23'",
+      "type": "yellow",
+      "team": "AS Real Bamako",
+      "player": "Labasse Diallo"
+    }
+  ],
   "stats": [
     {
       "label": "Possession",
-      "home": "0",
-      "away": "0"
+      "home": "70%",
+      "away": "30%"
     },
     {
       "label": "Attacks",
+      "home": "34",
+      "away": "30"
+    },
+    {
+      "label": "Corners",
+      "home": "4",
+      "away": "4"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "12",
+      "away": "5"
+    },
+    {
+      "label": "Offsides",
       "home": "1",
       "away": "1"
     },
     {
-      "label": "Corners",
-      "home": "0",
-      "away": "0"
-    },
-    {
-      "label": "Free Kicks",
-      "home": "0",
-      "away": "0"
-    },
-    {
-      "label": "Offsides",
-      "home": "0",
-      "away": "0"
-    },
-    {
       "label": "Throw-Ins",
-      "home": "0",
-      "away": "0"
+      "home": "10",
+      "away": "8"
     },
     {
       "label": "Goal Kicks",
-      "home": "0",
-      "away": "0"
+      "home": "4",
+      "away": "7"
     },
     {
       "label": "Yellow Cards",
-      "home": "0",
-      "away": "0"
+      "home": "1",
+      "away": "1"
     },
     {
       "label": "Red Cards",
@@ -54,12 +67,12 @@
     },
     {
       "label": "Total Shots",
-      "home": "0",
-      "away": "0"
+      "home": "9",
+      "away": "3"
     },
     {
       "label": "Shots On Target",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
@@ -68,13 +81,18 @@
       "away": "0"
     },
     {
+      "label": "Passes Completed",
+      "home": "228",
+      "away": "79"
+    },
+    {
       "label": "Shots Off Target",
-      "home": "0",
-      "away": "0"
+      "home": "7",
+      "away": "3"
     },
     {
       "label": "Shots Blocked",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
@@ -84,13 +102,28 @@
     },
     {
       "label": "Total Passes",
-      "home": "0",
-      "away": "0"
+      "home": "264",
+      "away": "111"
     },
     {
       "label": "Goalkeeper Saves",
       "home": "0",
-      "away": "0"
+      "away": "1"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "8/10 (80%)",
+      "away": "6/13 (46%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "11",
+      "away": "20"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "12",
+      "away": "5"
     },
     {
       "label": "Was Dribbled Past",
@@ -99,8 +132,8 @@
     },
     {
       "label": "Fouls",
-      "home": "0",
-      "away": "0"
+      "home": "5",
+      "away": "12"
     }
   ],
   "lineups": [
@@ -113,8 +146,8 @@
           "pos": "Goalkeeper"
         },
         {
-          "no": 20,
-          "name": "Rayane Abdelmadjid Mahrouz",
+          "no": 12,
+          "name": "Haithem Loucif",
           "pos": "Defender"
         },
         {
@@ -128,8 +161,8 @@
           "pos": "Defender"
         },
         {
-          "no": 12,
-          "name": "Haithem Loucif",
+          "no": 20,
+          "name": "Rayane Abdelmadjid Mahrouz",
           "pos": "Defender"
         },
         {
@@ -292,11 +325,6 @@
           "pos": "Midfielder"
         },
         {
-          "no": 19,
-          "name": "Kader Coulibaly",
-          "pos": "Midfielder"
-        },
-        {
           "no": 27,
           "name": "Abdoulaye Gueye",
           "pos": "Midfielder"
@@ -314,6 +342,11 @@
         {
           "no": 11,
           "name": "Mohamed Coumbassa",
+          "pos": "Attacker"
+        },
+        {
+          "no": 19,
+          "name": "Ibrahim Coulibaly",
           "pos": "Attacker"
         },
         {

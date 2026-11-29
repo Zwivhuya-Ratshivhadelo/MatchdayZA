@@ -5,7 +5,7 @@
   "name": "MP Stream B",
   "slug": "mp-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17712&stream_id=27909",
-  "updated": "2026-11-29T12:01:26+02:00",
+  "updated": "2026-11-29T22:01:34+02:00",
   "log": [
     {
       "pos": 1,
@@ -22,13 +22,13 @@
     {
       "pos": 2,
       "team": "Oriental Spurs FC",
-      "p": 10,
+      "p": 11,
       "w": 7,
       "d": 2,
-      "l": 1,
+      "l": 2,
       "gf": 18,
-      "ga": 6,
-      "gd": 12,
+      "ga": 7,
+      "gd": 11,
       "pts": 23
     },
     {
@@ -46,14 +46,14 @@
     {
       "pos": 4,
       "team": "KaMhlushwa Real Madrid",
-      "p": 9,
-      "w": 5,
+      "p": 10,
+      "w": 6,
       "d": 2,
       "l": 2,
-      "gf": 13,
+      "gf": 14,
       "ga": 7,
-      "gd": 6,
-      "pts": 17
+      "gd": 7,
+      "pts": 20
     },
     {
       "pos": 5,
@@ -69,18 +69,30 @@
     },
     {
       "pos": 6,
-      "team": "Matsulu Chelsea FC",
-      "p": 9,
+      "team": "Junior Callies FC",
+      "p": 10,
       "w": 3,
-      "d": 3,
+      "d": 4,
       "l": 3,
       "gf": 10,
-      "ga": 8,
-      "gd": 2,
-      "pts": 12
+      "ga": 13,
+      "gd": -3,
+      "pts": 13
     },
     {
       "pos": 7,
+      "team": "Matsulu Chelsea FC",
+      "p": 10,
+      "w": 3,
+      "d": 3,
+      "l": 4,
+      "gf": 10,
+      "ga": 9,
+      "gd": 1,
+      "pts": 12
+    },
+    {
+      "pos": 8,
       "team": "Acornhoek United FC",
       "p": 9,
       "w": 2,
@@ -88,18 +100,6 @@
       "l": 3,
       "gf": 12,
       "ga": 16,
-      "gd": -4,
-      "pts": 10
-    },
-    {
-      "pos": 8,
-      "team": "Junior Callies FC",
-      "p": 9,
-      "w": 2,
-      "d": 4,
-      "l": 3,
-      "gf": 9,
-      "ga": 13,
       "gd": -4,
       "pts": 10
     },
@@ -670,25 +670,29 @@
       "home_score": 0,
       "away_score": 1,
       "status": "FT"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "Matsulu Chelsea FC",
       "away": "KaMhlushwa Real Madrid",
       "match_no": 59,
       "url": "https://inqaku.com/match/view?stream_id=27909&match_no=59&s=l",
-      "date": "2026-11-29T15:00:00+02:00",
-      "status": "NS"
+      "date": "2026-11-29",
+      "home_score": 0,
+      "away_score": 1,
+      "status": "FT"
     },
     {
       "home": "Oriental Spurs FC",
       "away": "Junior Callies FC",
       "match_no": 58,
       "url": "https://inqaku.com/match/view?stream_id=27909&match_no=58&s=l",
-      "date": "2026-11-29T15:00:00+02:00",
-      "status": "NS"
-    },
+      "date": "2026-11-29",
+      "home_score": 0,
+      "away_score": 1,
+      "status": "FT"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Junior Callies FC",
       "away": "Luthuli Brigades FC",
