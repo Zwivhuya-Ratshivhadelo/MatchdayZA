@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Marumo Gallants",
   "away": "Richards Bay",
-  "updated": "2026-11-29T17:17:20+02:00",
+  "updated": "2026-11-29T17:19:26+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "86'",
+  "minute": "88'",
   "events": [
+    {
+      "minute": "88'",
+      "type": "sub",
+      "team": "Richards Bay",
+      "player_in": "Wandile Ngema",
+      "player_out": "Sanele Barns"
+    },
     {
       "minute": "81'",
       "type": "sub",
@@ -84,7 +91,7 @@
     {
       "label": "Fouls",
       "home": "8",
-      "away": "14"
+      "away": "17"
     },
     {
       "label": "Yellow Cards",
