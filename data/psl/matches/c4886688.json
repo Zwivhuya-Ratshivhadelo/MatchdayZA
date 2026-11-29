@@ -2,7 +2,7 @@
   "home": "Simba SC",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "77'",
+  "minute": "79'",
   "home_score": 2,
   "away_score": 2,
   "events": [
@@ -65,7 +65,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "8",
+      "home": "9",
       "away": "9"
     },
     {
@@ -76,7 +76,7 @@
     {
       "label": "Throw-Ins",
       "home": "8",
-      "away": "13"
+      "away": "14"
     },
     {
       "label": "Goal Kicks",
@@ -96,11 +96,11 @@
     {
       "label": "Expected Goals",
       "home": "1.31",
-      "away": "0.92"
+      "away": "0.95"
     },
     {
       "label": "Total Shots",
-      "home": "12",
+      "home": "13",
       "away": "9"
     },
     {
@@ -110,13 +110,13 @@
     },
     {
       "label": "Big Chances Created",
-      "home": "2",
+      "home": "3",
       "away": "1"
     },
     {
       "label": "Passes Completed",
-      "home": "264",
-      "away": "281"
+      "home": "270",
+      "away": "290"
     },
     {
       "label": "Shots Off Target",
@@ -125,7 +125,7 @@
     },
     {
       "label": "Shots Blocked",
-      "home": "3",
+      "home": "4",
       "away": "2"
     },
     {
@@ -140,13 +140,13 @@
     },
     {
       "label": "Shots Inside The Box",
-      "home": "9",
+      "home": "10",
       "away": "6"
     },
     {
       "label": "Total Passes",
-      "home": "309",
-      "away": "336"
+      "home": "315",
+      "away": "347"
     },
     {
       "label": "Shots Outside The Box",
@@ -155,57 +155,57 @@
     },
     {
       "label": "Big Chances Missed",
-      "home": "1",
+      "home": "2",
       "away": "0"
     },
     {
       "label": "Expected Assists",
-      "home": "1.09",
+      "home": "1.13",
       "away": "0.54"
     },
     {
       "label": "Crosses Completed",
-      "home": "5/11 (45%)",
+      "home": "5/12 (42%)",
       "away": "2/7 (29%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "160",
-      "away": "151"
+      "home": "163",
+      "away": "157"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "160",
-      "away": "192"
+      "home": "164",
+      "away": "197"
     },
     {
       "label": "Long Passes Completed",
       "home": "29/52 (56%)",
-      "away": "15/34 (44%)"
+      "away": "16/36 (44%)"
     },
     {
       "label": "Key Passes",
-      "home": "9",
+      "home": "10",
       "away": "9"
     },
     {
       "label": "Passes Into Final Third",
-      "home": "65",
+      "home": "67",
       "away": "69"
     },
     {
       "label": "Backward Passes",
       "home": "60",
-      "away": "55"
+      "away": "57"
     },
     {
       "label": "Interceptions",
-      "home": "16",
+      "home": "18",
       "away": "1"
     },
     {
       "label": "Expected Goals Conceded",
-      "home": "0.92",
+      "home": "0.95",
       "away": "1.31"
     },
     {
@@ -215,7 +215,7 @@
     },
     {
       "label": "Tackles Won",
-      "home": "6/10 (60%)",
+      "home": "7/11 (64%)",
       "away": "6/10 (60%)"
     },
     {
@@ -230,7 +230,7 @@
     },
     {
       "label": "Duels Won",
-      "home": "26",
+      "home": "28",
       "away": "23"
     },
     {
@@ -240,12 +240,12 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "22/42 (52%)",
-      "away": "20/42 (48%)"
+      "home": "24/44 (55%)",
+      "away": "20/44 (45%)"
     },
     {
       "label": "Was Fouled",
-      "home": "8",
+      "home": "9",
       "away": "9"
     },
     {
@@ -260,18 +260,18 @@
     },
     {
       "label": "Final Third Possession Won",
-      "home": "0",
+      "home": "1",
       "away": "4"
     },
     {
       "label": "Possession Lost",
-      "home": "76",
-      "away": "85"
+      "home": "77",
+      "away": "88"
     },
     {
       "label": "Fouls",
       "home": "10",
-      "away": "8"
+      "away": "9"
     }
   ],
   "lineups": [
@@ -453,6 +453,11 @@
           "pos": "Defender"
         },
         {
+          "no": 21,
+          "name": "Bheki Mabuza",
+          "pos": "Attacker"
+        },
+        {
           "no": 17,
           "name": "Evidence Makgopa",
           "pos": "Attacker"
@@ -480,11 +485,6 @@
         {
           "no": 34,
           "name": "Kabelo Kgostlile",
-          "pos": "Attacker"
-        },
-        {
-          "no": 21,
-          "name": "Bheki Mabuza",
           "pos": "Attacker"
         },
         {
