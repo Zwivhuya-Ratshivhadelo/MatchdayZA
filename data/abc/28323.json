@@ -5,7 +5,7 @@
   "name": "LP Limpopo Stream B",
   "slug": "lp-limpopo-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17737&stream_id=28323",
-  "updated": "2026-11-29T22:01:25+02:00",
+  "updated": "2026-11-30T06:01:24+02:00",
   "log": [
     {
       "pos": 1,
@@ -615,30 +615,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Baroka FC",
-      "away": "Gosebo United FC",
-      "match_no": 49,
-      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=49&s=l",
-      "date": "2026-11-29T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Makotopong Bahumi FC",
-      "away": "Eleven Fast Tigers",
-      "match_no": 50,
-      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=50&s=l",
-      "date": "2026-11-29T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Mighty",
-      "away": "Ditlou FC",
-      "match_no": 51,
-      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=51&s=l",
-      "date": "2026-11-29T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Gosebo United FC",
       "away": "Mighty",
