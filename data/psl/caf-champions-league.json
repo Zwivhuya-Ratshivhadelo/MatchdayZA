@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-11-30T10:00:30+02:00",
+  "updated": "2026-11-30T11:00:35+02:00",
   "log": [],
   "groups": [
     {
@@ -1842,9 +1842,10 @@
     {
       "home": "Wiliete SC",
       "away": "FC Nouadhibou",
-      "date": "2026-12-18T19:00:00+02:00",
+      "date": "2026-12-20T18:00:00+02:00",
       "match_id": "c4886677",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Estádio 11 de Novembro"
     }
   ]
 }
