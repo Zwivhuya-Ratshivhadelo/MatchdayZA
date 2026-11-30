@@ -5,7 +5,7 @@
   "name": "EC Coastal Stream",
   "slug": "ec-coastal-stream",
   "source": "https://inqaku.com/leagues/view/?season_id=17741&stream_id=28223",
-  "updated": "2026-11-30T12:00:45+02:00",
+  "updated": "2026-11-30T18:00:41+02:00",
   "log": [
     {
       "pos": 1,
@@ -22,14 +22,14 @@
     {
       "pos": 2,
       "team": "Old Grey",
-      "p": 7,
-      "w": 5,
+      "p": 8,
+      "w": 6,
       "d": 1,
       "l": 1,
-      "gf": 17,
-      "ga": 7,
-      "gd": 10,
-      "pts": 16
+      "gf": 20,
+      "ga": 8,
+      "gd": 12,
+      "pts": 19
     },
     {
       "pos": 3,
@@ -106,13 +106,13 @@
     {
       "pos": 9,
       "team": "Prides AFC",
-      "p": 6,
+      "p": 7,
       "w": 1,
       "d": 1,
-      "l": 4,
-      "gf": 7,
-      "ga": 13,
-      "gd": -6,
+      "l": 5,
+      "gf": 8,
+      "ga": 16,
+      "gd": -8,
       "pts": 4
     },
     {
@@ -497,6 +497,16 @@
       "date": "2026-11-28",
       "home_score": 3,
       "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Prides AFC",
+      "away": "Old Grey",
+      "match_no": 37,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=37&s=l",
+      "date": "2026-11-28",
+      "home_score": 1,
+      "away_score": 3,
       "status": "FT"
     }
   ],
