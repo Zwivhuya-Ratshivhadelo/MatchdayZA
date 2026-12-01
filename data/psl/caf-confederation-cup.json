@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-01T20:00:35+02:00",
+  "updated": "2026-12-01T21:00:38+02:00",
   "log": [],
   "groups": [
     {
@@ -1486,17 +1486,20 @@
       "home_score": 1,
       "away_score": 0,
       "venue": "Stade du 5 Juillet 1962"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "CR Belouizdad",
       "away": "AS Douanes",
       "date": "2026-12-01T21:00:00+02:00",
       "match_id": "c4902385",
-      "status": "NS",
+      "status": "LIVE",
+      "home_score": 0,
+      "away_score": 0,
+      "minute": "1'",
       "venue": "Stade de Nelson Mandela"
-    },
+    }
+  ],
+  "fixtures": [
     {
       "home": "Durban City",
       "away": "Azam FC",
