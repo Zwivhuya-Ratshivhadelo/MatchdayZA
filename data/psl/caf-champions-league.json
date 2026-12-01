@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-12-01T10:00:29+02:00",
+  "updated": "2026-12-01T11:00:29+02:00",
   "log": [],
   "groups": [
     {
@@ -1823,21 +1823,24 @@
       "away": "Young Africans",
       "date": "2026-12-18T19:00:00+02:00",
       "match_id": "c4886674",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Suez Canal Stadium"
     },
     {
       "home": "Club Africain Tunis",
       "away": "MC Alger",
       "date": "2026-12-18T19:00:00+02:00",
       "match_id": "c4886675",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Stade olympique Hammadi-Agrebi"
     },
     {
       "home": "Esperance ST",
       "away": "Petro Luanda",
       "date": "2026-12-18T19:00:00+02:00",
       "match_id": "c4886676",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Stade olympique Hammadi-Agrebi"
     },
     {
       "home": "Wiliete SC",
