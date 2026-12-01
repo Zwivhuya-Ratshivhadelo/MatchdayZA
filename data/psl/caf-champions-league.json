@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-12-01T13:00:37+02:00",
+  "updated": "2026-12-01T14:00:33+02:00",
   "log": [],
   "groups": [
     {
@@ -925,15 +925,6 @@
       "away_score": 1
     },
     {
-      "home": "Vipers",
-      "away": "FC Nouadhibou",
-      "date": "2026-09-05T18:00:00+02:00",
-      "match_id": "c4805148",
-      "status": "FT",
-      "home_score": 1,
-      "away_score": 1
-    },
-    {
       "home": "Gaborone United",
       "away": "Young Africans",
       "date": "2026-09-05T19:00:00+02:00",
@@ -1792,40 +1783,23 @@
     {
       "home": "Pyramids",
       "away": "Al Hilal Omdurman",
-      "date": "2026-12-18T19:00:00+02:00",
+      "date": "2026-12-18T18:00:00+02:00",
       "match_id": "c4886669",
       "status": "NS",
       "venue": "30 June Air Defence Stadium"
     },
     {
-      "home": "Maghreb Fès",
-      "away": "Horoya AC",
-      "date": "2026-12-18T19:00:00+02:00",
-      "match_id": "c4886671",
+      "home": "Esperance ST",
+      "away": "Petro Luanda",
+      "date": "2026-12-18T21:00:00+02:00",
+      "match_id": "c4886676",
       "status": "NS",
-      "venue": "Stade d'Honneur"
-    },
-    {
-      "home": "RSB Berkane",
-      "away": "Simba SC",
-      "date": "2026-12-18T19:00:00+02:00",
-      "match_id": "c4886672",
-      "status": "NS",
-      "venue": "Stade Municipal de Berkane"
-    },
-    {
-      "home": "Colombe",
-      "away": "Orlando Pirates",
-      "date": "2026-12-18T19:00:00+02:00",
-      "match_id": "c4886673",
-      "status": "NS",
-      "sa": true,
-      "venue": "Stade Omnisport Ahmadou Ahidjo"
+      "venue": "Stade olympique Hammadi-Agrebi"
     },
     {
       "home": "Zamalek SC",
       "away": "Young Africans",
-      "date": "2026-12-18T19:00:00+02:00",
+      "date": "2026-12-19T18:00:00+02:00",
       "match_id": "c4886674",
       "status": "NS",
       "venue": "Suez Canal Stadium"
@@ -1833,18 +1807,35 @@
     {
       "home": "Club Africain Tunis",
       "away": "MC Alger",
-      "date": "2026-12-18T19:00:00+02:00",
+      "date": "2026-12-19T18:00:00+02:00",
       "match_id": "c4886675",
       "status": "NS",
       "venue": "Stade olympique Hammadi-Agrebi"
     },
     {
-      "home": "Esperance ST",
-      "away": "Petro Luanda",
-      "date": "2026-12-18T19:00:00+02:00",
-      "match_id": "c4886676",
+      "home": "Maghreb Fès",
+      "away": "Horoya AC",
+      "date": "2026-12-19T21:00:00+02:00",
+      "match_id": "c4886671",
       "status": "NS",
-      "venue": "Stade olympique Hammadi-Agrebi"
+      "venue": "Stade d'Honneur"
+    },
+    {
+      "home": "RSB Berkane",
+      "away": "Simba SC",
+      "date": "2026-12-19T21:00:00+02:00",
+      "match_id": "c4886672",
+      "status": "NS",
+      "venue": "Stade Municipal de Berkane"
+    },
+    {
+      "home": "Colombe",
+      "away": "Orlando Pirates",
+      "date": "2026-12-20T18:00:00+02:00",
+      "match_id": "c4886673",
+      "status": "NS",
+      "sa": true,
+      "venue": "Stade Omnisport Ahmadou Ahidjo"
     },
     {
       "home": "Wiliete SC",

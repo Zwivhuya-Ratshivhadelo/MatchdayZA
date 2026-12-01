@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-01T13:00:38+02:00",
+  "updated": "2026-12-01T14:00:34+02:00",
   "log": [],
   "groups": [
     {
@@ -740,6 +740,15 @@
       "away": "Jwaneng Galaxy FC",
       "date": "2026-09-04T17:00:00+02:00",
       "match_id": "c4805212",
+      "status": "FT",
+      "home_score": 1,
+      "away_score": 1
+    },
+    {
+      "home": "Panthere",
+      "away": "Rayon Sports",
+      "date": "2026-09-04T17:00:00+02:00",
+      "match_id": "c4805413",
       "status": "FT",
       "home_score": 1,
       "away_score": 1
@@ -1511,7 +1520,7 @@
       "date": "2026-12-05T18:00:00+02:00",
       "match_id": "c4886727",
       "status": "NS",
-      "venue": "Estádio Cidade Universitária"
+      "venue": "Estádio 11 de Novembro"
     },
     {
       "home": "Al Ahli Tripoli",
@@ -1535,7 +1544,7 @@
       "date": "2026-12-06T18:00:00+02:00",
       "match_id": "c4886722",
       "status": "NS",
-      "venue": "Stade Omnisports Modibo Keïta"
+      "venue": "Stade 26 Mars"
     },
     {
       "home": "ASKO Kara",
@@ -1582,18 +1591,20 @@
       "sa": true
     },
     {
-      "home": "Al Ahly SC",
-      "away": "Raja Casablanca",
-      "date": "2026-12-18T19:00:00+02:00",
-      "match_id": "c4886720",
-      "status": "NS"
-    },
-    {
       "home": "Primeiro de Agosto",
       "away": "ASKO Kara",
-      "date": "2026-12-18T19:00:00+02:00",
+      "date": "2026-12-19T18:00:00+02:00",
       "match_id": "c4886721",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Estádio 11 de Novembro"
+    },
+    {
+      "home": "Al Ahly SC",
+      "away": "Raja Casablanca",
+      "date": "2026-12-20T18:00:00+02:00",
+      "match_id": "c4886720",
+      "status": "NS",
+      "venue": "Cairo International Stadium"
     }
   ]
 }
