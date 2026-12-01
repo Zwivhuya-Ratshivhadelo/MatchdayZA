@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-01T23:00:33+02:00",
+  "updated": "2026-12-02T00:04:49+02:00",
   "log": [],
   "groups": [
     {
@@ -781,24 +781,6 @@
       "away_score": 3
     },
     {
-      "home": "Atomic Ngome",
-      "away": "Black Bulls Maputo",
-      "date": "2026-09-05T15:00:00+02:00",
-      "match_id": "c4805172",
-      "status": "FT",
-      "home_score": 0,
-      "away_score": 1
-    },
-    {
-      "home": "Red Arrows",
-      "away": "FC Rouge",
-      "date": "2026-09-05T15:00:00+02:00",
-      "match_id": "c4805216",
-      "status": "FT",
-      "home_score": 2,
-      "away_score": 0
-    },
-    {
       "home": "Shooting Stars",
       "away": "CS Sfaxien",
       "date": "2026-09-05T17:00:00+02:00",
@@ -1418,6 +1400,15 @@
       "venue": "Amaan Stadium"
     },
     {
+      "home": "CR Belouizdad",
+      "away": "AS Douanes",
+      "date": "2026-11-27T21:00:00+02:00",
+      "match_id": "c4895937",
+      "status": "FT",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
       "home": "AS FAR Rabat",
       "away": "Durban City",
       "date": "2026-11-28T21:00:00+02:00",
@@ -1491,6 +1482,13 @@
   ],
   "fixtures": [
     {
+      "home": "Singida Black Stars SC",
+      "away": "CR Belouizdad",
+      "date": "2026-12-04T16:00:00+02:00",
+      "match_id": "c4904318",
+      "status": "NS"
+    },
+    {
       "home": "Durban City",
       "away": "Azam FC",
       "date": "2026-12-04T18:00:00+02:00",
@@ -1546,6 +1544,20 @@
       "match_id": "c4886728",
       "status": "NS",
       "venue": "Stade de Kégué"
+    },
+    {
+      "home": "CR Belouizdad",
+      "away": "Red Arrows",
+      "date": "2026-12-11T16:00:00+02:00",
+      "match_id": "c4904317",
+      "status": "NS"
+    },
+    {
+      "home": "CR Belouizdad",
+      "away": "AS Maniema Union",
+      "date": "2026-12-18T16:00:00+02:00",
+      "match_id": "c4904316",
+      "status": "NS"
     },
     {
       "home": "Red Arrows",
