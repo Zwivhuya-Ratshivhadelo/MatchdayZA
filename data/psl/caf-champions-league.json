@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-12-01T14:00:33+02:00",
+  "updated": "2026-12-01T15:00:32+02:00",
   "log": [],
   "groups": [
     {
@@ -920,6 +920,15 @@
       "away": "Rivers United",
       "date": "2026-09-05T18:00:00+02:00",
       "match_id": "c4805147",
+      "status": "FT",
+      "home_score": 1,
+      "away_score": 1
+    },
+    {
+      "home": "Vipers",
+      "away": "FC Nouadhibou",
+      "date": "2026-09-05T18:00:00+02:00",
+      "match_id": "c4805148",
       "status": "FT",
       "home_score": 1,
       "away_score": 1

@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-01T14:00:34+02:00",
+  "updated": "2026-12-01T15:00:33+02:00",
   "log": [],
   "groups": [
     {
@@ -1495,7 +1495,7 @@
       "date": "2026-12-01T21:00:00+02:00",
       "match_id": "c4902385",
       "status": "NS",
-      "venue": "Stade Nelson-Mandela"
+      "venue": "Stade de Nelson Mandela"
     },
     {
       "home": "Durban City",
