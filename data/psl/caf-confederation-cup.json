@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-01T12:00:37+02:00",
+  "updated": "2026-12-01T13:00:38+02:00",
   "log": [],
   "groups": [
     {
@@ -740,15 +740,6 @@
       "away": "Jwaneng Galaxy FC",
       "date": "2026-09-04T17:00:00+02:00",
       "match_id": "c4805212",
-      "status": "FT",
-      "home_score": 1,
-      "away_score": 1
-    },
-    {
-      "home": "Panthere",
-      "away": "Rayon Sports",
-      "date": "2026-09-04T17:00:00+02:00",
-      "match_id": "c4805413",
       "status": "FT",
       "home_score": 1,
       "away_score": 1
@@ -1520,7 +1511,7 @@
       "date": "2026-12-05T18:00:00+02:00",
       "match_id": "c4886727",
       "status": "NS",
-      "venue": "Estádio 11 de Novembro"
+      "venue": "Estádio Cidade Universitária"
     },
     {
       "home": "Al Ahli Tripoli",
@@ -1544,7 +1535,7 @@
       "date": "2026-12-06T18:00:00+02:00",
       "match_id": "c4886722",
       "status": "NS",
-      "venue": "Stade 26 Mars"
+      "venue": "Stade Omnisports Modibo Keïta"
     },
     {
       "home": "ASKO Kara",
