@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-12-01T11:00:29+02:00",
+  "updated": "2026-12-01T12:00:36+02:00",
   "log": [],
   "groups": [
     {
@@ -1794,21 +1794,24 @@
       "away": "Al Hilal Omdurman",
       "date": "2026-12-18T19:00:00+02:00",
       "match_id": "c4886669",
-      "status": "NS"
+      "status": "NS",
+      "venue": "30 June Air Defence Stadium"
     },
     {
       "home": "Maghreb Fès",
       "away": "Horoya AC",
       "date": "2026-12-18T19:00:00+02:00",
       "match_id": "c4886671",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Stade d'Honneur"
     },
     {
       "home": "RSB Berkane",
       "away": "Simba SC",
       "date": "2026-12-18T19:00:00+02:00",
       "match_id": "c4886672",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Stade Municipal de Berkane"
     },
     {
       "home": "Colombe",
@@ -1816,7 +1819,8 @@
       "date": "2026-12-18T19:00:00+02:00",
       "match_id": "c4886673",
       "status": "NS",
-      "sa": true
+      "sa": true,
+      "venue": "Stade Omnisport Ahmadou Ahidjo"
     },
     {
       "home": "Zamalek SC",
