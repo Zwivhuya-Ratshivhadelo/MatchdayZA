@@ -80,7 +80,7 @@ https://www.matchdayza.co.za/match/armee-patriotique-rwandaise-fc-vs-aigles-du-c
 https://www.matchdayza.co.za/match/armee-patriotique-rwandaise-fc-vs-zamalek-sc-2026-10-16/
 https://www.matchdayza.co.za/match/as-douanes-vs-cr-belouizdad-2026-11-23/
 https://www.matchdayza.co.za/match/as-douanes-vs-hafia-fc-2026-09-05/
-https://www.matchdayza.co.za/match/as-far-rabat-vs-azam-fc-2026-12-18/
+https://www.matchdayza.co.za/match/as-far-rabat-vs-azam-fc-2026-12-19/
 https://www.matchdayza.co.za/match/as-far-rabat-vs-co-korhogo-2026-10-25/
 https://www.matchdayza.co.za/match/as-far-rabat-vs-durban-city-2026-11-28/
 https://www.matchdayza.co.za/match/as-maniema-union-vs-kabuscorp-sc-2026-10-25/
@@ -90,7 +90,7 @@ https://www.matchdayza.co.za/match/as-port-louis-2000-vs-durban-city-2026-10-25/
 https://www.matchdayza.co.za/match/as-port-louis-2000-vs-jwaneng-galaxy-fc-2026-09-04/
 https://www.matchdayza.co.za/match/as-port-vs-zamalek-sc-2026-09-04/
 https://www.matchdayza.co.za/match/as-psi-vs-co-korhogo-2026-09-04/
-https://www.matchdayza.co.za/match/as-real-bamako-vs-black-bulls-maputo-2026-12-18/
+https://www.matchdayza.co.za/match/as-real-bamako-vs-black-bulls-maputo-2026-12-20/
 https://www.matchdayza.co.za/match/as-real-bamako-vs-cs-sfaxien-2026-12-06/
 https://www.matchdayza.co.za/match/as-real-bamako-vs-esperance-zarzis-2026-10-24/
 https://www.matchdayza.co.za/match/as-real-bamako-vs-vitesse-fc-2026-09-11/
@@ -142,7 +142,6 @@ https://www.matchdayza.co.za/match/colombe-vs-orlando-pirates-2026-12-20/
 https://www.matchdayza.co.za/match/colombe-vs-simba-sc-2026-12-06/
 https://www.matchdayza.co.za/match/colombe-vs-stade-malien-2026-09-06/
 https://www.matchdayza.co.za/match/colombe-vs-teungueth-2026-10-25/
-https://www.matchdayza.co.za/match/cr-belouizdad-vs-as-douanes-2026-11-27/
 https://www.matchdayza.co.za/match/cr-belouizdad-vs-as-douanes-2026-12-01/
 https://www.matchdayza.co.za/match/cs-sfaxien-vs-afad-plateau-2026-10-24/
 https://www.matchdayza.co.za/match/cs-sfaxien-vs-black-bulls-maputo-2026-11-29/
@@ -151,7 +150,7 @@ https://www.matchdayza.co.za/match/dc-virunga-vs-primeiro-de-agosto-2026-10-18/
 https://www.matchdayza.co.za/match/diarra-vs-asko-kara-2026-10-18/
 https://www.matchdayza.co.za/match/diarra-vs-nations-fc-2026-09-05/
 https://www.matchdayza.co.za/match/djoliba-ac-vs-club-africain-tunis-2026-09-12/
-https://www.matchdayza.co.za/match/durban-city-vs-al-ahli-tripoli-2026-12-18/
+https://www.matchdayza.co.za/match/durban-city-vs-al-ahli-tripoli-2026-12-19/
 https://www.matchdayza.co.za/match/durban-city-vs-amazulu-fc-2026-10-13/
 https://www.matchdayza.co.za/match/durban-city-vs-as-port-louis-2000-2026-10-18/
 https://www.matchdayza.co.za/match/durban-city-vs-azam-fc-2026-12-04/
@@ -472,7 +471,7 @@ https://www.matchdayza.co.za/match/real-native-fc-vs-venda-fc-2026-09-18/
 https://www.matchdayza.co.za/match/red-arrows-vs-as-maniema-union-2026-12-05/
 https://www.matchdayza.co.za/match/red-arrows-vs-fc-rouge-2026-09-05/
 https://www.matchdayza.co.za/match/red-arrows-vs-kaizer-chiefs-2026-10-17/
-https://www.matchdayza.co.za/match/red-arrows-vs-singida-black-stars-sc-2026-12-18/
+https://www.matchdayza.co.za/match/red-arrows-vs-singida-black-stars-sc-2026-12-19/
 https://www.matchdayza.co.za/match/richards-bay-vs-amazulu-fc-2026-09-04/
 https://www.matchdayza.co.za/match/richards-bay-vs-chippa-united-2027-02-07/
 https://www.matchdayza.co.za/match/richards-bay-vs-durban-city-2027-01-15/
@@ -596,7 +595,7 @@ https://www.matchdayza.co.za/match/upington-city-vs-orbit-college-fc-2026-10-17/
 https://www.matchdayza.co.za/match/upington-city-vs-pretoria-university-fc-2026-09-19/
 https://www.matchdayza.co.za/match/upington-city-vs-real-native-fc-2026-08-29/
 https://www.matchdayza.co.za/match/usm-alger-vs-as-real-bamako-2026-11-29/
-https://www.matchdayza.co.za/match/usm-alger-vs-cs-sfaxien-2026-12-18/
+https://www.matchdayza.co.za/match/usm-alger-vs-cs-sfaxien-2026-12-20/
 https://www.matchdayza.co.za/match/venda-fc-vs-lerumo-lions-2026-08-21/
 https://www.matchdayza.co.za/match/venda-fc-vs-magesi-fc-2026-10-17/
 https://www.matchdayza.co.za/match/venda-fc-vs-pretoria-university-fc-2026-09-05/
