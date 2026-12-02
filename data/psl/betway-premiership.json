@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-02T11:00:27+02:00",
+  "updated": "2026-12-02T12:00:28+02:00",
   "log": [
     {
       "pos": 1,
@@ -1237,7 +1237,7 @@
       "home": "Kaizer Chiefs",
       "away": "TS Galaxy",
       "date": "2026-12-15T19:30:00+02:00",
-      "venue": "Royal Bafokeng Stadium, Rustenburg",
+      "venue": "Moses Mabhida Stadium, Durban",
       "status": "NS"
     },
     {
