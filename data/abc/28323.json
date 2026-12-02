@@ -5,19 +5,19 @@
   "name": "LP Limpopo Stream B",
   "slug": "lp-limpopo-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17737&stream_id=28323",
-  "updated": "2026-12-02T12:01:30+02:00",
+  "updated": "2026-12-02T18:01:43+02:00",
   "log": [
     {
       "pos": 1,
       "team": "Phinnet City FC",
-      "p": 7,
-      "w": 6,
+      "p": 8,
+      "w": 7,
       "d": 1,
       "l": 0,
-      "gf": 9,
+      "gf": 10,
       "ga": 0,
-      "gd": 9,
-      "pts": 19
+      "gd": 10,
+      "pts": 22
     },
     {
       "pos": 2,
@@ -58,13 +58,13 @@
     {
       "pos": 5,
       "team": "The Dolphins FC",
-      "p": 8,
+      "p": 9,
       "w": 4,
       "d": 2,
-      "l": 2,
+      "l": 3,
       "gf": 8,
-      "ga": 5,
-      "gd": 3,
+      "ga": 6,
+      "gd": 2,
       "pts": 14
     },
     {
@@ -681,6 +681,16 @@
       "date": "2026-12-01",
       "home_score": 2,
       "away_score": 2,
+      "status": "FT"
+    },
+    {
+      "home": "The Dolphins FC",
+      "away": "Phinnet City FC",
+      "match_no": 47,
+      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=47&s=l",
+      "date": "2026-12-01",
+      "home_score": 0,
+      "away_score": 1,
       "status": "FT"
     }
   ],

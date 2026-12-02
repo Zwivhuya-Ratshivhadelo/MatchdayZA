@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-02T17:00:38+02:00",
+  "updated": "2026-12-02T18:00:38+02:00",
   "log": [],
   "groups": [
     {
@@ -1491,20 +1491,20 @@
       "venue": "Moses Mabhida Stadium (Durban)"
     },
     {
-      "home": "Singida Black Stars SC",
-      "away": "CR Belouizdad",
-      "date": "2026-12-05T15:00:00+02:00",
-      "match_id": "c4904318",
-      "status": "NS",
-      "venue": "Uhuru Stadium"
-    },
-    {
       "home": "Red Arrows",
       "away": "AS Maniema Union",
       "date": "2026-12-05T15:00:00+02:00",
       "match_id": "c4886724",
       "status": "NS",
       "venue": "National Heroes Stadium"
+    },
+    {
+      "home": "Singida Black Stars SC",
+      "away": "CR Belouizdad",
+      "date": "2026-12-05T15:00:00+02:00",
+      "match_id": "c4904318",
+      "status": "NS",
+      "venue": "Uhuru Stadium"
     },
     {
       "home": "Primeiro de Agosto",
