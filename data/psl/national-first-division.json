@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-02T01:00:26+02:00",
+  "updated": "2026-12-02T02:00:37+02:00",
   "log": [
     {
       "pos": 1,
@@ -956,17 +956,6 @@
       "status": "FT"
     },
     {
-      "home": "Hope FC",
-      "away": "Real Native FC",
-      "date": "2026-11-21",
-      "venue": "Athlone Stadium, Cape Town",
-      "home_score": 0,
-      "away_score": 1,
-      "status": "FT",
-      "match_id": "2682150",
-      "url": "https://www.psl.co.za/matchcentre/detail/2682150-hope-fc-vs-real-native-fc"
-    },
-    {
       "home": "NWU FC",
       "away": "The Bees",
       "date": "2026-11-21",
@@ -1022,6 +1011,17 @@
       "status": "FT"
     },
     {
+      "home": "Hope FC",
+      "away": "Real Native FC",
+      "date": "2026-11-21",
+      "venue": "Athlone Stadium, Cape Town",
+      "match_id": "2682150",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682150-hope-fc-vs-real-native-fc",
+      "home_score": 0,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
       "home": "Venda Football Club",
       "away": "Leicesterford City FC",
       "date": "2026-11-21T15:30:00+02:00",
@@ -1062,17 +1062,6 @@
       "url": "https://www.psl.co.za/matchcentre/detail/2682158-real-native-fc-vs-university-of-preto",
       "home_score": 3,
       "away_score": 1,
-      "status": "FT"
-    },
-    {
-      "home": "Leicesterford City FC",
-      "away": "Hope FC",
-      "date": "2026-11-28",
-      "venue": "Global Stadium, Lebowakgomo",
-      "match_id": "2682163",
-      "url": "https://www.psl.co.za/matchcentre/detail/2682163-leicesterford-city-fc-vs-hope-fc",
-      "home_score": 1,
-      "away_score": 3,
       "status": "FT"
     },
     {
@@ -1117,6 +1106,17 @@
       "url": "https://www.psl.co.za/matchcentre/detail/2682165-the-bees-vs-upington-city",
       "home_score": 1,
       "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Leicesterford City FC",
+      "away": "Hope FC",
+      "date": "2026-11-28",
+      "venue": "Global Stadium, Lebowakgomo",
+      "match_id": "2682163",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682163-leicesterford-city-fc-vs-hope-fc",
+      "home_score": 1,
+      "away_score": 3,
       "status": "FT"
     }
   ],

@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-02T01:00:36+02:00",
+  "updated": "2026-12-02T02:00:40+02:00",
   "log": [],
   "groups": [
     {
@@ -1400,15 +1400,6 @@
       "venue": "Amaan Stadium"
     },
     {
-      "home": "CR Belouizdad",
-      "away": "AS Douanes",
-      "date": "2026-11-27T21:00:00+02:00",
-      "match_id": "c4895937",
-      "status": "FT",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
       "home": "AS FAR Rabat",
       "away": "Durban City",
       "date": "2026-11-28T21:00:00+02:00",
@@ -1482,13 +1473,6 @@
   ],
   "fixtures": [
     {
-      "home": "Singida Black Stars SC",
-      "away": "CR Belouizdad",
-      "date": "2026-12-04T16:00:00+02:00",
-      "match_id": "c4904318",
-      "status": "NS"
-    },
-    {
       "home": "Durban City",
       "away": "Azam FC",
       "date": "2026-12-04T18:00:00+02:00",
@@ -1496,6 +1480,13 @@
       "status": "NS",
       "sa": true,
       "venue": "Moses Mabhida Stadium (Durban)"
+    },
+    {
+      "home": "Singida Black Stars SC",
+      "away": "CR Belouizdad",
+      "date": "2026-12-04T19:00:00+02:00",
+      "match_id": "c4904318",
+      "status": "NS"
     },
     {
       "home": "Red Arrows",
@@ -1511,7 +1502,7 @@
       "date": "2026-12-05T18:00:00+02:00",
       "match_id": "c4886727",
       "status": "NS",
-      "venue": "Estádio Cidade Universitária"
+      "venue": "Estádio 11 de Novembro"
     },
     {
       "home": "Al Ahli Tripoli",
@@ -1535,7 +1526,7 @@
       "date": "2026-12-06T18:00:00+02:00",
       "match_id": "c4886722",
       "status": "NS",
-      "venue": "Stade Omnisports Modibo Keïta"
+      "venue": "Stade 26 Mars"
     },
     {
       "home": "ASKO Kara",
@@ -1548,14 +1539,14 @@
     {
       "home": "CR Belouizdad",
       "away": "Red Arrows",
-      "date": "2026-12-11T16:00:00+02:00",
+      "date": "2026-12-11T19:00:00+02:00",
       "match_id": "c4904317",
       "status": "NS"
     },
     {
       "home": "CR Belouizdad",
       "away": "AS Maniema Union",
-      "date": "2026-12-18T16:00:00+02:00",
+      "date": "2026-12-18T19:00:00+02:00",
       "match_id": "c4904316",
       "status": "NS"
     },
