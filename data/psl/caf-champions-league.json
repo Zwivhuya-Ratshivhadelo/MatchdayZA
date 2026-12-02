@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-12-02T13:00:31+02:00",
+  "updated": "2026-12-02T14:00:32+02:00",
   "log": [],
   "groups": [
     {
@@ -1811,7 +1811,7 @@
       "date": "2026-12-19T18:00:00+02:00",
       "match_id": "c4886674",
       "status": "NS",
-      "venue": "Suez Canal Stadium"
+      "venue": "Cairo International Stadium"
     },
     {
       "home": "Club Africain Tunis",

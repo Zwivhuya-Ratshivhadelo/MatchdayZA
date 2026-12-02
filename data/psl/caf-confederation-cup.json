@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-02T13:00:31+02:00",
+  "updated": "2026-12-02T14:00:33+02:00",
   "log": [],
   "groups": [
     {
@@ -1493,9 +1493,10 @@
     {
       "home": "Singida Black Stars SC",
       "away": "CR Belouizdad",
-      "date": "2026-12-04T19:00:00+02:00",
+      "date": "2026-12-05T15:00:00+02:00",
       "match_id": "c4904318",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Uhuru Stadium"
     },
     {
       "home": "Red Arrows",
