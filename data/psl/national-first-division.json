@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-02T05:00:18+02:00",
+  "updated": "2026-12-02T06:00:31+02:00",
   "log": [
     {
       "pos": 1,
@@ -191,17 +191,6 @@
       "status": "FT"
     },
     {
-      "home": "Hope",
-      "away": "Pretoria University FC",
-      "date": "2026-08-22",
-      "venue": "Athlone Stadium, Cape Town",
-      "home_score": 1,
-      "away_score": 0,
-      "status": "FT",
-      "match_id": "3019574",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019574-hope-vs-pretoria-university-fc"
-    },
-    {
       "home": "North West University",
       "away": "Upington City",
       "date": "2026-08-22",
@@ -257,15 +246,15 @@
       "status": "FT"
     },
     {
-      "home": "Highbury",
-      "away": "Hope",
-      "date": "2026-08-28",
-      "venue": "NMU (Madibaz) Stadium, Port Elizabeth",
+      "home": "Hope",
+      "away": "Pretoria University FC",
+      "date": "2026-08-22",
+      "venue": "Athlone Stadium, Cape Town",
+      "match_id": "3019574",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019574-hope-vs-pretoria-university-fc",
       "home_score": 1,
       "away_score": 0,
-      "status": "FT",
-      "match_id": "3019584",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019584-highbury-vs-hope"
+      "status": "FT"
     },
     {
       "home": "Orbit College FC",
@@ -275,6 +264,17 @@
       "match_id": "3019581",
       "url": "https://www.psl.co.za/matchcentre/detail/3019581-orbit-college-fc-vs-hungry-lions-fc",
       "home_score": 0,
+      "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Highbury",
+      "away": "Hope",
+      "date": "2026-08-28",
+      "venue": "NMU (Madibaz) Stadium, Port Elizabeth",
+      "match_id": "3019584",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019584-highbury-vs-hope",
+      "home_score": 1,
       "away_score": 0,
       "status": "FT"
     },

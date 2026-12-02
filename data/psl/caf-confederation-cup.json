@@ -3,14 +3,14 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-02T05:00:33+02:00",
+  "updated": "2026-12-02T06:00:34+02:00",
   "log": [],
   "groups": [
     {
       "name": "",
       "log": [
         {
-          "pos": 9,
+          "pos": 2,
           "team": "CR Belouizdad",
           "p": 0,
           "w": 0,
@@ -637,7 +637,7 @@
           "pts": 3
         },
         {
-          "pos": 2,
+          "pos": 3,
           "team": "Red Arrows",
           "p": 0,
           "w": 0,
@@ -649,7 +649,7 @@
           "pts": 0
         },
         {
-          "pos": 3,
+          "pos": 4,
           "team": "Singida Black Stars SC",
           "p": 1,
           "w": 0,
