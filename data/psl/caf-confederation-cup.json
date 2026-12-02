@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-02T16:00:37+02:00",
+  "updated": "2026-12-02T17:00:38+02:00",
   "log": [],
   "groups": [
     {
@@ -1549,7 +1549,7 @@
     {
       "home": "CR Belouizdad",
       "away": "Red Arrows",
-      "date": "2026-12-11T19:00:00+02:00",
+      "date": "2026-12-12T21:00:00+02:00",
       "match_id": "c4904317",
       "status": "NS",
       "venue": "Stade de Nelson Mandela"

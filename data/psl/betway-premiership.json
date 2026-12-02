@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-02T16:00:28+02:00",
+  "updated": "2026-12-02T17:00:31+02:00",
   "log": [
     {
       "pos": 1,
@@ -1322,6 +1322,13 @@
       "away": "Milford FC",
       "date": "2026-12-20T15:30:00+02:00",
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
+      "status": "NS"
+    },
+    {
+      "home": "Stellenbosch FC",
+      "away": "Mamelodi Sundowns",
+      "date": "2026-12-20T15:30:00+02:00",
+      "venue": "DHL Cape Town Stadium, Cape Town",
       "status": "NS"
     },
     {
