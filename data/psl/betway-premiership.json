@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-02T14:00:23+02:00",
+  "updated": "2026-12-02T15:00:27+02:00",
   "log": [
     {
       "pos": 1,
@@ -1321,7 +1321,7 @@
       "home": "TS Galaxy",
       "away": "Milford FC",
       "date": "2026-12-20T15:30:00+02:00",
-      "venue": "Mbombela Stadium, Nelspruit",
+      "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "status": "NS"
     },
     {
