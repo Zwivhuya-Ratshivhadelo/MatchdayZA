@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-02T03:00:20+02:00",
+  "updated": "2026-12-02T04:00:40+02:00",
   "log": [
     {
       "pos": 1,
@@ -499,17 +499,6 @@
       "status": "FT"
     },
     {
-      "home": "Hope",
-      "away": "Cape Town City FC",
-      "date": "2026-09-13",
-      "venue": "Athlone Stadium, Cape Town",
-      "home_score": 0,
-      "away_score": 2,
-      "status": "FT",
-      "match_id": "3019644",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019644-hope-vs-cape-town-city-fc"
-    },
-    {
       "home": "Highbury",
       "away": "Magesi FC",
       "date": "2026-09-13",
@@ -518,6 +507,17 @@
       "url": "https://www.psl.co.za/matchcentre/detail/3019628-highbury-vs-magesi-fc",
       "home_score": 0,
       "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Hope",
+      "away": "Cape Town City FC",
+      "date": "2026-09-13",
+      "venue": "Athlone Stadium, Cape Town",
+      "match_id": "3019644",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019644-hope-vs-cape-town-city-fc",
+      "home_score": 0,
+      "away_score": 2,
       "status": "FT"
     },
     {
@@ -541,17 +541,6 @@
       "home_score": 0,
       "away_score": 0,
       "status": "FT"
-    },
-    {
-      "home": "Hope",
-      "away": "Orbit College FC",
-      "date": "2026-09-19",
-      "venue": "Athlone Stadium, Cape Town",
-      "home_score": 1,
-      "away_score": 0,
-      "status": "FT",
-      "match_id": "3019601",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019601-hope-vs-orbit-college-fc"
     },
     {
       "home": "North West University",
@@ -593,6 +582,17 @@
       "venue": "Kanyamazane Stadium, Kanyamazane",
       "match_id": "3019655",
       "url": "https://www.psl.co.za/matchcentre/detail/3019655-the-bees-vs-lerumo-lions",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Hope",
+      "away": "Orbit College FC",
+      "date": "2026-09-19",
+      "venue": "Athlone Stadium, Cape Town",
+      "match_id": "3019601",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019601-hope-vs-orbit-college-fc",
       "home_score": 1,
       "away_score": 0,
       "status": "FT"

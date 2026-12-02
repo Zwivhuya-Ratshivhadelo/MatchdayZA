@@ -3,12 +3,13 @@
   "comp": "national-first-division",
   "home": "Hope",
   "away": "Cape Town City FC",
-  "updated": "2026-10-11T10:34:09+02:00",
+  "updated": "2026-12-02T04:00:40+02:00",
   "home_score": 0,
   "away_score": 2,
   "status": "FT",
   "minute": null,
   "events": [],
   "stats": [],
-  "lineups": []
+  "lineups": [],
+  "tried365": true
 }
