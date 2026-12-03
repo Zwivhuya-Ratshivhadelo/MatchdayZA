@@ -5,7 +5,7 @@
   "name": "GP Stream B",
   "slug": "gp-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17711&stream_id=28000",
-  "updated": "2026-12-03T18:01:09+02:00",
+  "updated": "2026-12-03T22:01:10+02:00",
   "log": [
     {
       "pos": 1,
@@ -45,6 +45,18 @@
     },
     {
       "pos": 4,
+      "team": "Mike-1-Stars FC",
+      "p": 9,
+      "w": 5,
+      "d": 1,
+      "l": 3,
+      "gf": 15,
+      "ga": 8,
+      "gd": 7,
+      "pts": 16
+    },
+    {
+      "pos": 5,
       "team": "Orlando Pirates FC",
       "p": 8,
       "w": 4,
@@ -56,7 +68,7 @@
       "pts": 14
     },
     {
-      "pos": 5,
+      "pos": 6,
       "team": "Tembisa Destroyers FC",
       "p": 9,
       "w": 4,
@@ -66,18 +78,6 @@
       "ga": 8,
       "gd": 2,
       "pts": 14
-    },
-    {
-      "pos": 6,
-      "team": "Mike-1-Stars FC",
-      "p": 8,
-      "w": 4,
-      "d": 1,
-      "l": 3,
-      "gf": 13,
-      "ga": 8,
-      "gd": 5,
-      "pts": 13
     },
     {
       "pos": 7,
@@ -118,13 +118,13 @@
     {
       "pos": 10,
       "team": "Dube Continental FC",
-      "p": 8,
+      "p": 9,
       "w": 2,
       "d": 2,
-      "l": 4,
+      "l": 5,
       "gf": 7,
-      "ga": 9,
-      "gd": -2,
+      "ga": 11,
+      "gd": -4,
       "pts": 8
     },
     {
@@ -651,6 +651,16 @@
       "date": "2026-11-28",
       "home_score": 2,
       "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Mike-1-Stars FC",
+      "away": "Dube Continental FC",
+      "match_no": 51,
+      "url": "https://inqaku.com/match/view?stream_id=28000&match_no=51&s=l",
+      "date": "2026-11-28",
+      "home_score": 2,
+      "away_score": 0,
       "status": "FT"
     }
   ],

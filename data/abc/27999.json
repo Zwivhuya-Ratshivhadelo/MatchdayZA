@@ -5,22 +5,34 @@
   "name": "GP Stream A",
   "slug": "gp-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17711&stream_id=27999",
-  "updated": "2026-12-03T18:01:04+02:00",
+  "updated": "2026-12-03T22:01:06+02:00",
   "log": [
     {
       "pos": 1,
       "team": "Tembisa Hollywood Thunder",
-      "p": 9,
+      "p": 10,
       "w": 6,
-      "d": 3,
+      "d": 4,
       "l": 0,
-      "gf": 14,
-      "ga": 5,
+      "gf": 15,
+      "ga": 6,
       "gd": 9,
-      "pts": 21
+      "pts": 22
     },
     {
       "pos": 2,
+      "team": "Ssu M-17 FC",
+      "p": 9,
+      "w": 5,
+      "d": 3,
+      "l": 1,
+      "gf": 18,
+      "ga": 8,
+      "gd": 10,
+      "pts": 18
+    },
+    {
+      "pos": 3,
       "team": "Dinoko City FC",
       "p": 9,
       "w": 5,
@@ -32,7 +44,7 @@
       "pts": 17
     },
     {
-      "pos": 3,
+      "pos": 4,
       "team": "University of Johannesburg FC",
       "p": 9,
       "w": 5,
@@ -42,18 +54,6 @@
       "ga": 8,
       "gd": 4,
       "pts": 16
-    },
-    {
-      "pos": 4,
-      "team": "Ssu M-17 FC",
-      "p": 8,
-      "w": 4,
-      "d": 3,
-      "l": 1,
-      "gf": 15,
-      "ga": 7,
-      "gd": 8,
-      "pts": 15
     },
     {
       "pos": 5,
@@ -70,13 +70,13 @@
     {
       "pos": 6,
       "team": "La Masia FC",
-      "p": 9,
+      "p": 10,
       "w": 3,
       "d": 3,
-      "l": 3,
-      "gf": 9,
-      "ga": 10,
-      "gd": -1,
+      "l": 4,
+      "gf": 10,
+      "ga": 13,
+      "gd": -3,
       "pts": 12
     },
     {
@@ -118,14 +118,14 @@
     {
       "pos": 10,
       "team": "Tshwane South College FC",
-      "p": 9,
+      "p": 10,
       "w": 1,
-      "d": 3,
+      "d": 4,
       "l": 5,
-      "gf": 15,
-      "ga": 19,
+      "gf": 16,
+      "ga": 20,
       "gd": -4,
-      "pts": 6
+      "pts": 7
     },
     {
       "pos": 11,
@@ -671,6 +671,26 @@
       "date": "2026-11-28",
       "home_score": 2,
       "away_score": 3,
+      "status": "FT"
+    },
+    {
+      "home": "Tembisa Hollywood Thunder",
+      "away": "Tshwane South College FC",
+      "match_no": 60,
+      "url": "https://inqaku.com/match/view?stream_id=27999&match_no=60&s=l",
+      "date": "2026-12-02",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Ssu M-17 FC",
+      "away": "La Masia FC",
+      "match_no": 56,
+      "url": "https://inqaku.com/match/view?stream_id=27999&match_no=56&s=l",
+      "date": "2026-12-02",
+      "home_score": 3,
+      "away_score": 1,
       "status": "FT"
     }
   ],
