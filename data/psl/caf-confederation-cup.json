@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-03T03:00:37+02:00",
+  "updated": "2026-12-03T04:00:39+02:00",
   "log": [],
   "groups": [
     {
@@ -1480,15 +1480,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Durban City",
-      "away": "Azam FC",
-      "date": "2026-12-04T18:00:00+02:00",
-      "match_id": "c4886725",
-      "status": "NS",
-      "sa": true,
-      "venue": "Moses Mabhida Stadium (Durban)"
-    },
     {
       "home": "Red Arrows",
       "away": "AS Maniema Union",
