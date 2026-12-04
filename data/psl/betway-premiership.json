@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-04T21:11:20+02:00",
+  "updated": "2026-12-04T21:13:26+02:00",
   "log": [
     {
       "pos": 1,
@@ -1140,11 +1140,11 @@
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "match_id": "2674067",
       "url": "https://www.psl.co.za/matchcentre/detail/2674067-marumo-gallants-vs-chippa-united",
-      "latest": "79' Sub, Chippa United: Asanele Bonani on for Justice Figuareido",
+      "latest": "81' Yellow card, Yanga Madiba (Marumo Gallants)",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "81'"
+      "minute": "84'"
     }
   ],
   "fixtures": [

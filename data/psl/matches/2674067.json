@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Marumo Gallants",
   "away": "Chippa United",
-  "updated": "2026-12-04T21:11:20+02:00",
+  "updated": "2026-12-04T21:13:26+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "81'",
+  "minute": "84'",
   "events": [
+    {
+      "minute": "81'",
+      "type": "yellow",
+      "player": "Yanga Madiba",
+      "team": "Marumo Gallants"
+    },
     {
       "minute": "79'",
       "type": "sub",
@@ -73,8 +79,8 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "11",
-      "away": "2"
+      "home": "12",
+      "away": "3"
     },
     {
       "label": "Shots on target",
@@ -84,7 +90,7 @@
     {
       "label": "Corners",
       "home": "2",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Offsides",
@@ -93,12 +99,12 @@
     },
     {
       "label": "Fouls",
-      "home": "11",
+      "home": "12",
       "away": "12"
     },
     {
       "label": "Yellow Cards",
-      "home": "0",
+      "home": "1",
       "away": "1"
     },
     {
