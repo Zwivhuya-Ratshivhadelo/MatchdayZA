@@ -83,7 +83,7 @@
     {
       "label": "Passes Completed",
       "home": "148",
-      "away": "171"
+      "away": "172"
     },
     {
       "label": "Shots Off Target",
@@ -102,8 +102,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "176",
-      "away": "210"
+      "home": "175",
+      "away": "211"
     },
     {
       "label": "Goalkeeper Saves",
@@ -113,7 +113,7 @@
     {
       "label": "Tackles Won",
       "home": "4/6 (67%)",
-      "away": "5/6 (83%)"
+      "away": "5/7 (71%)"
     },
     {
       "label": "Clearances",
