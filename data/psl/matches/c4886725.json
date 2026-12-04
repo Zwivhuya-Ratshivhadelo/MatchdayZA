@@ -2,7 +2,7 @@
   "home": "Durban City",
   "away": "Azam FC",
   "status": "LIVE",
-  "minute": "81'",
+  "minute": "83'",
   "home_score": 0,
   "away_score": 0,
   "events": [
@@ -27,8 +27,8 @@
     },
     {
       "label": "Attacks",
-      "home": "81",
-      "away": "74"
+      "home": "83",
+      "away": "75"
     },
     {
       "label": "Corners",
@@ -48,7 +48,7 @@
     {
       "label": "Throw-Ins",
       "home": "13",
-      "away": "10"
+      "away": "11"
     },
     {
       "label": "Goal Kicks",
@@ -82,8 +82,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "296",
-      "away": "280"
+      "home": "304",
+      "away": "286"
     },
     {
       "label": "Shots Off Target",
@@ -102,8 +102,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "342",
-      "away": "338"
+      "home": "352",
+      "away": "344"
     },
     {
       "label": "Goalkeeper Saves",
@@ -112,8 +112,8 @@
     },
     {
       "label": "Tackles Won",
-      "home": "8/10 (80%)",
-      "away": "7/14 (50%)"
+      "home": "9/11 (82%)",
+      "away": "8/15 (53%)"
     },
     {
       "label": "Clearances",
@@ -198,8 +198,18 @@
       ],
       "subs": [
         {
+          "no": 35,
+          "name": "Luphumlo Sifumba",
+          "pos": "Midfielder"
+        },
+        {
           "no": 11,
           "name": "Saziso Magawana",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Samkelo Maseko",
           "pos": "Attacker"
         },
         {
@@ -231,16 +241,6 @@
           "no": 28,
           "name": "Ethan Brooks",
           "pos": "Midfielder"
-        },
-        {
-          "no": 35,
-          "name": "Luphumlo Sifumba",
-          "pos": "Midfielder"
-        },
-        {
-          "no": 10,
-          "name": "Samkelo Maseko",
-          "pos": "Attacker"
         },
         {
           "no": "",
@@ -310,9 +310,19 @@
       ],
       "subs": [
         {
+          "no": 4,
+          "name": "Donovan Makoma",
+          "pos": "Midfielder"
+        },
+        {
           "no": 10,
           "name": "Kipré Zunon",
           "pos": "Midfielder"
+        },
+        {
+          "no": 20,
+          "name": "Henoc Molia",
+          "pos": "Attacker"
         },
         {
           "no": 32,
@@ -335,18 +345,8 @@
           "pos": "Defender"
         },
         {
-          "no": 4,
-          "name": "Donovan Makoma",
-          "pos": "Midfielder"
-        },
-        {
           "no": 9,
           "name": "Abdul Hamisi Suleiman",
-          "pos": "Attacker"
-        },
-        {
-          "no": 20,
-          "name": "Henoc Molia",
           "pos": "Attacker"
         },
         {
