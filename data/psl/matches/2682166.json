@@ -1,0 +1,56 @@
+{
+  "match_id": "2682166",
+  "comp": "national-first-division",
+  "home": "Real Native FC",
+  "away": "Orbit College FC",
+  "updated": "2026-12-04T21:33:44+02:00",
+  "home_score": 3,
+  "away_score": 1,
+  "status": "FT",
+  "minute": null,
+  "events": [],
+  "stats": [
+    {
+      "label": "Attacks",
+      "home": "23",
+      "away": "15"
+    },
+    {
+      "label": "Corners",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [],
+  "tried365": true
+}

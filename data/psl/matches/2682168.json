@@ -1,0 +1,61 @@
+{
+  "match_id": "2682168",
+  "comp": "national-first-division",
+  "home": "Lerumo Lions",
+  "away": "Gomora United",
+  "updated": "2026-12-04T21:33:44+02:00",
+  "home_score": 0,
+  "away_score": 0,
+  "status": "FT",
+  "minute": null,
+  "events": [],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "58%",
+      "away": "42%"
+    },
+    {
+      "label": "Attacks",
+      "home": "143",
+      "away": "136"
+    },
+    {
+      "label": "Corners",
+      "home": "11",
+      "away": "2"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Offsides",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "18",
+      "away": "19"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "3",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [],
+  "tried365": true
+}

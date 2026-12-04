@@ -1,0 +1,21 @@
+{
+  "match_id": "2682167",
+  "comp": "national-first-division",
+  "home": "Highbury",
+  "away": "Venda Football Club",
+  "updated": "2026-12-04T21:33:44+02:00",
+  "home_score": 2,
+  "away_score": 2,
+  "status": "FT",
+  "minute": null,
+  "events": [],
+  "stats": [
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "1"
+    }
+  ],
+  "lineups": [],
+  "tried365": true
+}

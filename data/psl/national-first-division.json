@@ -4,27 +4,27 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-04T17:55:42+02:00",
+  "updated": "2026-12-04T21:33:44+02:00",
   "log": [
     {
       "pos": 1,
-      "team": "Lerumo Lions",
-      "club": "Lerumo_Lions",
-      "p": 12,
-      "w": 8,
+      "team": "Real Native FC",
+      "club": "Real_Native_FC",
+      "p": 13,
+      "w": 9,
       "d": 2,
       "l": 2,
-      "pts": 26
+      "pts": 29
     },
     {
       "pos": 2,
-      "team": "Real Native FC",
-      "club": "Real_Native_FC",
-      "p": 12,
+      "team": "Lerumo Lions",
+      "club": "Lerumo_Lions",
+      "p": 13,
       "w": 8,
-      "d": 2,
+      "d": 3,
       "l": 2,
-      "pts": 26
+      "pts": 27
     },
     {
       "pos": 3,
@@ -50,11 +50,11 @@
       "pos": 5,
       "team": "Highbury",
       "club": "Highbury",
-      "p": 12,
+      "p": 13,
       "w": 6,
-      "d": 3,
+      "d": 4,
       "l": 3,
-      "pts": 21
+      "pts": 22
     },
     {
       "pos": 6,
@@ -100,21 +100,21 @@
       "pos": 10,
       "team": "Gomora United",
       "club": "Gomora_United",
-      "p": 12,
+      "p": 13,
       "w": 3,
-      "d": 4,
+      "d": 5,
       "l": 5,
-      "pts": 13
+      "pts": 14
     },
     {
       "pos": 11,
       "team": "Venda Football Club",
       "club": "Venda_Football_Club",
-      "p": 12,
+      "p": 13,
       "w": 2,
-      "d": 4,
+      "d": 5,
       "l": 6,
-      "pts": 10
+      "pts": 11
     },
     {
       "pos": 12,
@@ -160,10 +160,10 @@
       "pos": 16,
       "team": "Orbit College FC",
       "club": "Orbit_College_FC",
-      "p": 12,
+      "p": 13,
       "w": 1,
       "d": 5,
-      "l": 6,
+      "l": 7,
       "pts": 8
     }
   ],
@@ -1122,38 +1122,35 @@
     {
       "home": "Lerumo Lions",
       "away": "Gomora United",
-      "date": "2026-12-04T15:30:00+02:00",
+      "date": "2026-12-04",
       "venue": "Dobsonville Stadium, Soweto, Johannesburg",
-      "match_id": "3019778",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019778",
+      "match_id": "2682168",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682168-lerumo-lions-vs-gomora-united",
       "home_score": 0,
       "away_score": 0,
-      "status": "FT",
-      "minute": "90+3'"
+      "status": "FT"
     },
     {
       "home": "Real Native FC",
       "away": "Orbit College FC",
-      "date": "2026-12-04T15:30:00+02:00",
+      "date": "2026-12-04",
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
-      "match_id": "3019724",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019724",
+      "match_id": "2682166",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682166-real-native-fc-vs-orbit-college-fc",
       "home_score": 3,
       "away_score": 1,
-      "status": "LIVE",
-      "minute": "45'"
+      "status": "FT"
     },
     {
       "home": "Highbury",
       "away": "Venda Football Club",
-      "date": "2026-12-04T15:30:00+02:00",
+      "date": "2026-12-04",
       "venue": "Nelson Mandela University Stadium, Port Elizabeth",
-      "match_id": "3019609",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019609",
+      "match_id": "2682167",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682167-highbury-vs-venda-football-club",
       "home_score": 2,
       "away_score": 2,
-      "status": "FT",
-      "minute": "90'"
+      "status": "FT"
     }
   ],
   "fixtures": [
@@ -1177,6 +1174,37 @@
       "date": "2026-12-05T15:30:00+02:00",
       "venue": "Harry Gwala Stadium, Pietermaritzburg",
       "status": "NS"
+    },
+    {
+      "home": "NWU FC",
+      "away": "Hungry Lions",
+      "date": "2026-12-05T15:30:00+02:00",
+      "venue": "NWU Fanie Du Toit Sports Ground, Potchefstroom",
+      "status": "NS"
+    },
+    {
+      "home": "University of Pretoria",
+      "away": "Magesi FC",
+      "date": "2026-12-05T15:30:00+02:00",
+      "venue": "Tuks Stadium, Pretoria",
+      "status": "NS"
+    },
+    {
+      "home": "Hungry Lions",
+      "away": "Leicesterford City FC",
+      "date": "2026-12-11T15:30:00+02:00",
+      "venue": "Mxolisi Dicky Jacobs Stadium, Upington",
+      "status": "NS"
+    },
+    {
+      "home": "Orbit College FC",
+      "away": "Midlands Wanderers",
+      "date": "2026-12-11T15:30:00+02:00"
+    },
+    {
+      "home": "Cape Town City FC",
+      "away": "Highbury",
+      "date": "2026-12-11T19:30:00+02:00"
     }
   ],
   "extra": [

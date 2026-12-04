@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-04T21:33:16+02:00",
+  "updated": "2026-12-04T21:33:37+02:00",
   "log": [
     {
       "pos": 1,
@@ -70,10 +70,10 @@
       "pos": 7,
       "team": "Chippa United",
       "club": "Chippa_United",
-      "p": 10,
+      "p": 11,
       "w": 3,
       "d": 5,
-      "l": 2,
+      "l": 3,
       "pts": 14
     },
     {
@@ -128,6 +128,16 @@
     },
     {
       "pos": 13,
+      "team": "Marumo Gallants",
+      "club": "Marumo_Gallants",
+      "p": 11,
+      "w": 2,
+      "d": 2,
+      "l": 7,
+      "pts": 8
+    },
+    {
+      "pos": 14,
       "team": "TS Galaxy",
       "club": "TS_Galaxy",
       "p": 10,
@@ -137,7 +147,7 @@
       "pts": 7
     },
     {
-      "pos": 14,
+      "pos": 15,
       "team": "Siwelele",
       "club": "Siwelele",
       "p": 10,
@@ -147,7 +157,7 @@
       "pts": 7
     },
     {
-      "pos": 15,
+      "pos": 16,
       "team": "Richards Bay",
       "club": "Richards_Bay",
       "p": 10,
@@ -155,16 +165,6 @@
       "d": 3,
       "l": 6,
       "pts": 6
-    },
-    {
-      "pos": 16,
-      "team": "Marumo Gallants",
-      "club": "Marumo_Gallants",
-      "p": 10,
-      "w": 1,
-      "d": 2,
-      "l": 7,
-      "pts": 5
     }
   ],
   "results": [
@@ -1136,7 +1136,7 @@
     {
       "home": "Marumo Gallants",
       "away": "Chippa United",
-      "date": "2026-12-04T19:30:00+02:00",
+      "date": "2026-12-04",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "match_id": "2674067",
       "url": "https://www.psl.co.za/matchcentre/detail/2674067-marumo-gallants-vs-chippa-united",
@@ -1208,7 +1208,7 @@
       "home": "Siwelele",
       "away": "Durban City",
       "date": "2026-12-08T19:30:00+02:00",
-      "venue": "Dr Molemela Stadium, Bloemfontein",
+      "venue": "Free State Stadium, Bloemfontein",
       "status": "NS"
     },
     {
