@@ -2,20 +2,20 @@
   "home": "Durban City",
   "away": "Azam FC",
   "status": "LIVE",
-  "minute": "21'",
+  "minute": "24'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
   "stats": [
     {
       "label": "Possession",
-      "home": "36%",
-      "away": "64%"
+      "home": "39%",
+      "away": "61%"
     },
     {
       "label": "Attacks",
-      "home": "23",
-      "away": "23"
+      "home": "25",
+      "away": "24"
     },
     {
       "label": "Corners",
@@ -25,7 +25,7 @@
     {
       "label": "Free Kicks",
       "home": "2",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Offsides",
@@ -34,13 +34,13 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "2",
+      "home": "3",
       "away": "3"
     },
     {
       "label": "Goal Kicks",
-      "home": "1",
-      "away": "2"
+      "home": "2",
+      "away": "3"
     },
     {
       "label": "Yellow Cards",
@@ -54,7 +54,7 @@
     },
     {
       "label": "Total Shots",
-      "home": "2",
+      "home": "3",
       "away": "4"
     },
     {
@@ -69,12 +69,12 @@
     },
     {
       "label": "Passes Completed",
-      "home": "51",
-      "away": "103"
+      "home": "59",
+      "away": "106"
     },
     {
       "label": "Shots Off Target",
-      "home": "1",
+      "home": "2",
       "away": "1"
     },
     {
@@ -89,8 +89,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "65",
-      "away": "119"
+      "home": "75",
+      "away": "125"
     },
     {
       "label": "Goalkeeper Saves",
@@ -99,8 +99,8 @@
     },
     {
       "label": "Tackles Won",
-      "home": "1/1 (100%)",
-      "away": "2/2 (100%)"
+      "home": "1/2 (50%)",
+      "away": "4/4 (100%)"
     },
     {
       "label": "Clearances",
@@ -110,7 +110,7 @@
     {
       "label": "Was Fouled",
       "home": "2",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Was Dribbled Past",
@@ -119,7 +119,7 @@
     },
     {
       "label": "Fouls",
-      "home": "4",
+      "home": "5",
       "away": "2"
     }
   ],
