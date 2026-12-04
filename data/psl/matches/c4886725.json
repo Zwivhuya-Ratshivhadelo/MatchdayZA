@@ -2,7 +2,7 @@
   "home": "Durban City",
   "away": "Azam FC",
   "status": "LIVE",
-  "minute": "87'",
+  "minute": "89'",
   "home_score": 0,
   "away_score": 0,
   "events": [
@@ -27,8 +27,8 @@
     },
     {
       "label": "Attacks",
-      "home": "85",
-      "away": "78"
+      "home": "86",
+      "away": "79"
     },
     {
       "label": "Corners",
@@ -37,8 +37,8 @@
     },
     {
       "label": "Free Kicks",
-      "home": "11",
-      "away": "16"
+      "home": "12",
+      "away": "18"
     },
     {
       "label": "Offsides",
@@ -68,12 +68,12 @@
     {
       "label": "Total Shots",
       "home": "13",
-      "away": "8"
+      "away": "9"
     },
     {
       "label": "Shots On Target",
       "home": "2",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Big Chances Created",
@@ -82,8 +82,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "320",
-      "away": "292"
+      "home": "327",
+      "away": "298"
     },
     {
       "label": "Shots Off Target",
@@ -102,8 +102,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "368",
-      "away": "351"
+      "home": "377",
+      "away": "360"
     },
     {
       "label": "Goalkeeper Saves",
@@ -113,7 +113,7 @@
     {
       "label": "Tackles Won",
       "home": "9/11 (82%)",
-      "away": "8/15 (53%)"
+      "away": "9/16 (56%)"
     },
     {
       "label": "Clearances",
@@ -122,8 +122,8 @@
     },
     {
       "label": "Was Fouled",
-      "home": "11",
-      "away": "16"
+      "home": "12",
+      "away": "18"
     },
     {
       "label": "Was Dribbled Past",
@@ -132,8 +132,8 @@
     },
     {
       "label": "Fouls",
-      "home": "16",
-      "away": "11"
+      "home": "18",
+      "away": "12"
     }
   ],
   "lineups": [
