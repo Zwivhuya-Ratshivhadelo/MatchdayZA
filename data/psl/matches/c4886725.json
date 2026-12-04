@@ -2,7 +2,7 @@
   "home": "Durban City",
   "away": "Azam FC",
   "status": "LIVE",
-  "minute": "73'",
+  "minute": "75'",
   "home_score": 0,
   "away_score": 0,
   "events": [
@@ -22,23 +22,23 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "50%",
-      "away": "50%"
+      "home": "51%",
+      "away": "49%"
     },
     {
       "label": "Attacks",
-      "home": "73",
-      "away": "67"
+      "home": "77",
+      "away": "68"
     },
     {
       "label": "Corners",
       "home": "5",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Free Kicks",
       "home": "10",
-      "away": "13"
+      "away": "14"
     },
     {
       "label": "Offsides",
@@ -47,12 +47,12 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "12",
+      "home": "13",
       "away": "8"
     },
     {
       "label": "Goal Kicks",
-      "home": "3",
+      "home": "4",
       "away": "10"
     },
     {
@@ -82,8 +82,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "262",
-      "away": "255"
+      "home": "271",
+      "away": "262"
     },
     {
       "label": "Shots Off Target",
@@ -102,8 +102,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "303",
-      "away": "306"
+      "home": "314",
+      "away": "315"
     },
     {
       "label": "Goalkeeper Saves",
@@ -118,12 +118,12 @@
     {
       "label": "Clearances",
       "home": "15",
-      "away": "13"
+      "away": "14"
     },
     {
       "label": "Was Fouled",
       "home": "10",
-      "away": "13"
+      "away": "14"
     },
     {
       "label": "Was Dribbled Past",
@@ -132,7 +132,7 @@
     },
     {
       "label": "Fouls",
-      "home": "13",
+      "home": "14",
       "away": "10"
     }
   ],
@@ -310,6 +310,11 @@
       ],
       "subs": [
         {
+          "no": 10,
+          "name": "Kipré Zunon",
+          "pos": "Midfielder"
+        },
+        {
           "no": 32,
           "name": "Zuberi Foba Masudi",
           "pos": "Goalkeeper"
@@ -332,11 +337,6 @@
         {
           "no": 4,
           "name": "Donovan Makoma",
-          "pos": "Midfielder"
-        },
-        {
-          "no": 10,
-          "name": "Kipré Zunon",
           "pos": "Midfielder"
         },
         {
