@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-04T21:23:57+02:00",
+  "updated": "2026-12-04T21:25:00+02:00",
   "log": [
     {
       "pos": 1,
@@ -1140,10 +1140,10 @@
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "match_id": "2674067",
       "url": "https://www.psl.co.za/matchcentre/detail/2674067-marumo-gallants-vs-chippa-united",
-      "latest": "90+1' Penalty scored, Thabiso Kutumela (Marumo Gallants)",
+      "latest": "90+5' Full time",
       "home_score": 1,
       "away_score": 0,
-      "status": "LIVE",
+      "status": "FT",
       "minute": "90+4'"
     }
   ],
