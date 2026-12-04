@@ -2,20 +2,27 @@
   "home": "Durban City",
   "away": "Azam FC",
   "status": "LIVE",
-  "minute": "30'",
+  "minute": "32'",
   "home_score": 0,
   "away_score": 0,
-  "events": [],
+  "events": [
+    {
+      "minute": "29'",
+      "type": "yellow",
+      "team": "Azam FC",
+      "player": "Pascal Msindo"
+    }
+  ],
   "stats": [
     {
       "label": "Possession",
-      "home": "38%",
-      "away": "62%"
+      "home": "39%",
+      "away": "61%"
     },
     {
       "label": "Attacks",
-      "home": "30",
-      "away": "36"
+      "home": "32",
+      "away": "38"
     },
     {
       "label": "Corners",
@@ -24,8 +31,8 @@
     },
     {
       "label": "Free Kicks",
-      "home": "4",
-      "away": "7"
+      "home": "5",
+      "away": "8"
     },
     {
       "label": "Offsides",
@@ -40,12 +47,12 @@
     {
       "label": "Goal Kicks",
       "home": "2",
-      "away": "5"
+      "away": "6"
     },
     {
       "label": "Yellow Cards",
       "home": "0",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Red Cards",
@@ -54,7 +61,7 @@
     },
     {
       "label": "Total Shots",
-      "home": "3",
+      "home": "4",
       "away": "4"
     },
     {
@@ -69,12 +76,12 @@
     },
     {
       "label": "Passes Completed",
-      "home": "74",
-      "away": "141"
+      "home": "82",
+      "away": "143"
     },
     {
       "label": "Shots Off Target",
-      "home": "2",
+      "home": "3",
       "away": "1"
     },
     {
@@ -89,8 +96,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "94",
-      "away": "165"
+      "home": "103",
+      "away": "170"
     },
     {
       "label": "Goalkeeper Saves",
@@ -109,8 +116,8 @@
     },
     {
       "label": "Was Fouled",
-      "home": "4",
-      "away": "7"
+      "home": "5",
+      "away": "8"
     },
     {
       "label": "Was Dribbled Past",
@@ -119,8 +126,8 @@
     },
     {
       "label": "Fouls",
-      "home": "6",
-      "away": "4"
+      "home": "8",
+      "away": "5"
     }
   ],
   "lineups": [
