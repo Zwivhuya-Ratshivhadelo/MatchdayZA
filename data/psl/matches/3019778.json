@@ -3,11 +3,11 @@
   "comp": "national-first-division",
   "home": "Lerumo Lions",
   "away": "Gomora United",
-  "updated": "2026-12-04T16:57:50+02:00",
+  "updated": "2026-12-04T17:00:11+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "67'",
+  "minute": "69'",
   "stats": [
     {
       "label": "Possession",
@@ -16,8 +16,8 @@
     },
     {
       "label": "Attacks",
-      "home": "104",
-      "away": "109"
+      "home": "106",
+      "away": "111"
     },
     {
       "label": "Corners",
@@ -36,8 +36,8 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "10",
-      "away": "11"
+      "home": "11",
+      "away": "12"
     },
     {
       "label": "Goal Kicks",
