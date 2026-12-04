@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Marumo Gallants",
   "away": "Chippa United",
-  "updated": "2026-12-04T21:00:47+02:00",
+  "updated": "2026-12-04T21:02:56+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "71'",
+  "minute": "73'",
   "events": [
     {
       "minute": "70'",
@@ -15,6 +15,13 @@
       "team": "Marumo Gallants",
       "player_in": "Thabiso Kutumela",
       "player_out": "Sibusiso Ncube"
+    },
+    {
+      "minute": "70'",
+      "type": "sub",
+      "team": "Marumo Gallants",
+      "player_in": "Katlego Otladisa",
+      "player_out": "Ndabayithethwa Ndlondlo"
     },
     {
       "minute": "57'",
@@ -66,7 +73,7 @@
     },
     {
       "label": "Fouls",
-      "home": "9",
+      "home": "10",
       "away": "11"
     },
     {
