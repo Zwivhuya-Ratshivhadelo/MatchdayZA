@@ -2,7 +2,7 @@
   "home": "Durban City",
   "away": "Azam FC",
   "status": "LIVE",
-  "minute": "13'",
+  "minute": "16'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
@@ -14,8 +14,8 @@
     },
     {
       "label": "Attacks",
-      "home": "16",
-      "away": "10"
+      "home": "19",
+      "away": "13"
     },
     {
       "label": "Corners",
@@ -30,7 +30,7 @@
     {
       "label": "Offsides",
       "home": "0",
-      "away": "1"
+      "away": "0"
     },
     {
       "label": "Throw-Ins",
