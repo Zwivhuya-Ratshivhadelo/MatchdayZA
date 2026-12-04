@@ -1350,5 +1350,632 @@
   "2674064": {
     "home": "sekhukhune-united",
     "away": "siwelele"
-  }
+  },
+  "2674066": {
+    "home": "golden-arrows",
+    "away": "kruger-united"
+  },
+  "2674068": {
+    "home": "orlando-pirates",
+    "away": "stellenbosch-fc"
+  },
+  "2674069": {
+    "home": "mamelodi-sundowns",
+    "away": "polokwane-city"
+  },
+  "2674070": {
+    "home": "sekhukhune-united",
+    "away": "amazulu-fc"
+  },
+  "2674071": {
+    "home": "milford-fc",
+    "away": "kaizer-chiefs"
+  },
+  "2674072": {
+    "home": "siwelele",
+    "away": "durban-city"
+  },
+  "2674073": {
+    "home": "ts-galaxy",
+    "away": "richards-bay"
+  },
+  "2674074": {
+    "home": "chippa-united",
+    "away": "amazulu-fc"
+  },
+  "2674075": {
+    "home": "kruger-united",
+    "away": "siwelele"
+  },
+  "2674076": {
+    "home": "mamelodi-sundowns",
+    "away": "sekhukhune-united"
+  },
+  "2674077": {
+    "home": "richards-bay",
+    "away": "orlando-pirates"
+  },
+  "2674078": {
+    "home": "stellenbosch-fc",
+    "away": "milford-fc"
+  },
+  "2674079": {
+    "home": "durban-city",
+    "away": "marumo-gallants"
+  },
+  "2674080": {
+    "home": "kaizer-chiefs",
+    "away": "ts-galaxy"
+  },
+  "2674081": {
+    "home": "polokwane-city",
+    "away": "golden-arrows"
+  },
+  "2674082": {
+    "home": "richards-bay",
+    "away": "siwelele"
+  },
+  "2674083": {
+    "home": "stellenbosch-fc",
+    "away": "mamelodi-sundowns"
+  },
+  "2674084": {
+    "home": "amazulu-fc",
+    "away": "kruger-united"
+  },
+  "2674085": {
+    "home": "marumo-gallants",
+    "away": "kaizer-chiefs"
+  },
+  "2674086": {
+    "home": "sekhukhune-united",
+    "away": "golden-arrows"
+  },
+  "2674087": {
+    "home": "orlando-pirates",
+    "away": "polokwane-city"
+  },
+  "2674088": {
+    "home": "ts-galaxy",
+    "away": "milford-fc"
+  },
+  "2674089": {
+    "home": "durban-city",
+    "away": "chippa-united"
+  },
+  "2674090": {
+    "home": "kruger-united",
+    "away": "sekhukhune-united"
+  },
+  "2674091": {
+    "home": "mamelodi-sundowns",
+    "away": "orlando-pirates"
+  },
+  "2674092": {
+    "home": "polokwane-city",
+    "away": "chippa-united"
+  },
+  "2674093": {
+    "home": "golden-arrows",
+    "away": "richards-bay"
+  },
+  "2674094": {
+    "home": "milford-fc",
+    "away": "marumo-gallants"
+  },
+  "2674095": {
+    "home": "amazulu-fc",
+    "away": "ts-galaxy"
+  },
+  "2674096": {
+    "home": "siwelele",
+    "away": "stellenbosch-fc"
+  },
+  "2674097": {
+    "home": "kaizer-chiefs",
+    "away": "durban-city"
+  },
+  "2674098": {
+    "home": "richards-bay",
+    "away": "durban-city"
+  },
+  "2674099": {
+    "home": "chippa-united",
+    "away": "golden-arrows"
+  },
+  "2674100": {
+    "home": "kruger-united",
+    "away": "marumo-gallants"
+  },
+  "2674101": {
+    "home": "orlando-pirates",
+    "away": "amazulu-fc"
+  },
+  "2674102": {
+    "home": "stellenbosch-fc",
+    "away": "polokwane-city"
+  },
+  "2674103": {
+    "home": "milford-fc",
+    "away": "mamelodi-sundowns"
+  },
+  "2674104": {
+    "home": "sekhukhune-united",
+    "away": "kaizer-chiefs"
+  },
+  "2674105": {
+    "home": "ts-galaxy",
+    "away": "siwelele"
+  },
+  "2674106": {
+    "home": "orlando-pirates",
+    "away": "kruger-united"
+  },
+  "2674107": {
+    "home": "amazulu-fc",
+    "away": "stellenbosch-fc"
+  },
+  "2674108": {
+    "home": "golden-arrows",
+    "away": "siwelele"
+  },
+  "2674109": {
+    "home": "kaizer-chiefs",
+    "away": "chippa-united"
+  },
+  "2674110": {
+    "home": "mamelodi-sundowns",
+    "away": "richards-bay"
+  },
+  "2674111": {
+    "home": "durban-city",
+    "away": "milford-fc"
+  },
+  "2674112": {
+    "home": "ts-galaxy",
+    "away": "polokwane-city"
+  },
+  "2674113": {
+    "home": "marumo-gallants",
+    "away": "sekhukhune-united"
+  },
+  "2674114": {
+    "home": "durban-city",
+    "away": "ts-galaxy"
+  },
+  "2674115": {
+    "home": "richards-bay",
+    "away": "chippa-united"
+  },
+  "2674116": {
+    "home": "mamelodi-sundowns",
+    "away": "kaizer-chiefs"
+  },
+  "2674117": {
+    "home": "polokwane-city",
+    "away": "marumo-gallants"
+  },
+  "2674118": {
+    "home": "stellenbosch-fc",
+    "away": "kruger-united"
+  },
+  "2674119": {
+    "home": "milford-fc",
+    "away": "amazulu-fc"
+  },
+  "2674120": {
+    "home": "siwelele",
+    "away": "sekhukhune-united"
+  },
+  "2674121": {
+    "home": "golden-arrows",
+    "away": "orlando-pirates"
+  },
+  "2674122": {
+    "home": "stellenbosch-fc",
+    "away": "richards-bay"
+  },
+  "2674123": {
+    "home": "chippa-united",
+    "away": "ts-galaxy"
+  },
+  "2674124": {
+    "home": "kruger-united",
+    "away": "polokwane-city"
+  },
+  "2674125": {
+    "home": "orlando-pirates",
+    "away": "siwelele"
+  },
+  "2674126": {
+    "home": "sekhukhune-united",
+    "away": "mamelodi-sundowns"
+  },
+  "2674127": {
+    "home": "milford-fc",
+    "away": "golden-arrows"
+  },
+  "2674128": {
+    "home": "amazulu-fc",
+    "away": "kaizer-chiefs"
+  },
+  "2674129": {
+    "home": "marumo-gallants",
+    "away": "durban-city"
+  },
+  "2674130": {
+    "home": "durban-city",
+    "away": "orlando-pirates"
+  },
+  "2674131": {
+    "home": "richards-bay",
+    "away": "kruger-united"
+  },
+  "2674132": {
+    "home": "golden-arrows",
+    "away": "amazulu-fc"
+  },
+  "2674133": {
+    "home": "kaizer-chiefs",
+    "away": "polokwane-city"
+  },
+  "2674134": {
+    "home": "mamelodi-sundowns",
+    "away": "stellenbosch-fc"
+  },
+  "2674135": {
+    "home": "sekhukhune-united",
+    "away": "chippa-united"
+  },
+  "2674136": {
+    "home": "ts-galaxy",
+    "away": "marumo-gallants"
+  },
+  "2674137": {
+    "home": "siwelele",
+    "away": "milford-fc"
+  },
+  "2674138": {
+    "home": "richards-bay",
+    "away": "marumo-gallants"
+  },
+  "2674139": {
+    "home": "kruger-united",
+    "away": "milford-fc"
+  },
+  "2674140": {
+    "home": "orlando-pirates",
+    "away": "chippa-united"
+  },
+  "2674141": {
+    "home": "polokwane-city",
+    "away": "sekhukhune-united"
+  },
+  "2674142": {
+    "home": "mamelodi-sundowns",
+    "away": "golden-arrows"
+  },
+  "2674143": {
+    "home": "stellenbosch-fc",
+    "away": "siwelele"
+  },
+  "2674144": {
+    "home": "ts-galaxy",
+    "away": "kaizer-chiefs"
+  },
+  "2674145": {
+    "home": "amazulu-fc",
+    "away": "durban-city"
+  },
+  "2674146": {
+    "home": "amazulu-fc",
+    "away": "polokwane-city"
+  },
+  "2674147": {
+    "home": "kaizer-chiefs",
+    "away": "orlando-pirates"
+  },
+  "2674148": {
+    "home": "chippa-united",
+    "away": "durban-city"
+  },
+  "2674149": {
+    "home": "sekhukhune-united",
+    "away": "stellenbosch-fc"
+  },
+  "2674150": {
+    "home": "kruger-united",
+    "away": "golden-arrows"
+  },
+  "2674151": {
+    "home": "milford-fc",
+    "away": "ts-galaxy"
+  },
+  "2674152": {
+    "home": "siwelele",
+    "away": "richards-bay"
+  },
+  "2674153": {
+    "home": "marumo-gallants",
+    "away": "mamelodi-sundowns"
+  },
+  "2674154": {
+    "home": "milford-fc",
+    "away": "polokwane-city"
+  },
+  "2674155": {
+    "home": "sekhukhune-united",
+    "away": "kruger-united"
+  },
+  "2674156": {
+    "home": "stellenbosch-fc",
+    "away": "kaizer-chiefs"
+  },
+  "2674157": {
+    "home": "chippa-united",
+    "away": "marumo-gallants"
+  },
+  "2674158": {
+    "home": "durban-city",
+    "away": "mamelodi-sundowns"
+  },
+  "2674159": {
+    "home": "golden-arrows",
+    "away": "ts-galaxy"
+  },
+  "2674160": {
+    "home": "orlando-pirates",
+    "away": "richards-bay"
+  },
+  "2674161": {
+    "home": "siwelele",
+    "away": "amazulu-fc"
+  },
+  "2674162": {
+    "home": "durban-city",
+    "away": "sekhukhune-united"
+  },
+  "2674163": {
+    "home": "amazulu-fc",
+    "away": "chippa-united"
+  },
+  "2674164": {
+    "home": "kaizer-chiefs",
+    "away": "milford-fc"
+  },
+  "2674165": {
+    "home": "polokwane-city",
+    "away": "siwelele"
+  },
+  "2674166": {
+    "home": "mamelodi-sundowns",
+    "away": "kruger-united"
+  },
+  "2674167": {
+    "home": "richards-bay",
+    "away": "golden-arrows"
+  },
+  "2674168": {
+    "home": "ts-galaxy",
+    "away": "orlando-pirates"
+  },
+  "2674169": {
+    "home": "marumo-gallants",
+    "away": "stellenbosch-fc"
+  },
+  "2674170": {
+    "home": "stellenbosch-fc",
+    "away": "golden-arrows"
+  },
+  "2674171": {
+    "home": "amazulu-fc",
+    "away": "richards-bay"
+  },
+  "2674172": {
+    "home": "kaizer-chiefs",
+    "away": "marumo-gallants"
+  },
+  "2674173": {
+    "home": "kruger-united",
+    "away": "ts-galaxy"
+  },
+  "2674174": {
+    "home": "sekhukhune-united",
+    "away": "orlando-pirates"
+  },
+  "2674175": {
+    "home": "milford-fc",
+    "away": "chippa-united"
+  },
+  "2674176": {
+    "home": "polokwane-city",
+    "away": "durban-city"
+  },
+  "2674177": {
+    "home": "siwelele",
+    "away": "mamelodi-sundowns"
+  },
+  "2674178": {
+    "home": "durban-city",
+    "away": "kaizer-chiefs"
+  },
+  "2674179": {
+    "home": "marumo-gallants",
+    "away": "amazulu-fc"
+  },
+  "2674180": {
+    "home": "chippa-united",
+    "away": "polokwane-city"
+  },
+  "2674181": {
+    "home": "orlando-pirates",
+    "away": "mamelodi-sundowns"
+  },
+  "2674182": {
+    "home": "richards-bay",
+    "away": "milford-fc"
+  },
+  "2674183": {
+    "home": "golden-arrows",
+    "away": "sekhukhune-united"
+  },
+  "2674184": {
+    "home": "siwelele",
+    "away": "kruger-united"
+  },
+  "2674185": {
+    "home": "ts-galaxy",
+    "away": "stellenbosch-fc"
+  },
+  "2674186": {
+    "home": "amazulu-fc",
+    "away": "sekhukhune-united"
+  },
+  "2674187": {
+    "home": "kaizer-chiefs",
+    "away": "golden-arrows"
+  },
+  "2674188": {
+    "home": "marumo-gallants",
+    "away": "milford-fc"
+  },
+  "2674189": {
+    "home": "durban-city",
+    "away": "siwelele"
+  },
+  "2674190": {
+    "home": "kruger-united",
+    "away": "chippa-united"
+  },
+  "2674191": {
+    "home": "mamelodi-sundowns",
+    "away": "ts-galaxy"
+  },
+  "2674192": {
+    "home": "polokwane-city",
+    "away": "richards-bay"
+  },
+  "2674193": {
+    "home": "stellenbosch-fc",
+    "away": "orlando-pirates"
+  },
+  "2674194": {
+    "home": "chippa-united",
+    "away": "stellenbosch-fc"
+  },
+  "2674195": {
+    "home": "golden-arrows",
+    "away": "durban-city"
+  },
+  "2674196": {
+    "home": "polokwane-city",
+    "away": "mamelodi-sundowns"
+  },
+  "2674197": {
+    "home": "kaizer-chiefs",
+    "away": "kruger-united"
+  },
+  "2674198": {
+    "home": "milford-fc",
+    "away": "orlando-pirates"
+  },
+  "2674199": {
+    "home": "sekhukhune-united",
+    "away": "richards-bay"
+  },
+  "2674200": {
+    "home": "siwelele",
+    "away": "marumo-gallants"
+  },
+  "2674201": {
+    "home": "ts-galaxy",
+    "away": "amazulu-fc"
+  },
+  "2674202": {
+    "home": "golden-arrows",
+    "away": "polokwane-city"
+  },
+  "2674203": {
+    "home": "kruger-united",
+    "away": "amazulu-fc"
+  },
+  "2674204": {
+    "home": "mamelodi-sundowns",
+    "away": "chippa-united"
+  },
+  "2674205": {
+    "home": "orlando-pirates",
+    "away": "marumo-gallants"
+  },
+  "2674206": {
+    "home": "richards-bay",
+    "away": "ts-galaxy"
+  },
+  "2674207": {
+    "home": "sekhukhune-united",
+    "away": "milford-fc"
+  },
+  "2674208": {
+    "home": "siwelele",
+    "away": "kaizer-chiefs"
+  },
+  "2674209": {
+    "home": "stellenbosch-fc",
+    "away": "durban-city"
+  },
+  "2674210": {
+    "home": "amazulu-fc",
+    "away": "mamelodi-sundowns"
+  },
+  "2674211": {
+    "home": "chippa-united",
+    "away": "siwelele"
+  },
+  "2674212": {
+    "home": "durban-city",
+    "away": "kruger-united"
+  },
+  "2674213": {
+    "home": "kaizer-chiefs",
+    "away": "richards-bay"
+  },
+  "2674214": {
+    "home": "marumo-gallants",
+    "away": "golden-arrows"
+  },
+  "2674215": {
+    "home": "milford-fc",
+    "away": "stellenbosch-fc"
+  },
+  "2674216": {
+    "home": "polokwane-city",
+    "away": "orlando-pirates"
+  },
+  "2674217": {
+    "home": "ts-galaxy",
+    "away": "sekhukhune-united"
+  },
+  "2674218": {},
+  "2674219": {},
+  "2674220": {},
+  "2674221": {},
+  "2674222": {},
+  "2674223": {},
+  "2674224": {},
+  "2674225": {},
+  "2674226": {},
+  "2674227": {},
+  "2674228": {},
+  "2674229": {},
+  "2674230": {},
+  "2674231": {},
+  "2674232": {},
+  "2674233": {},
+  "2674234": {},
+  "2674235": {},
+  "2674236": {
+    "home": "korea-republic",
+    "away": "uzbekistan"
+  },
+  "2674237": {}
 }
