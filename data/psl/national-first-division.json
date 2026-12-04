@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-04T13:10:18+02:00",
+  "updated": "2026-12-04T14:20:17+02:00",
   "log": [
     {
       "pos": 1,
@@ -1126,21 +1126,27 @@
       "away": "Gomora United",
       "date": "2026-12-04T15:30:00+02:00",
       "venue": "Dobsonville Stadium, Soweto, Johannesburg",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "3019778",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019778"
     },
     {
       "home": "Highbury",
       "away": "Venda Football Club",
       "date": "2026-12-04T15:30:00+02:00",
       "venue": "Nelson Mandela University Stadium, Port Elizabeth",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "3019609",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019609"
     },
     {
       "home": "Real Native FC",
       "away": "Orbit College FC",
       "date": "2026-12-04T15:30:00+02:00",
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "3019724",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019724"
     },
     {
       "home": "Hope FC",
