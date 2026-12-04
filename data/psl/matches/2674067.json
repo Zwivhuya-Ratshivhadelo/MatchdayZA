@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Marumo Gallants",
   "away": "Chippa United",
-  "updated": "2026-12-04T21:13:26+02:00",
+  "updated": "2026-12-04T21:15:33+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "84'",
+  "minute": "85'",
   "events": [
     {
       "minute": "81'",
@@ -79,7 +79,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "12",
+      "home": "13",
       "away": "3"
     },
     {
@@ -90,7 +90,7 @@
     {
       "label": "Corners",
       "home": "2",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Offsides",
@@ -99,7 +99,7 @@
     },
     {
       "label": "Fouls",
-      "home": "12",
+      "home": "13",
       "away": "12"
     },
     {
