@@ -2,10 +2,20 @@
   "home": "Durban City",
   "away": "Azam FC",
   "status": "LIVE",
-  "minute": "89'",
+  "minute": "90+1'",
   "home_score": 0,
-  "away_score": 0,
+  "away_score": 1,
   "events": [
+    {
+      "minute": "88'",
+      "type": "goal",
+      "team": "Azam FC",
+      "player": "Henoc Molia",
+      "score": [
+        0,
+        1
+      ]
+    },
     {
       "minute": "42'",
       "type": "yellow",
@@ -27,8 +37,8 @@
     },
     {
       "label": "Attacks",
-      "home": "86",
-      "away": "79"
+      "home": "89",
+      "away": "81"
     },
     {
       "label": "Corners",
@@ -38,7 +48,7 @@
     {
       "label": "Free Kicks",
       "home": "12",
-      "away": "18"
+      "away": "19"
     },
     {
       "label": "Offsides",
@@ -48,7 +58,7 @@
     {
       "label": "Throw-Ins",
       "home": "13",
-      "away": "12"
+      "away": "13"
     },
     {
       "label": "Goal Kicks",
@@ -82,8 +92,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "327",
-      "away": "298"
+      "home": "333",
+      "away": "300"
     },
     {
       "label": "Shots Off Target",
@@ -102,8 +112,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "377",
-      "away": "360"
+      "home": "385",
+      "away": "364"
     },
     {
       "label": "Goalkeeper Saves",
@@ -112,18 +122,18 @@
     },
     {
       "label": "Tackles Won",
-      "home": "9/11 (82%)",
+      "home": "10/12 (83%)",
       "away": "9/16 (56%)"
     },
     {
       "label": "Clearances",
       "home": "18",
-      "away": "17"
+      "away": "18"
     },
     {
       "label": "Was Fouled",
       "home": "12",
-      "away": "18"
+      "away": "19"
     },
     {
       "label": "Was Dribbled Past",
@@ -132,7 +142,7 @@
     },
     {
       "label": "Fouls",
-      "home": "18",
+      "home": "19",
       "away": "12"
     }
   ],
