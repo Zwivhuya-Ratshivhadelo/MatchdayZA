@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-04T13:10:23+02:00",
+  "updated": "2026-12-04T19:54:52+02:00",
   "log": [
     {
       "pos": 1,
@@ -1132,16 +1132,22 @@
       "away_score": 0,
       "status": "FT",
       "minute": "86'"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "Marumo Gallants",
       "away": "Chippa United",
       "date": "2026-12-04T19:30:00+02:00",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
-      "status": "NS"
-    },
+      "match_id": "2674067",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674067-marumo-gallants-vs-chippa-united",
+      "latest": "0' Kick-off",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "18'"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Golden Arrows",
       "away": "Kruger United",
