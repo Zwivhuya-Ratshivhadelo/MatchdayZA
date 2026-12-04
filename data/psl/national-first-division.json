@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-04T17:28:09+02:00",
+  "updated": "2026-12-04T17:30:32+02:00",
   "log": [
     {
       "pos": 1,
@@ -1138,7 +1138,7 @@
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "match_id": "3019724",
       "url": "https://www.psl.co.za/matchcentre/detail/3019724",
-      "home_score": 2,
+      "home_score": 3,
       "away_score": 1,
       "status": "LIVE",
       "minute": "45'"
