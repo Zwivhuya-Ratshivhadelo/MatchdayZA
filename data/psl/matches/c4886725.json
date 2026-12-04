@@ -1,0 +1,333 @@
+{
+  "home": "Durban City",
+  "away": "Azam FC",
+  "status": "LIVE",
+  "minute": "1'",
+  "home_score": 0,
+  "away_score": 0,
+  "events": [],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "50",
+      "away": "50"
+    },
+    {
+      "label": "Attacks",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Corners",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Durban City",
+      "starting": [
+        {
+          "no": 34,
+          "name": "Aden Dreyer",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 29,
+          "name": "Alou Doumbia",
+          "pos": "Defender"
+        },
+        {
+          "no": 30,
+          "name": "Mfanafuthi Mkhize",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Siphamandla Ncanana",
+          "pos": "Defender"
+        },
+        {
+          "no": 17,
+          "name": "Kyle Jurgens",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "Brooklyn Poggenpoel",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 23,
+          "name": "Tylo Sanger",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Gastón Sirino",
+          "pos": "Attacker"
+        },
+        {
+          "no": 15,
+          "name": "Bokang Mokwena",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Hasheem Domingo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Letsie Koapeng",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 1,
+          "name": "Salim Magoola",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 22,
+          "name": "Liam de Kock",
+          "pos": "Defender"
+        },
+        {
+          "no": 27,
+          "name": "Siya Msomi",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "John Mokone",
+          "pos": "Defender"
+        },
+        {
+          "no": 28,
+          "name": "Ethan Brooks",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 35,
+          "name": "Luphumlo Sifumba",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Saziso Magawana",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Samkelo Maseko",
+          "pos": "Attacker"
+        },
+        {
+          "no": 20,
+          "name": "Jean Lwamba",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Eric Tinkler",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Azam FC",
+      "starting": [
+        {
+          "no": 28,
+          "name": "Aishi Manula",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 12,
+          "name": "Pascal Msindo",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Yeison Fuentes",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Idumba Fasika",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Lusajo Mwaikenda",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Sadio Kanouté",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Yahya Zayd",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Iddy Seleman Nado",
+          "pos": "Attacker"
+        },
+        {
+          "no": 6,
+          "name": "Feisal Salum",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Hassan Mubiru",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Zidane Ally Sereri",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 32,
+          "name": "Zuberi Foba Masudi",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 22,
+          "name": "Henri Stanic",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Nuru Twalib",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Taiwo Abdulrafiu",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Donovan Makoma",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Kipré Zunon",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "Abdul Hamisi Suleiman",
+          "pos": "Attacker"
+        },
+        {
+          "no": 20,
+          "name": "Henoc Molia",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Nassor Saadun",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Florent Ibenge",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Moses Mabhida Stadium (Durban)"
+}

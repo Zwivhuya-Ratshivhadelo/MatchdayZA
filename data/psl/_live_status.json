@@ -1,21 +1,11 @@
 {
-  "time": "2026-12-04T17:55:37+02:00",
-  "links_found": 6,
+  "time": "2026-12-04T18:00:57+02:00",
+  "links_found": 0,
   "games": [
     {
-      "game": "Lerumo Lions v Gomora United",
-      "kickoff": "2026-12-04T15:30:00+02:00"
-    },
-    {
-      "game": "Highbury v Venda Football Club",
-      "kickoff": "2026-12-04T15:30:00+02:00"
-    },
-    {
-      "game": "Real Native FC v Orbit College FC",
-      "kickoff": "2026-12-04T15:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/3019724",
-      "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 3-1 45'"
+      "game": "Durban City v Azam FC",
+      "kickoff": "2026-12-04T18:00:00+02:00",
+      "365scores": "LIVE 0-0 1'"
     }
   ]
 }

@@ -1495,18 +1495,21 @@
       "status": "FT",
       "home_score": 6,
       "away_score": 0
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "Durban City",
       "away": "Azam FC",
       "date": "2026-12-04T18:00:00+02:00",
       "match_id": "c4886725",
-      "status": "NS",
+      "status": "LIVE",
       "sa": true,
-      "venue": "Moses Mabhida Stadium (Durban)"
-    },
+      "venue": "Moses Mabhida Stadium (Durban)",
+      "home_score": 0,
+      "away_score": 0,
+      "minute": "1'"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Red Arrows",
       "away": "AS Maniema Union",
