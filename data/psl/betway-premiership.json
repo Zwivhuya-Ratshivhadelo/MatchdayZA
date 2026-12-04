@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-04T21:05:03+02:00",
+  "updated": "2026-12-04T21:07:09+02:00",
   "log": [
     {
       "pos": 1,
@@ -1140,11 +1140,11 @@
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "match_id": "2674067",
       "url": "https://www.psl.co.za/matchcentre/detail/2674067-marumo-gallants-vs-chippa-united",
-      "latest": "75' Yellow card, Boy Madingwane (Chippa United)",
+      "latest": "79' Sub, Chippa United: Ibrahim Bancé on for Azola Tshobeni",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "75'"
+      "minute": "79'"
     }
   ],
   "fixtures": [
