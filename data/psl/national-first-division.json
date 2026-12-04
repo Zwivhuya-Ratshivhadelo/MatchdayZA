@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-04T17:25:48+02:00",
+  "updated": "2026-12-04T17:28:09+02:00",
   "log": [
     {
       "pos": 1,
@@ -1153,7 +1153,7 @@
       "home_score": 1,
       "away_score": 2,
       "status": "LIVE",
-      "minute": "89'"
+      "minute": "90'"
     }
   ],
   "fixtures": [
