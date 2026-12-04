@@ -2,10 +2,16 @@
   "home": "Durban City",
   "away": "Azam FC",
   "status": "LIVE",
-  "minute": "42'",
+  "minute": "44'",
   "home_score": 0,
   "away_score": 0,
   "events": [
+    {
+      "minute": "42'",
+      "type": "yellow",
+      "team": "Durban City",
+      "player": "Gastón Sirino"
+    },
     {
       "minute": "29'",
       "type": "yellow",
@@ -16,8 +22,8 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "43%",
-      "away": "57%"
+      "home": "44%",
+      "away": "56%"
     },
     {
       "label": "Attacks",
@@ -32,7 +38,7 @@
     {
       "label": "Free Kicks",
       "home": "6",
-      "away": "9"
+      "away": "10"
     },
     {
       "label": "Offsides",
@@ -51,7 +57,7 @@
     },
     {
       "label": "Yellow Cards",
-      "home": "0",
+      "home": "1",
       "away": "1"
     },
     {
@@ -76,8 +82,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "121",
-      "away": "168"
+      "home": "132",
+      "away": "169"
     },
     {
       "label": "Shots Off Target",
@@ -96,12 +102,12 @@
     },
     {
       "label": "Total Passes",
-      "home": "146",
-      "away": "205"
+      "home": "158",
+      "away": "206"
     },
     {
       "label": "Goalkeeper Saves",
-      "home": "0",
+      "home": "1",
       "away": "1"
     },
     {
@@ -111,13 +117,13 @@
     },
     {
       "label": "Clearances",
-      "home": "9",
+      "home": "10",
       "away": "3"
     },
     {
       "label": "Was Fouled",
       "home": "6",
-      "away": "9"
+      "away": "10"
     },
     {
       "label": "Was Dribbled Past",
@@ -126,7 +132,7 @@
     },
     {
       "label": "Fouls",
-      "home": "9",
+      "home": "10",
       "away": "6"
     }
   ],
