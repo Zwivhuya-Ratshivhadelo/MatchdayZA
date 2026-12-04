@@ -1,11 +1,12 @@
 {
-  "time": "2026-12-04T21:30:24+02:00",
+  "time": "2026-12-04T21:33:11+02:00",
   "links_found": 6,
   "games": [
     {
       "game": "Marumo Gallants v Chippa United",
       "kickoff": "2026-12-04T19:30:00+02:00",
-      "match_page": null
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674067-marumo-gallants-vs-chippa-united",
+      "page": "FT 1-0, line-ups 2"
     }
   ]
 }
