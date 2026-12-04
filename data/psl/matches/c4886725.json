@@ -2,20 +2,20 @@
   "home": "Durban City",
   "away": "Azam FC",
   "status": "LIVE",
-  "minute": "16'",
+  "minute": "18'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
   "stats": [
     {
       "label": "Possession",
-      "home": "43%",
-      "away": "57%"
+      "home": "37%",
+      "away": "63%"
     },
     {
       "label": "Attacks",
-      "home": "19",
-      "away": "13"
+      "home": "20",
+      "away": "18"
     },
     {
       "label": "Corners",
@@ -35,7 +35,7 @@
     {
       "label": "Throw-Ins",
       "home": "2",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Goal Kicks",
@@ -55,7 +55,7 @@
     {
       "label": "Total Shots",
       "home": "2",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Shots On Target",
@@ -69,8 +69,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "35",
-      "away": "51"
+      "home": "45",
+      "away": "87"
     },
     {
       "label": "Shots Off Target",
@@ -80,7 +80,7 @@
     {
       "label": "Shots Blocked",
       "home": "0",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Hit Woodwork",
@@ -89,8 +89,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "45",
-      "away": "59"
+      "home": "57",
+      "away": "100"
     },
     {
       "label": "Goalkeeper Saves",
@@ -104,7 +104,7 @@
     },
     {
       "label": "Clearances",
-      "home": "3",
+      "home": "6",
       "away": "1"
     },
     {
