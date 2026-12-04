@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-04T15:37:48+02:00",
+  "time": "2026-12-04T15:40:14+02:00",
   "links_found": 6,
   "games": [
     {
@@ -7,21 +7,21 @@
       "kickoff": "2026-12-04T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019778",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 0-0 10'"
+      "365scores": "LIVE 0-0 12'"
     },
     {
       "game": "Highbury v Venda Football Club",
       "kickoff": "2026-12-04T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019609",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 0-0 3'"
+      "365scores": "LIVE 0-0 5'"
     },
     {
       "game": "Real Native FC v Orbit College FC",
       "kickoff": "2026-12-04T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019724",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 0-0 7'"
+      "365scores": "LIVE 0-0 10'"
     }
   ]
 }

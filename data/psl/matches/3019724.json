@@ -3,16 +3,16 @@
   "comp": "national-first-division",
   "home": "Real Native FC",
   "away": "Orbit College FC",
-  "updated": "2026-12-04T15:38:02+02:00",
+  "updated": "2026-12-04T15:40:34+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "7'",
+  "minute": "10'",
   "stats": [
     {
       "label": "Attacks",
-      "home": "12",
-      "away": "5"
+      "home": "15",
+      "away": "8"
     },
     {
       "label": "Corners",
@@ -27,7 +27,7 @@
     {
       "label": "Offsides",
       "home": "0",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Throw-Ins",
