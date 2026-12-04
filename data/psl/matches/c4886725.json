@@ -1,8 +1,8 @@
 {
   "home": "Durban City",
   "away": "Azam FC",
-  "status": "LIVE",
-  "minute": "90+4'",
+  "status": "FT",
+  "minute": null,
   "home_score": 0,
   "away_score": 1,
   "events": [
@@ -37,8 +37,8 @@
     },
     {
       "label": "Attacks",
-      "home": "92",
-      "away": "82"
+      "home": "96",
+      "away": "85"
     },
     {
       "label": "Corners",
@@ -63,7 +63,7 @@
     {
       "label": "Goal Kicks",
       "home": "5",
-      "away": "12"
+      "away": "13"
     },
     {
       "label": "Yellow Cards",
@@ -92,8 +92,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "337",
-      "away": "302"
+      "home": "354",
+      "away": "308"
     },
     {
       "label": "Shots Off Target",
@@ -112,8 +112,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "389",
-      "away": "366"
+      "home": "409",
+      "away": "378"
     },
     {
       "label": "Goalkeeper Saves",
@@ -320,6 +320,11 @@
       ],
       "subs": [
         {
+          "no": 13,
+          "name": "Taiwo Abdulrafiu",
+          "pos": "Defender"
+        },
+        {
           "no": 4,
           "name": "Donovan Makoma",
           "pos": "Midfielder"
@@ -347,11 +352,6 @@
         {
           "no": 25,
           "name": "Nuru Twalib",
-          "pos": "Defender"
-        },
-        {
-          "no": 13,
-          "name": "Taiwo Abdulrafiu",
           "pos": "Defender"
         },
         {
