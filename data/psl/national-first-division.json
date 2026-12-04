@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-04T15:35:34+02:00",
+  "updated": "2026-12-04T15:38:02+02:00",
   "log": [
     {
       "pos": 1,
@@ -1129,7 +1129,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "7'"
+      "minute": "10'"
     },
     {
       "home": "Real Native FC",
@@ -1141,19 +1141,22 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "5'"
-    }
-  ],
-  "fixtures": [
+      "minute": "7'"
+    },
     {
       "home": "Highbury",
       "away": "Venda Football Club",
       "date": "2026-12-04T15:30:00+02:00",
       "venue": "Nelson Mandela University Stadium, Port Elizabeth",
-      "status": "NS",
       "match_id": "3019609",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019609"
-    },
+      "url": "https://www.psl.co.za/matchcentre/detail/3019609",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "3'"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Hope FC",
       "away": "Upington City",
