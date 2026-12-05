@@ -2,7 +2,7 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "65'",
+  "minute": "67'",
   "home_score": 0,
   "away_score": 0,
   "events": [
@@ -22,13 +22,13 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "65%",
-      "away": "35%"
+      "home": "64%",
+      "away": "36%"
     },
     {
       "label": "Attacks",
-      "home": "90",
-      "away": "55"
+      "home": "92",
+      "away": "57"
     },
     {
       "label": "Corners",
@@ -47,13 +47,13 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "14",
+      "home": "16",
       "away": "11"
     },
     {
       "label": "Goal Kicks",
       "home": "3",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Yellow Cards",
@@ -67,13 +67,13 @@
     },
     {
       "label": "Expected Goals",
-      "home": "0.19",
+      "home": "0.22",
       "away": "0.23"
     },
     {
       "label": "Total Shots",
       "home": "7",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Shots On Target",
@@ -87,13 +87,13 @@
     },
     {
       "label": "Passes Completed",
-      "home": "337",
-      "away": "161"
+      "home": "345",
+      "away": "169"
     },
     {
       "label": "Shots Off Target",
       "home": "4",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Shots Blocked",
@@ -113,12 +113,12 @@
     {
       "label": "Shots Inside The Box",
       "home": "4",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Total Passes",
-      "home": "382",
-      "away": "208"
+      "home": "391",
+      "away": "218"
     },
     {
       "label": "Shots Outside The Box",
@@ -126,54 +126,59 @@
       "away": "2"
     },
     {
+      "label": "Big Chances Missed",
+      "home": "0",
+      "away": "1"
+    },
+    {
       "label": "Expected Assists",
       "home": "0.35",
-      "away": "0.21"
+      "away": "0.28"
     },
     {
       "label": "Crosses Completed",
       "home": "3/9 (33%)",
-      "away": "1/5 (20%)"
+      "away": "2/6 (33%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "193",
-      "away": "126"
+      "home": "197",
+      "away": "132"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "198",
-      "away": "87"
+      "home": "203",
+      "away": "92"
     },
     {
       "label": "Long Passes Completed",
       "home": "14/25 (56%)",
-      "away": "25/47 (53%)"
+      "away": "26/48 (54%)"
     },
     {
       "label": "Key Passes",
       "home": "6",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Passes Into Final Third",
-      "home": "66",
-      "away": "30"
+      "home": "68",
+      "away": "31"
     },
     {
       "label": "Backward Passes",
       "home": "58",
-      "away": "34"
+      "away": "35"
     },
     {
       "label": "Interceptions",
       "home": "8",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Expected Goals Conceded",
       "home": "0.23",
-      "away": "0.19"
+      "away": "0.22"
     },
     {
       "label": "Goalkeeper Saves",
@@ -183,27 +188,27 @@
     {
       "label": "Tackles Won",
       "home": "4/7 (57%)",
-      "away": "7/10 (70%)"
+      "away": "9/12 (75%)"
     },
     {
       "label": "Clearances",
       "home": "5",
-      "away": "13"
+      "away": "14"
     },
     {
       "label": "Duels Won",
       "home": "23",
-      "away": "22"
+      "away": "25"
     },
     {
       "label": "Aerial Duels Won",
-      "home": "3/7 (43%)",
-      "away": "4/7 (57%)"
+      "home": "3/8 (38%)",
+      "away": "5/8 (62%)"
     },
     {
       "label": "Ground Duels Won",
-      "home": "20/38 (53%)",
-      "away": "18/38 (47%)"
+      "home": "20/40 (50%)",
+      "away": "20/40 (50%)"
     },
     {
       "label": "Was Fouled",
@@ -212,12 +217,12 @@
     },
     {
       "label": "Successful Dribbles",
-      "home": "5/10 (50%)",
+      "home": "5/11 (45%)",
       "away": "4/4 (100%)"
     },
     {
       "label": "Was Dribbled Past",
-      "home": "5",
+      "home": "6",
       "away": "0"
     },
     {
@@ -227,8 +232,8 @@
     },
     {
       "label": "Possession Lost",
-      "home": "76",
-      "away": "78"
+      "home": "80",
+      "away": "81"
     },
     {
       "label": "Fouls",
@@ -298,6 +303,11 @@
       ],
       "subs": [
         {
+          "no": 16,
+          "name": "Thalente Mbatha",
+          "pos": "Midfielder"
+        },
+        {
           "no": 32,
           "name": "Siyabonga Dladla",
           "pos": "Goalkeeper"
@@ -310,11 +320,6 @@
         {
           "no": 30,
           "name": "Sihle Nduli",
-          "pos": "Midfielder"
-        },
-        {
-          "no": 16,
-          "name": "Thalente Mbatha",
           "pos": "Midfielder"
         },
         {
