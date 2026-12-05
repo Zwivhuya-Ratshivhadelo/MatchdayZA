@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Milford FC",
   "away": "Kaizer Chiefs",
-  "updated": "2026-12-05T17:04:40+02:00",
+  "updated": "2026-12-05T17:07:20+02:00",
   "home_score": 1,
   "away_score": 2,
   "status": "LIVE",
-  "minute": "73'",
+  "minute": "77'",
   "events": [
     {
       "minute": "68'",
@@ -108,7 +108,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "5",
+      "home": "6",
       "away": "10"
     },
     {

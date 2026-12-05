@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-05T17:04:49+02:00",
+  "updated": "2026-12-05T17:07:29+02:00",
   "log": [
     {
       "pos": 1,
@@ -1162,7 +1162,7 @@
       "home_score": 4,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "73'"
+      "minute": "76'"
     },
     {
       "home": "Leicesterford City FC",
@@ -1171,11 +1171,11 @@
       "venue": "Dobsonville Stadium, Soweto, Johannesburg",
       "match_id": "3019632",
       "url": "https://www.psl.co.za/matchcentre/detail/3019632",
-      "latest": "63' Goal, The Bees",
+      "latest": "73' Goal, The Bees",
       "home_score": 0,
-      "away_score": 3,
+      "away_score": 4,
       "status": "LIVE",
-      "minute": "73'"
+      "minute": "76'"
     },
     {
       "home": "Midlands Wanderers",
@@ -1184,10 +1184,10 @@
       "venue": "Harry Gwala Stadium, Pietermaritzburg",
       "match_id": "3019619",
       "url": "https://www.psl.co.za/matchcentre/detail/3019619",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "73'"
+      "minute": "75'"
     },
     {
       "home": "University of Pretoria",
@@ -1199,7 +1199,7 @@
       "home_score": 1,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "78'"
+      "minute": "81'"
     }
   ],
   "fixtures": [

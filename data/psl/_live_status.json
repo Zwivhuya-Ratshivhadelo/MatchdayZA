@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-05T17:04:30+02:00",
+  "time": "2026-12-05T17:07:11+02:00",
   "links_found": 14,
   "games": [
     {
@@ -26,21 +26,21 @@
       "kickoff": "2026-12-05T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019744",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 4-0 73'"
+      "365scores": "LIVE 4-0 76'"
     },
     {
       "game": "Leicesterford City FC v The Bees",
       "kickoff": "2026-12-05T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019632",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 0-3 73'"
+      "365scores": "LIVE 0-4 76'"
     },
     {
       "game": "Midlands Wanderers v Cape Town City FC",
       "kickoff": "2026-12-05T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019619",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 0-0 73'"
+      "365scores": "LIVE 1-0 75'"
     },
     {
       "game": "NWU FC v Hungry Lions",
@@ -54,7 +54,7 @@
       "kickoff": "2026-12-05T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019668",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 1-0 78'"
+      "365scores": "LIVE 1-0 81'"
     }
   ]
 }
