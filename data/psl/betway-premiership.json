@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-05T18:11:37+02:00",
+  "updated": "2026-12-05T18:13:45+02:00",
   "log": [
     {
       "pos": 1,
@@ -1193,7 +1193,7 @@
       "home_score": 2,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "8'",
+      "minute": "10'",
       "latest": "8' Goal, Tsiki Ntsabeleng (Mamelodi Sundowns)"
     },
     {
