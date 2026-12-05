@@ -4,17 +4,17 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-05T19:56:23+02:00",
+  "updated": "2026-12-05T20:00:21+02:00",
   "log": [
     {
       "pos": 1,
       "team": "Mamelodi Sundowns",
       "club": "Mamelodi_Sundowns",
-      "p": 11,
-      "w": 9,
+      "p": 12,
+      "w": 10,
       "d": 2,
       "l": 0,
-      "pts": 29
+      "pts": 32
     },
     {
       "pos": 2,
@@ -30,41 +30,41 @@
       "pos": 3,
       "team": "AmaZulu FC",
       "club": "AmaZulu_FC",
-      "p": 9,
+      "p": 10,
       "w": 7,
-      "d": 1,
+      "d": 2,
       "l": 1,
-      "pts": 22
+      "pts": 23
     },
     {
       "pos": 4,
       "team": "Milford FC",
       "club": "Milford_FC",
-      "p": 10,
+      "p": 11,
       "w": 5,
       "d": 3,
-      "l": 2,
+      "l": 3,
       "pts": 18
     },
     {
       "pos": 5,
-      "team": "Sekhukhune United",
-      "club": "Sekhukhune_United",
-      "p": 10,
+      "team": "Kaizer Chiefs",
+      "club": "Kaizer_Chiefs",
+      "p": 11,
       "w": 4,
-      "d": 3,
-      "l": 3,
-      "pts": 15
+      "d": 5,
+      "l": 2,
+      "pts": 17
     },
     {
       "pos": 6,
-      "team": "Kaizer Chiefs",
-      "club": "Kaizer_Chiefs",
-      "p": 10,
-      "w": 3,
-      "d": 5,
-      "l": 2,
-      "pts": 14
+      "team": "Sekhukhune United",
+      "club": "Sekhukhune_United",
+      "p": 11,
+      "w": 4,
+      "d": 4,
+      "l": 3,
+      "pts": 16
     },
     {
       "pos": 7,
@@ -88,6 +88,16 @@
     },
     {
       "pos": 9,
+      "team": "Golden Arrows",
+      "club": "Golden_Arrows",
+      "p": 11,
+      "w": 2,
+      "d": 5,
+      "l": 4,
+      "pts": 11
+    },
+    {
+      "pos": 10,
       "team": "Durban City",
       "club": "Durban_City",
       "p": 10,
@@ -97,43 +107,33 @@
       "pts": 10
     },
     {
-      "pos": 10,
+      "pos": 11,
       "team": "Kruger United",
       "club": "Kruger_United",
-      "p": 10,
+      "p": 11,
       "w": 3,
       "d": 1,
-      "l": 6,
+      "l": 7,
       "pts": 10
     },
     {
-      "pos": 11,
-      "team": "Golden Arrows",
-      "club": "Golden_Arrows",
-      "p": 10,
-      "w": 1,
-      "d": 5,
-      "l": 4,
-      "pts": 8
-    },
-    {
       "pos": 12,
-      "team": "Polokwane City",
-      "club": "Polokwane_City",
-      "p": 10,
-      "w": 1,
-      "d": 5,
-      "l": 4,
-      "pts": 8
-    },
-    {
-      "pos": 13,
       "team": "Marumo Gallants",
       "club": "Marumo_Gallants",
       "p": 11,
       "w": 2,
       "d": 2,
       "l": 7,
+      "pts": 8
+    },
+    {
+      "pos": 13,
+      "team": "Polokwane City",
+      "club": "Polokwane_City",
+      "p": 11,
+      "w": 1,
+      "d": 5,
+      "l": 5,
       "pts": 8
     },
     {
@@ -1149,15 +1149,28 @@
     {
       "home": "Golden Arrows",
       "away": "Kruger United",
-      "date": "2026-12-05T15:30:00+02:00",
+      "date": "2026-12-05",
       "venue": "King Goodwill Zwelithini Stadium, Durban",
       "match_id": "2674066",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674066",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674066-golden-arrows-vs-kruger-united",
       "latest": "90+5' Full time",
       "home_score": 3,
       "away_score": 0,
       "status": "FT",
       "minute": "90+5'"
+    },
+    {
+      "home": "Milford FC",
+      "away": "Kaizer Chiefs",
+      "date": "2026-12-05",
+      "venue": "Chatsworth Stadium, Chatsworth",
+      "match_id": "2674071",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674071-milford-fc-vs-kaizer-chiefs",
+      "latest": "90+5' Full time",
+      "home_score": 1,
+      "away_score": 2,
+      "status": "FT",
+      "minute": "90+2'"
     },
     {
       "home": "Orlando Pirates",
@@ -1169,19 +1182,6 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE"
-    },
-    {
-      "home": "Milford FC",
-      "away": "Kaizer Chiefs",
-      "date": "2026-12-05T15:30:00+02:00",
-      "venue": "Chatsworth Stadium, Chatsworth",
-      "match_id": "2674071",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674071-milford-fc-vs-kaizer-chiefs",
-      "latest": "90+5' Full time",
-      "home_score": 1,
-      "away_score": 2,
-      "status": "FT",
-      "minute": "90+2'"
     },
     {
       "home": "Mamelodi Sundowns",

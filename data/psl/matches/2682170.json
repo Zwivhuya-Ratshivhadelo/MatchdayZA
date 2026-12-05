@@ -1,0 +1,112 @@
+{
+  "match_id": "2682170",
+  "comp": "national-first-division",
+  "home": "Leicesterford City FC",
+  "away": "The Bees",
+  "updated": "2026-12-05T20:00:33+02:00",
+  "home_score": 1,
+  "away_score": 4,
+  "status": "FT",
+  "minute": null,
+  "events": [
+    {
+      "minute": "82'",
+      "type": "goal",
+      "team": "Leicesterford City FC",
+      "player": "",
+      "score": [
+        1,
+        4
+      ]
+    },
+    {
+      "minute": "73'",
+      "type": "goal",
+      "team": "The Bees",
+      "player": "",
+      "score": [
+        0,
+        4
+      ]
+    },
+    {
+      "minute": "63'",
+      "type": "goal",
+      "team": "The Bees",
+      "player": "",
+      "score": [
+        0,
+        3
+      ]
+    },
+    {
+      "minute": "36'",
+      "type": "goal",
+      "team": "The Bees",
+      "player": "",
+      "score": [
+        0,
+        2
+      ]
+    },
+    {
+      "minute": "18'",
+      "type": "goal",
+      "team": "The Bees",
+      "player": "",
+      "score": [
+        0,
+        1
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "55%",
+      "away": "45%"
+    },
+    {
+      "label": "Attacks",
+      "home": "164",
+      "away": "141"
+    },
+    {
+      "label": "Corners",
+      "home": "2",
+      "away": "2"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "10",
+      "away": "2"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "18",
+      "away": "11"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "15",
+      "away": "7"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [],
+  "tried365": true
+}

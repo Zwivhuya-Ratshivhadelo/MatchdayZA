@@ -1,0 +1,401 @@
+{
+  "home": "Primeiro de Agosto",
+  "away": "Raja Casablanca",
+  "status": "FT",
+  "minute": null,
+  "home_score": 2,
+  "away_score": 1,
+  "events": [
+    {
+      "minute": "90'",
+      "type": "goal",
+      "team": "Primeiro de Agosto",
+      "player": "Fernandinho",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "minute": "43'",
+      "type": "yellow",
+      "team": "Raja Casablanca",
+      "player": "Aymen Barkok"
+    },
+    {
+      "minute": "32'",
+      "type": "goal",
+      "team": "Primeiro de Agosto",
+      "player": "Dago Tshibamba",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "minute": "15'",
+      "type": "goal",
+      "team": "Raja Casablanca",
+      "player": "Mohamed Boulacsout",
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "minute": "4'",
+      "type": "yellow",
+      "team": "Primeiro de Agosto",
+      "player": "Paxi"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "54%",
+      "away": "46%"
+    },
+    {
+      "label": "Attacks",
+      "home": "121",
+      "away": "102"
+    },
+    {
+      "label": "Corners",
+      "home": "5",
+      "away": "6"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "13",
+      "away": "6"
+    },
+    {
+      "label": "Offsides",
+      "home": "4",
+      "away": "3"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "21",
+      "away": "15"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "12",
+      "away": "13"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "15",
+      "away": "10"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "5",
+      "away": "2"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "397",
+      "away": "311"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "9",
+      "away": "4"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "1",
+      "away": "4"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "482",
+      "away": "395"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "1",
+      "away": "3"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "7/13 (54%)",
+      "away": "6/9 (67%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "21",
+      "away": "12"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "13",
+      "away": "6"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "6",
+      "away": "13"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Primeiro de Agosto",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Nuno",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Milton",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Bonifácio Caetano",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Axel Gaudencio",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Calebi Yanda",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Fernandinho",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 15,
+          "name": "Venâncio Kukula",
+          "pos": "Defender"
+        },
+        {
+          "no": 16,
+          "name": "José Macaia",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Dago Tshibamba",
+          "pos": "Attacker"
+        },
+        {
+          "no": 19,
+          "name": "Paxi",
+          "pos": "Defender"
+        },
+        {
+          "no": 20,
+          "name": "Tombé",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 21,
+          "name": "Paulo Costa",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Mabele",
+          "pos": "Defender"
+        },
+        {
+          "no": 7,
+          "name": "Mabilson",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Robson",
+          "pos": "Attacker"
+        },
+        {
+          "no": 12,
+          "name": "Diego Washington",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 6,
+          "name": "Bruno Manuel",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 35,
+          "name": "Josue Mungwengi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 28,
+          "name": "Felix Bulaya",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Clíver",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Filipe Nzanza",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Raja Casablanca",
+      "starting": [
+        {
+          "no": 1,
+          "name": "El Mehdi Al Harrar",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 4,
+          "name": "Ismail Mokadem",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Bouchaib Arrassi",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Aymen Barkok",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Mohamed Boulacsout",
+          "pos": "Defender"
+        },
+        {
+          "no": 9,
+          "name": "Ismail Khafi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 17,
+          "name": "Ayoub El Amloud",
+          "pos": "Defender"
+        },
+        {
+          "no": 26,
+          "name": "Adam Ennaffati",
+          "pos": "Attacker"
+        },
+        {
+          "no": 27,
+          "name": "Mohamed Abu Zraiq Sharara",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Mathias Oyewusi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 30,
+          "name": "Michael Agbekpornu",
+          "pos": "Midfielder"
+        }
+      ],
+      "subs": [
+        {
+          "no": 13,
+          "name": "Badr Benoun",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Othmane Chraibi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Youness Dahmani",
+          "pos": "Attacker"
+        },
+        {
+          "no": 21,
+          "name": "Adel Bettaieb",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Yahya Iguiz",
+          "pos": "Attacker"
+        },
+        {
+          "no": 32,
+          "name": "Yassine Zoubir",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 24,
+          "name": "Amine Khammas",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Ishak Zidani",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 15,
+          "name": "Azzedine Laftah",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 3,
+          "name": "Chemseddine Knaidil",
+          "pos": "Defender"
+        },
+        {
+          "no": -1,
+          "name": "Abdelkrim Jinani",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Estádio 11 de Novembro"
+}

@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-05T17:49:35+02:00",
+  "updated": "2026-12-05T20:00:33+02:00",
   "log": [
     {
       "pos": 1,
@@ -30,20 +30,20 @@
       "pos": 3,
       "team": "Hope FC",
       "club": "Hope_FC",
-      "p": 12,
-      "w": 7,
+      "p": 13,
+      "w": 8,
       "d": 2,
       "l": 3,
-      "pts": 23
+      "pts": 26
     },
     {
       "pos": 4,
       "team": "Cape Town City FC",
       "club": "Cape_Town_City_FC",
-      "p": 12,
+      "p": 13,
       "w": 6,
       "d": 4,
-      "l": 2,
+      "l": 3,
       "pts": 22
     },
     {
@@ -60,41 +60,41 @@
       "pos": 6,
       "team": "Magesi FC",
       "club": "Magesi_FC",
-      "p": 12,
+      "p": 13,
       "w": 6,
-      "d": 3,
+      "d": 4,
       "l": 3,
-      "pts": 21
+      "pts": 22
     },
     {
       "pos": 7,
       "team": "Upington City",
       "club": "Upington_City",
-      "p": 12,
+      "p": 13,
       "w": 5,
       "d": 4,
-      "l": 3,
+      "l": 4,
       "pts": 19
     },
     {
       "pos": 8,
       "team": "Hungry Lions",
       "club": "Hungry_Lions",
-      "p": 12,
+      "p": 13,
       "w": 4,
-      "d": 5,
+      "d": 6,
       "l": 3,
-      "pts": 17
+      "pts": 18
     },
     {
       "pos": 9,
       "team": "NWU FC",
       "club": "NWU_FC",
-      "p": 12,
+      "p": 13,
       "w": 4,
-      "d": 5,
+      "d": 6,
       "l": 3,
-      "pts": 17
+      "pts": 18
     },
     {
       "pos": 10,
@@ -108,6 +108,26 @@
     },
     {
       "pos": 11,
+      "team": "Midlands Wanderers",
+      "club": "Midlands_Wanderers",
+      "p": 13,
+      "w": 3,
+      "d": 4,
+      "l": 6,
+      "pts": 13
+    },
+    {
+      "pos": 12,
+      "team": "The Bees",
+      "club": "The_Bees",
+      "p": 13,
+      "w": 4,
+      "d": 1,
+      "l": 8,
+      "pts": 13
+    },
+    {
+      "pos": 13,
       "team": "Venda Football Club",
       "club": "Venda_Football_Club",
       "p": 13,
@@ -117,44 +137,24 @@
       "pts": 11
     },
     {
-      "pos": 12,
-      "team": "Midlands Wanderers",
-      "club": "Midlands_Wanderers",
-      "p": 12,
+      "pos": 14,
+      "team": "University of Pretoria",
+      "club": "University_of_Pretoria",
+      "p": 13,
       "w": 2,
       "d": 4,
-      "l": 6,
-      "pts": 10
-    },
-    {
-      "pos": 13,
-      "team": "The Bees",
-      "club": "The_Bees",
-      "p": 12,
-      "w": 3,
-      "d": 1,
-      "l": 8,
-      "pts": 10
-    },
-    {
-      "pos": 14,
-      "team": "Leicesterford City FC",
-      "club": "Leicesterford_City_FC",
-      "p": 12,
-      "w": 3,
-      "d": 1,
-      "l": 8,
+      "l": 7,
       "pts": 10
     },
     {
       "pos": 15,
-      "team": "University of Pretoria",
-      "club": "University_of_Pretoria",
-      "p": 12,
-      "w": 2,
-      "d": 3,
-      "l": 7,
-      "pts": 9
+      "team": "Leicesterford City FC",
+      "club": "Leicesterford_City_FC",
+      "p": 13,
+      "w": 3,
+      "d": 1,
+      "l": 9,
+      "pts": 10
     },
     {
       "pos": 16,
@@ -1153,61 +1153,56 @@
       "status": "FT"
     },
     {
+      "home": "NWU FC",
+      "away": "Hungry Lions",
+      "date": "2026-12-05",
+      "venue": "NWU Fanie Du Toit Sports Ground, Potchefstroom",
+      "match_id": "2682172",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682172-nwu-fc-vs-hungry-lions",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
       "home": "Hope FC",
       "away": "Upington City",
-      "date": "2026-12-05T15:30:00+02:00",
+      "date": "2026-12-05",
       "venue": "Athlone Stadium, Cape Town",
-      "match_id": "3019744",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019744",
+      "match_id": "2682169",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682169-hope-fc-vs-upington-city",
       "home_score": 5,
       "away_score": 2,
-      "status": "FT",
-      "minute": "90'"
+      "status": "FT"
     },
     {
       "home": "Leicesterford City FC",
       "away": "The Bees",
-      "date": "2026-12-05T15:30:00+02:00",
+      "date": "2026-12-05",
       "venue": "Dobsonville Stadium, Soweto, Johannesburg",
-      "match_id": "3019632",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019632",
-      "latest": "82' Goal, Leicesterford City FC",
+      "match_id": "2682170",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682170-leicesterford-city-fc-vs-the-bees",
       "home_score": 1,
       "away_score": 4,
-      "status": "FT",
-      "minute": "90+2'"
+      "status": "FT"
     },
     {
       "home": "Midlands Wanderers",
       "away": "Cape Town City FC",
-      "date": "2026-12-05T15:30:00+02:00",
+      "date": "2026-12-05",
       "venue": "Harry Gwala Stadium, Pietermaritzburg",
-      "match_id": "3019619",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019619",
+      "match_id": "2682171",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682171-midlands-wanderers-vs-cape-town-city",
       "home_score": 1,
       "away_score": 0,
-      "status": "FT",
-      "minute": "90'"
+      "status": "FT"
     },
     {
       "home": "University of Pretoria",
       "away": "Magesi FC",
-      "date": "2026-12-05T15:30:00+02:00",
+      "date": "2026-12-05",
       "venue": "Tuks Stadium, Pretoria",
-      "match_id": "3019668",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019668",
-      "home_score": 1,
-      "away_score": 1,
-      "status": "FT",
-      "minute": "90'"
-    },
-    {
-      "home": "NWU FC",
-      "away": "Hungry Lions",
-      "date": "2026-12-05T15:30:00+02:00",
-      "venue": "NWU Fanie Du Toit Sports Ground, Potchefstroom",
-      "match_id": "2682172",
-      "url": "https://www.psl.co.za/matchcentre/detail/2682172",
+      "match_id": "2682173",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682173-university-of-pretoria-vs-magesi-fc",
       "home_score": 1,
       "away_score": 1,
       "status": "FT"
@@ -1224,12 +1219,42 @@
     {
       "home": "Orbit College FC",
       "away": "Midlands Wanderers",
-      "date": "2026-12-11T15:30:00+02:00"
+      "date": "2026-12-11T15:30:00+02:00",
+      "venue": "Olympia Park, Rustenburg",
+      "status": "NS"
     },
     {
       "home": "Cape Town City FC",
       "away": "Highbury",
-      "date": "2026-12-11T19:30:00+02:00"
+      "date": "2026-12-11T19:30:00+02:00",
+      "venue": "Athlone Stadium, Cape Town",
+      "status": "NS"
+    },
+    {
+      "home": "Gomora United",
+      "away": "Real Native FC",
+      "date": "2026-12-12T15:30:00+02:00",
+      "venue": "Malamulele Stadium, Malamulele",
+      "status": "NS"
+    },
+    {
+      "home": "Magesi FC",
+      "away": "Hope FC",
+      "date": "2026-12-12T15:30:00+02:00",
+      "venue": "Seshego Stadium, Polokwane",
+      "status": "NS"
+    },
+    {
+      "home": "The Bees",
+      "away": "University of Pretoria",
+      "date": "2026-12-12T15:30:00+02:00",
+      "venue": "KaNyamazane Stadium, Nelspruit",
+      "status": "NS"
+    },
+    {
+      "home": "Upington City",
+      "away": "Lerumo Lions",
+      "date": "2026-12-12T15:30:00+02:00"
     }
   ],
   "extra": [

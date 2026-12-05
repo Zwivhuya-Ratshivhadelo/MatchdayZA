@@ -1,0 +1,406 @@
+{
+  "home": "Singida Black Stars SC",
+  "away": "CR Belouizdad",
+  "status": "FT",
+  "minute": null,
+  "home_score": 4,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "90'",
+      "type": "yellow",
+      "team": "Singida Black Stars SC",
+      "player": "Adam Yusuph"
+    },
+    {
+      "minute": "90'",
+      "type": "goal",
+      "team": "Singida Black Stars SC",
+      "player": "Adam Yusuph",
+      "score": [
+        4,
+        0
+      ]
+    },
+    {
+      "minute": "89'",
+      "type": "penalty_goal",
+      "team": "Singida Black Stars SC",
+      "player": "Ibrahim Imoro",
+      "score": [
+        3,
+        0
+      ]
+    },
+    {
+      "minute": "87'",
+      "type": "yellow",
+      "team": "CR Belouizdad",
+      "player": "Haithem Elkouacher"
+    },
+    {
+      "minute": "42'",
+      "type": "goal",
+      "team": "Singida Black Stars SC",
+      "player": "Jonathan Sowah",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "minute": "14'",
+      "type": "goal",
+      "team": "Singida Black Stars SC",
+      "player": "Jonathan Sowah",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "31%",
+      "away": "69%"
+    },
+    {
+      "label": "Attacks",
+      "home": "77",
+      "away": "108"
+    },
+    {
+      "label": "Corners",
+      "home": "3",
+      "away": "5"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "9",
+      "away": "15"
+    },
+    {
+      "label": "Offsides",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "10",
+      "away": "14"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "13",
+      "away": "5"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "21",
+      "away": "17"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "8",
+      "away": "1"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "210",
+      "away": "516"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "10",
+      "away": "9"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "3",
+      "away": "7"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "259",
+      "away": "577"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "1",
+      "away": "4"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "6/8 (75%)",
+      "away": "8/8 (100%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "22",
+      "away": "6"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "9",
+      "away": "15"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "16",
+      "away": "9"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Singida Black Stars SC",
+      "starting": [
+        {
+          "no": 16,
+          "name": "Yonna Geoffrey",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Ibrahim Imoro",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Abdulmalik Zakaria",
+          "pos": "Defender"
+        },
+        {
+          "no": 40,
+          "name": "Hussein Bakari",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Said Hemed",
+          "pos": "Defender"
+        },
+        {
+          "no": 22,
+          "name": "Shekhani Khamis",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 28,
+          "name": "Benjamin Tanimu",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Emmanuel Keyekeh",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Pomi Nzaou",
+          "pos": "Attacker"
+        },
+        {
+          "no": 3,
+          "name": "Jonathan Sowah",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Jeancy Mboma Kinda",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 39,
+          "name": "Adam Yusuph",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Henry David",
+          "pos": "Attacker"
+        },
+        {
+          "no": 37,
+          "name": "Abdul Nasir Asaa Mohammed",
+          "pos": "Attacker"
+        },
+        {
+          "no": 23,
+          "name": "Metacha Mnata",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 36,
+          "name": "Frank Assinki",
+          "pos": "Defender"
+        },
+        {
+          "no": 12,
+          "name": "Nickson Joseph Mosha",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Raheem Shomari",
+          "pos": "Defender"
+        },
+        {
+          "no": 33,
+          "name": "Mirajy Hassan",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Deus Kaseke",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Papy Kimoto",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "CR Belouizdad",
+      "starting": [
+        {
+          "no": 30,
+          "name": "Farid Chaâl",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 21,
+          "name": "Youcef Amine Laouafi",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Sofiane Bouchar",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Riyane Akacem",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Houcine Benayada",
+          "pos": "Defender"
+        },
+        {
+          "no": 18,
+          "name": "Salim Boukhanchouche",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Mehdi Boudjemaa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 5,
+          "name": "Abdelmalek Kelaleche",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 29,
+          "name": "Bilal Boukerchaoui",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Franck Etouga",
+          "pos": "Attacker"
+        },
+        {
+          "no": 12,
+          "name": "Kouceila Boualia",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 13,
+          "name": "Haithem Elkouacher",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Benahmed Bendahmane",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Julio Bandessi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Yousri Bouzok",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Farid El Mellali",
+          "pos": "Attacker"
+        },
+        {
+          "no": 1,
+          "name": "Tarek Bousseder",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Chouaib Keddad",
+          "pos": "Defender"
+        },
+        {
+          "no": 27,
+          "name": "Djaber Kaassis",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 19,
+          "name": "Abdelaziz Kahia",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Nabil Maâloul",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Uhuru Stadium"
+}

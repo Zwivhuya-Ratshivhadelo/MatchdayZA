@@ -1,0 +1,376 @@
+{
+  "home": "Red Arrows",
+  "away": "AS Maniema Union",
+  "status": "FT",
+  "minute": null,
+  "home_score": 1,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "67'",
+      "type": "red",
+      "team": "AS Maniema Union",
+      "player": "Prince Soussou"
+    },
+    {
+      "minute": "59'",
+      "type": "goal",
+      "team": "Red Arrows",
+      "player": "Ricky Banda",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "minute": "32'",
+      "type": "yellow",
+      "team": "Red Arrows",
+      "player": "Owen Mwamba"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "55%",
+      "away": "45%"
+    },
+    {
+      "label": "Attacks",
+      "home": "94",
+      "away": "93"
+    },
+    {
+      "label": "Corners",
+      "home": "2",
+      "away": "3"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "5",
+      "away": "10"
+    },
+    {
+      "label": "Offsides",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "22",
+      "away": "33"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "12",
+      "away": "7"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Total Shots",
+      "home": "11",
+      "away": "12"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "4",
+      "away": "4"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "331",
+      "away": "262"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "6",
+      "away": "7"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "441",
+      "away": "348"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "4",
+      "away": "3"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "18/22 (82%)",
+      "away": "13/19 (68%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "22",
+      "away": "21"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "5",
+      "away": "10"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "10",
+      "away": "5"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Red Arrows",
+      "starting": [
+        {
+          "no": 16,
+          "name": "Charles Kalumba",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 25,
+          "name": "Peter Kalota",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Owen Mwamba",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Michee Malonga",
+          "pos": "Defender"
+        },
+        {
+          "no": 22,
+          "name": "Brian Chilimina",
+          "pos": "Defender"
+        },
+        {
+          "no": 17,
+          "name": "Jonathan Mada",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Alassane Diarra",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Paul Katema",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Walford Sikanyika",
+          "pos": "Attacker"
+        },
+        {
+          "no": 20,
+          "name": "Eliya Mandanji",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Ackim Mumba",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 4,
+          "name": "Cedric Onyumbe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 33,
+          "name": "John Kabwe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 34,
+          "name": "Saddam Phiri",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 28,
+          "name": "Ricky Banda",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Munda Phiri",
+          "pos": "Attacker"
+        },
+        {
+          "no": 1,
+          "name": "Luka Mainza",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Zephaniah Phiri",
+          "pos": "Defender"
+        },
+        {
+          "no": 14,
+          "name": "Angel Lubamba",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "John Mpweto",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Chisi Mudaala Mbewe",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "AS Maniema Union",
+      "starting": [
+        {
+          "no": 30,
+          "name": "Detan Ogundare",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 40,
+          "name": "A. Djakalé",
+          "pos": "Defender"
+        },
+        {
+          "no": 12,
+          "name": "Jeancy Lita",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Steve Binene",
+          "pos": "Defender"
+        },
+        {
+          "no": 22,
+          "name": "Edouard Apakati",
+          "pos": "Defender"
+        },
+        {
+          "no": 10,
+          "name": "Clément Pitroipa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Onoya Sangana",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 37,
+          "name": "Prince Soussou",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Mola Otinga",
+          "pos": "Attacker"
+        },
+        {
+          "no": 36,
+          "name": "Beni Namboka",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Obed Mbala Titan",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 19,
+          "name": "Barclet Bakadi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Andy Junior Magagula",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "Israël Mudiayi Ekofo",
+          "pos": "Attacker"
+        },
+        {
+          "no": 32,
+          "name": "Souleymane Kane",
+          "pos": "Attacker"
+        },
+        {
+          "no": 33,
+          "name": "V. Mboma",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 23,
+          "name": "Exaucia Moanda Kia Moanda",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Rodrigue Fassinou",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "T. Nitu",
+          "pos": "Defender"
+        },
+        {
+          "no": 38,
+          "name": "Amos Ngoyi Ngabangu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Mauril Mesack Njoya",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "National Heroes Stadium"
+}
