@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-05T19:24:43+02:00",
+  "updated": "2026-12-05T19:26:52+02:00",
   "log": [
     {
       "pos": 1,
@@ -1193,8 +1193,8 @@
       "home_score": 2,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "65'",
-      "latest": "65' Sub, Mamelodi Sundowns: Bennet Mokoena on for Arthur Sales"
+      "minute": "67'",
+      "latest": "65' Sub, Mamelodi Sundowns: Sphelele Mkhulise on for Marcelo Allende"
     },
     {
       "home": "Sekhukhune United",
@@ -1206,8 +1206,8 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "65'",
-      "latest": "55' Sub, Sekhukhune United: Mcedi Vandala on for Thabang Makubo"
+      "minute": "68'",
+      "latest": "68' Sub, AmaZulu: Keenan Phillips on for Nkosikhona Radebe"
     }
   ],
   "fixtures": [
