@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Mamelodi Sundowns",
   "away": "Polokwane City",
-  "updated": "2026-12-05T19:29:00+02:00",
+  "updated": "2026-12-05T19:31:14+02:00",
   "home_score": 2,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "68'",
+  "minute": "70'",
   "events": [
+    {
+      "minute": "70'",
+      "type": "sub",
+      "team": "Polokwane City",
+      "player_in": "Sapholwethu Kelepu",
+      "player_out": "Ndamulelo Maphangule"
+    },
     {
       "minute": "65'",
       "type": "sub",
@@ -72,7 +79,7 @@
     {
       "label": "Shots",
       "home": "21",
-      "away": "8"
+      "away": "9"
     },
     {
       "label": "Shots on target",
