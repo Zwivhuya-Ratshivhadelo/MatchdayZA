@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-05T18:33:08+02:00",
+  "updated": "2026-12-05T18:35:22+02:00",
   "log": [
     {
       "pos": 1,
@@ -1193,7 +1193,7 @@
       "home_score": 2,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "30'",
+      "minute": "33'",
       "latest": "15' Yellow card, Mothobi Mvala (Mamelodi Sundowns)"
     },
     {
