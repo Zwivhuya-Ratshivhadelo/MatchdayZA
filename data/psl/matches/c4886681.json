@@ -2,10 +2,16 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "59'",
+  "minute": "61'",
   "home_score": 0,
   "away_score": 0,
   "events": [
+    {
+      "minute": "60'",
+      "type": "yellow",
+      "team": "RSB Berkane",
+      "player": "Youssef Ait Bennasser"
+    },
     {
       "minute": "45'",
       "type": "yellow",
@@ -16,12 +22,12 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "63%",
-      "away": "37%"
+      "home": "64%",
+      "away": "36%"
     },
     {
       "label": "Attacks",
-      "home": "81",
+      "home": "82",
       "away": "53"
     },
     {
@@ -31,7 +37,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "6",
+      "home": "7",
       "away": "5"
     },
     {
@@ -41,7 +47,7 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "12",
+      "home": "13",
       "away": "11"
     },
     {
@@ -81,8 +87,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "292",
-      "away": "151"
+      "home": "308",
+      "away": "157"
     },
     {
       "label": "Shots Off Target",
@@ -111,8 +117,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "331",
-      "away": "195"
+      "home": "350",
+      "away": "201"
     },
     {
       "label": "Shots Outside The Box",
@@ -131,18 +137,18 @@
     },
     {
       "label": "Passes Own Half",
-      "home": "164",
-      "away": "118"
+      "home": "181",
+      "away": "122"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "175",
-      "away": "82"
+      "home": "177",
+      "away": "84"
     },
     {
       "label": "Long Passes Completed",
-      "home": "14/21 (67%)",
-      "away": "24/44 (55%)"
+      "home": "14/23 (61%)",
+      "away": "25/45 (56%)"
     },
     {
       "label": "Key Passes",
@@ -152,12 +158,12 @@
     {
       "label": "Passes Into Final Third",
       "home": "59",
-      "away": "29"
+      "away": "30"
     },
     {
       "label": "Backward Passes",
-      "home": "53",
-      "away": "32"
+      "home": "55",
+      "away": "33"
     },
     {
       "label": "Interceptions",
@@ -177,7 +183,7 @@
     {
       "label": "Tackles Won",
       "home": "4/7 (57%)",
-      "away": "7/9 (78%)"
+      "away": "7/10 (70%)"
     },
     {
       "label": "Clearances",
@@ -186,22 +192,22 @@
     },
     {
       "label": "Duels Won",
-      "home": "20",
+      "home": "21",
       "away": "22"
     },
     {
       "label": "Aerial Duels Won",
       "home": "3/7 (43%)",
-      "away": "5/7 (71%)"
+      "away": "4/7 (57%)"
     },
     {
       "label": "Ground Duels Won",
-      "home": "17/34 (50%)",
-      "away": "17/34 (50%)"
+      "home": "18/36 (50%)",
+      "away": "18/36 (50%)"
     },
     {
       "label": "Was Fouled",
-      "home": "6",
+      "home": "7",
       "away": "5"
     },
     {
@@ -221,13 +227,13 @@
     },
     {
       "label": "Possession Lost",
-      "home": "68",
-      "away": "73"
+      "home": "72",
+      "away": "75"
     },
     {
       "label": "Fouls",
       "home": "6",
-      "away": "6"
+      "away": "7"
     }
   ],
   "lineups": [
