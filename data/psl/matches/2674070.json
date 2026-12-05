@@ -3,12 +3,16 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-05T18:46:06+02:00",
+  "updated": "2026-12-05T18:48:14+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "43'",
+  "minute": "45+2'",
   "events": [
+    {
+      "minute": "45+2'",
+      "type": "half_time"
+    },
     {
       "minute": "38'",
       "type": "yellow",
@@ -50,7 +54,7 @@
     },
     {
       "label": "Fouls",
-      "home": "9",
+      "home": "10",
       "away": "5"
     },
     {
@@ -89,8 +93,8 @@
           "pos": "Defender"
         },
         {
-          "no": "11",
-          "name": "N Rammala",
+          "no": "36",
+          "name": "S Ndlozi",
           "pos": "Defender"
         },
         {
@@ -104,8 +108,8 @@
           "pos": "Midfielder"
         },
         {
-          "no": "36",
-          "name": "S Ndlozi",
+          "no": "11",
+          "name": "N Rammala",
           "pos": "Midfielder"
         },
         {
@@ -125,6 +129,11 @@
         }
       ],
       "subs": [
+        {
+          "no": "1",
+          "name": "K Rathokolo",
+          "pos": "Substitute"
+        },
         {
           "no": "13",
           "name": "M Vandala",
@@ -181,13 +190,13 @@
           "pos": "Defender"
         },
         {
-          "no": "17",
-          "name": "L Bern",
+          "no": "4",
+          "name": "Riaan Hanamub",
           "pos": "Defender"
         },
         {
-          "no": "4",
-          "name": "Riaan Hanamub",
+          "no": "3",
+          "name": "O Mdaka",
           "pos": "Defender"
         },
         {
@@ -196,13 +205,8 @@
           "pos": "Defender"
         },
         {
-          "no": "15",
-          "name": "M Mbanjwa",
-          "pos": "Midfielder"
-        },
-        {
-          "no": "23",
-          "name": "T Ngwenya",
+          "no": "17",
+          "name": "L Bern",
           "pos": "Midfielder"
         },
         {
@@ -211,52 +215,27 @@
           "pos": "Midfielder"
         },
         {
-          "no": "2",
-          "name": "A Maqokola",
+          "no": "14",
+          "name": "N Radebe",
           "pos": "Midfielder"
         },
         {
-          "no": "14",
-          "name": "N Radebe",
+          "no": "15",
+          "name": "M Mbanjwa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "2",
+          "name": "A Maqokola",
           "pos": "Striker"
         },
         {
-          "no": "3",
-          "name": "O Mdaka",
+          "no": "23",
+          "name": "T Ngwenya",
           "pos": "Striker"
         }
       ],
       "subs": [
-        {
-          "no": "34",
-          "name": "A Zouzou",
-          "pos": "Substitute"
-        },
-        {
-          "no": "33",
-          "name": "Keenan Phillips",
-          "pos": "Substitute"
-        },
-        {
-          "no": "24",
-          "name": "W Kouassi",
-          "pos": "Substitute"
-        },
-        {
-          "no": "21",
-          "name": "T Matlhoko",
-          "pos": "Substitute"
-        },
-        {
-          "no": "45",
-          "name": "M Shummah Shumah",
-          "pos": "Substitute"
-        },
-        {
-          "no": "44",
-          "name": "L Slatsha",
-          "pos": "Substitute"
-        },
         {
           "no": "50",
           "name": "L Mhlongo",
@@ -270,6 +249,36 @@
         {
           "no": "8",
           "name": "K Lekoloane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "44",
+          "name": "L Slatsha",
+          "pos": "Substitute"
+        },
+        {
+          "no": "45",
+          "name": "M Shummah Shumah",
+          "pos": "Substitute"
+        },
+        {
+          "no": "33",
+          "name": "Keenan Phillips",
+          "pos": "Substitute"
+        },
+        {
+          "no": "21",
+          "name": "T Matlhoko",
+          "pos": "Substitute"
+        },
+        {
+          "no": "24",
+          "name": "W Kouassi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "34",
+          "name": "A Zouzou",
           "pos": "Substitute"
         }
       ]
