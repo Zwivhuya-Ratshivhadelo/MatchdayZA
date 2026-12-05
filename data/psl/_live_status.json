@@ -1,41 +1,20 @@
 {
-  "time": "2026-12-05T17:55:10+02:00",
-  "links_found": 12,
+  "time": "2026-12-05T18:00:43+02:00",
+  "links_found": 6,
   "games": [
     {
-      "game": "Golden Arrows v Kruger United",
-      "kickoff": "2026-12-05T15:30:00+02:00"
+      "game": "Mamelodi Sundowns v Polokwane City",
+      "kickoff": "2026-12-05T18:00:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674069",
+      "page": "NS None-None, line-ups 2",
+      "365scores": "NS None-None "
     },
     {
-      "game": "Orlando Pirates v Stellenbosch FC",
-      "kickoff": "2026-12-05T15:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674068",
-      "page": "LIVE 0-0, line-ups 0",
-      "365scores": "not found"
-    },
-    {
-      "game": "Milford FC v Kaizer Chiefs",
-      "kickoff": "2026-12-05T15:30:00+02:00"
-    },
-    {
-      "game": "Hope FC v Upington City",
-      "kickoff": "2026-12-05T15:30:00+02:00"
-    },
-    {
-      "game": "Leicesterford City FC v The Bees",
-      "kickoff": "2026-12-05T15:30:00+02:00"
-    },
-    {
-      "game": "Midlands Wanderers v Cape Town City FC",
-      "kickoff": "2026-12-05T15:30:00+02:00"
-    },
-    {
-      "game": "NWU FC v Hungry Lions",
-      "kickoff": "2026-12-05T15:30:00+02:00"
-    },
-    {
-      "game": "University of Pretoria v Magesi FC",
-      "kickoff": "2026-12-05T15:30:00+02:00"
+      "game": "Sekhukhune United v AmaZulu FC",
+      "kickoff": "2026-12-05T18:00:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674070",
+      "page": "NS None-None, line-ups 2",
+      "365scores": "NS None-None "
     }
   ]
 }
