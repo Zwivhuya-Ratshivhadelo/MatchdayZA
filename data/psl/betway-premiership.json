@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-05T18:00:48+02:00",
+  "updated": "2026-12-05T18:03:00+02:00",
   "log": [
     {
       "pos": 1,
@@ -1182,27 +1182,35 @@
       "away_score": 2,
       "status": "FT",
       "minute": "90+2'"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "Mamelodi Sundowns",
       "away": "Polokwane City",
       "date": "2026-12-05T18:00:00+02:00",
       "venue": "Loftus Versfeld Stadium, Pretoria",
-      "status": "NS",
       "match_id": "2674069",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674069"
+      "url": "https://www.psl.co.za/matchcentre/detail/2674069-mamelodi-sundowns-vs-polokwane-city",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "0'",
+      "latest": "0' Kick-off"
     },
     {
       "home": "Sekhukhune United",
       "away": "AmaZulu FC",
       "date": "2026-12-05T18:00:00+02:00",
       "venue": "Peter Mokaba Stadium, Polokwane",
-      "status": "NS",
       "match_id": "2674070",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674070"
-    },
+      "url": "https://www.psl.co.za/matchcentre/detail/2674070-sekhukhune-united-vs-amazulu-fc",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "0'",
+      "latest": "0' Kick-off"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Siwelele",
       "away": "Durban City",
