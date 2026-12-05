@@ -1,0 +1,273 @@
+{
+  "home": "Orlando Pirates",
+  "away": "RSB Berkane",
+  "status": "NS",
+  "minute": null,
+  "home_score": null,
+  "away_score": null,
+  "events": [],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "50%",
+      "away": "50%"
+    },
+    {
+      "label": "Attacks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Orlando Pirates",
+      "starting": [
+        {
+          "no": 24,
+          "name": "Sipho Chaine",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 36,
+          "name": "Kamogelo Sebelebele",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Lebone Seema",
+          "pos": "Defender"
+        },
+        {
+          "no": 37,
+          "name": "Sbangani Zulu",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Nkosikhona Ndaba",
+          "pos": "Defender"
+        },
+        {
+          "no": 20,
+          "name": "Simphiwe Selepe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 29,
+          "name": "Mthetheleli Mthiyane",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Tshepang Moremi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 39,
+          "name": "Simphiwe Masilela",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Oswin Appollis",
+          "pos": "Attacker"
+        },
+        {
+          "no": 25,
+          "name": "Boitumelo Radiopane",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 32,
+          "name": "Siyabonga Dladla",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Mpho Chabatsane",
+          "pos": "Defender"
+        },
+        {
+          "no": 30,
+          "name": "Sihle Nduli",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 16,
+          "name": "Thalente Mbatha",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Bheki Mabuza",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Mohau Nkota",
+          "pos": "Attacker"
+        },
+        {
+          "no": 38,
+          "name": "Mpho Padime",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Deon Hotto",
+          "pos": "Attacker"
+        },
+        {
+          "no": 17,
+          "name": "Evidence Makgopa",
+          "pos": "Attacker"
+        },
+        {
+          "no": 5,
+          "name": "Nkosinathi Sibisi",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Ghampani Lungu",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Abdeslam Ouaddou",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "RSB Berkane",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Munir El Kajoui",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 6,
+          "name": "Youssef Ait Bennasser",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 5,
+          "name": "Jamal Harkass",
+          "pos": "Defender"
+        },
+        {
+          "no": 27,
+          "name": "Ismaël Kandouss",
+          "pos": "Defender"
+        },
+        {
+          "no": 20,
+          "name": "Haytam Manout",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Abdelghafour Lamirat",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Yassine Labhiri",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Ryan Mendes",
+          "pos": "Attacker"
+        },
+        {
+          "no": 19,
+          "name": "Hamza El Moussaoui",
+          "pos": "Defender"
+        },
+        {
+          "no": 9,
+          "name": "Oussama Lamlioui",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Youssef Mehri",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 22,
+          "name": "Youssef El Motie",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 4,
+          "name": "Oussama Haddadi",
+          "pos": "Defender"
+        },
+        {
+          "no": 30,
+          "name": "Ilyass Mahsoub",
+          "pos": "Defender"
+        },
+        {
+          "no": 31,
+          "name": "Mohammed Handouz",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Ayoub Khairi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 32,
+          "name": "Mohamed Ouyahia",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "Mohamed Amine Essahel",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Youness El Kaabi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Hamza Raji",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Bubista",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Orlando Stadium"
+}
