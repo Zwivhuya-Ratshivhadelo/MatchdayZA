@@ -2,7 +2,7 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "25'",
+  "minute": "27'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
@@ -14,7 +14,7 @@
     },
     {
       "label": "Attacks",
-      "home": "23",
+      "home": "27",
       "away": "21"
     },
     {
@@ -109,7 +109,7 @@
     },
     {
       "label": "Expected Assists",
-      "home": "0.05",
+      "home": "0.06",
       "away": "0.16"
     },
     {
