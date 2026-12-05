@@ -81,8 +81,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "241",
-      "away": "136"
+      "home": "240",
+      "away": "135"
     },
     {
       "label": "Shots Off Target",
@@ -151,8 +151,8 @@
     },
     {
       "label": "Passes Into Final Third",
-      "home": "54",
-      "away": "28"
+      "home": "53",
+      "away": "27"
     },
     {
       "label": "Backward Passes",
@@ -221,8 +221,8 @@
     },
     {
       "label": "Possession Lost",
-      "home": "53",
-      "away": "56"
+      "home": "54",
+      "away": "57"
     },
     {
       "label": "Fouls",
