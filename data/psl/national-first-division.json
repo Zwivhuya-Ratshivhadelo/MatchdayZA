@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-05T17:15:43+02:00",
+  "updated": "2026-12-05T17:18:34+02:00",
   "log": [
     {
       "pos": 1,
@@ -1159,10 +1159,10 @@
       "venue": "Athlone Stadium, Cape Town",
       "match_id": "3019744",
       "url": "https://www.psl.co.za/matchcentre/detail/3019744",
-      "home_score": 4,
+      "home_score": 5,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "84'"
+      "minute": "87'"
     },
     {
       "home": "Leicesterford City FC",
@@ -1175,7 +1175,7 @@
       "home_score": 1,
       "away_score": 4,
       "status": "LIVE",
-      "minute": "84'"
+      "minute": "87'"
     },
     {
       "home": "Midlands Wanderers",
@@ -1187,7 +1187,7 @@
       "home_score": 1,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "83'"
+      "minute": "86'"
     },
     {
       "home": "University of Pretoria",
@@ -1197,9 +1197,9 @@
       "match_id": "3019668",
       "url": "https://www.psl.co.za/matchcentre/detail/3019668",
       "home_score": 1,
-      "away_score": 0,
+      "away_score": 1,
       "status": "LIVE",
-      "minute": "89'"
+      "minute": "90'"
     }
   ],
   "fixtures": [
