@@ -2,7 +2,7 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "21'",
+  "minute": "22'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
@@ -20,7 +20,7 @@
     {
       "label": "Corners",
       "home": "2",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Free Kicks",
@@ -60,7 +60,7 @@
     {
       "label": "Total Shots",
       "home": "1",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Shots On Target",
@@ -85,7 +85,7 @@
     {
       "label": "Shots Blocked",
       "home": "1",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Hit Woodwork",
@@ -109,13 +109,13 @@
     },
     {
       "label": "Expected Assists",
-      "home": "0.04",
-      "away": "0.01"
+      "home": "0.05",
+      "away": "0.16"
     },
     {
       "label": "Crosses Completed",
       "home": "1/2 (50%)",
-      "away": "0/2 (0%)"
+      "away": "1/3 (33%)"
     },
     {
       "label": "Passes Own Half",
@@ -125,7 +125,7 @@
     {
       "label": "Passes Opposition Half",
       "home": "47",
-      "away": "28"
+      "away": "29"
     },
     {
       "label": "Long Passes Completed",
@@ -135,7 +135,7 @@
     {
       "label": "Key Passes",
       "home": "1",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Passes Into Final Third",
@@ -170,7 +170,7 @@
     {
       "label": "Duels Won",
       "home": "9",
-      "away": "8"
+      "away": "9"
     },
     {
       "label": "Was Fouled",
@@ -200,7 +200,7 @@
     {
       "label": "Fouls",
       "home": "4",
-      "away": "0"
+      "away": "1"
     }
   ],
   "lineups": [
