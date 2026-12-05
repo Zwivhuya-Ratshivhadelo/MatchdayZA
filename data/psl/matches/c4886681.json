@@ -2,7 +2,7 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "67'",
+  "minute": "69'",
   "home_score": 0,
   "away_score": 0,
   "events": [
@@ -27,8 +27,8 @@
     },
     {
       "label": "Attacks",
-      "home": "92",
-      "away": "57"
+      "home": "93",
+      "away": "60"
     },
     {
       "label": "Corners",
@@ -53,7 +53,7 @@
     {
       "label": "Goal Kicks",
       "home": "3",
-      "away": "5"
+      "away": "6"
     },
     {
       "label": "Yellow Cards",
@@ -68,11 +68,11 @@
     {
       "label": "Expected Goals",
       "home": "0.22",
-      "away": "0.23"
+      "away": "0.39"
     },
     {
       "label": "Total Shots",
-      "home": "7",
+      "home": "8",
       "away": "4"
     },
     {
@@ -83,16 +83,16 @@
     {
       "label": "Big Chances Created",
       "home": "0",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Passes Completed",
-      "home": "345",
-      "away": "169"
+      "home": "352",
+      "away": "175"
     },
     {
       "label": "Shots Off Target",
-      "home": "4",
+      "home": "5",
       "away": "2"
     },
     {
@@ -112,13 +112,13 @@
     },
     {
       "label": "Shots Inside The Box",
-      "home": "4",
+      "home": "5",
       "away": "2"
     },
     {
       "label": "Total Passes",
-      "home": "391",
-      "away": "218"
+      "home": "400",
+      "away": "226"
     },
     {
       "label": "Shots Outside The Box",
@@ -132,43 +132,43 @@
     },
     {
       "label": "Expected Assists",
-      "home": "0.35",
+      "home": "0.43",
       "away": "0.28"
     },
     {
       "label": "Crosses Completed",
-      "home": "3/9 (33%)",
+      "home": "4/10 (40%)",
       "away": "2/6 (33%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "197",
+      "home": "200",
       "away": "132"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "203",
-      "away": "92"
+      "home": "210",
+      "away": "100"
     },
     {
       "label": "Long Passes Completed",
       "home": "14/25 (56%)",
-      "away": "26/48 (54%)"
+      "away": "27/50 (54%)"
     },
     {
       "label": "Key Passes",
-      "home": "6",
+      "home": "7",
       "away": "4"
     },
     {
       "label": "Passes Into Final Third",
-      "home": "68",
-      "away": "31"
+      "home": "71",
+      "away": "34"
     },
     {
       "label": "Backward Passes",
-      "home": "58",
-      "away": "35"
+      "home": "59",
+      "away": "37"
     },
     {
       "label": "Interceptions",
@@ -177,7 +177,7 @@
     },
     {
       "label": "Expected Goals Conceded",
-      "home": "0.23",
+      "home": "0.39",
       "away": "0.22"
     },
     {
@@ -197,13 +197,13 @@
     },
     {
       "label": "Duels Won",
-      "home": "23",
+      "home": "24",
       "away": "25"
     },
     {
       "label": "Aerial Duels Won",
-      "home": "3/8 (38%)",
-      "away": "5/8 (62%)"
+      "home": "4/9 (44%)",
+      "away": "5/9 (56%)"
     },
     {
       "label": "Ground Duels Won",
@@ -232,8 +232,8 @@
     },
     {
       "label": "Possession Lost",
-      "home": "80",
-      "away": "81"
+      "home": "82",
+      "away": "83"
     },
     {
       "label": "Fouls",
@@ -308,6 +308,16 @@
           "pos": "Midfielder"
         },
         {
+          "no": 21,
+          "name": "Bheki Mabuza",
+          "pos": "Attacker"
+        },
+        {
+          "no": 17,
+          "name": "Evidence Makgopa",
+          "pos": "Attacker"
+        },
+        {
           "no": 32,
           "name": "Siyabonga Dladla",
           "pos": "Goalkeeper"
@@ -323,11 +333,6 @@
           "pos": "Midfielder"
         },
         {
-          "no": 21,
-          "name": "Bheki Mabuza",
-          "pos": "Attacker"
-        },
-        {
           "no": 10,
           "name": "Mohau Nkota",
           "pos": "Attacker"
@@ -340,11 +345,6 @@
         {
           "no": 7,
           "name": "Deon Hotto",
-          "pos": "Attacker"
-        },
-        {
-          "no": 17,
-          "name": "Evidence Makgopa",
           "pos": "Attacker"
         },
         {
