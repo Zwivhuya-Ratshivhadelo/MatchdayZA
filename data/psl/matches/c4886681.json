@@ -2,20 +2,20 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "31'",
+  "minute": "33'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
   "stats": [
     {
       "label": "Possession",
-      "home": "61%",
-      "away": "39%"
+      "home": "64%",
+      "away": "36%"
     },
     {
       "label": "Attacks",
-      "home": "33",
-      "away": "23"
+      "home": "34",
+      "away": "24"
     },
     {
       "label": "Corners",
@@ -24,7 +24,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "2",
+      "home": "3",
       "away": "4"
     },
     {
@@ -74,8 +74,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "129",
-      "away": "72"
+      "home": "147",
+      "away": "73"
     },
     {
       "label": "Shots Off Target",
@@ -104,8 +104,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "147",
-      "away": "90"
+      "home": "167",
+      "away": "93"
     },
     {
       "label": "Shots Outside The Box",
@@ -114,7 +114,7 @@
     },
     {
       "label": "Expected Assists",
-      "home": "0.13",
+      "home": "0.2",
       "away": "0.16"
     },
     {
@@ -124,18 +124,18 @@
     },
     {
       "label": "Passes Own Half",
-      "home": "80",
-      "away": "61"
+      "home": "81",
+      "away": "62"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "70",
-      "away": "32"
+      "home": "89",
+      "away": "34"
     },
     {
       "label": "Long Passes Completed",
-      "home": "7/9 (78%)",
-      "away": "8/16 (50%)"
+      "home": "8/11 (73%)",
+      "away": "9/19 (47%)"
     },
     {
       "label": "Key Passes",
@@ -144,12 +144,12 @@
     },
     {
       "label": "Passes Into Final Third",
-      "home": "29",
+      "home": "35",
       "away": "12"
     },
     {
       "label": "Backward Passes",
-      "home": "20",
+      "home": "24",
       "away": "13"
     },
     {
@@ -179,7 +179,7 @@
     },
     {
       "label": "Duels Won",
-      "home": "11",
+      "home": "12",
       "away": "10"
     },
     {
@@ -189,12 +189,12 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "10/18 (56%)",
-      "away": "8/18 (44%)"
+      "home": "11/19 (58%)",
+      "away": "8/19 (42%)"
     },
     {
       "label": "Was Fouled",
-      "home": "2",
+      "home": "3",
       "away": "4"
     },
     {
@@ -214,13 +214,13 @@
     },
     {
       "label": "Possession Lost",
-      "home": "29",
-      "away": "31"
+      "home": "33",
+      "away": "34"
     },
     {
       "label": "Fouls",
-      "home": "4",
-      "away": "2"
+      "home": "5",
+      "away": "3"
     }
   ],
   "lineups": [
@@ -360,13 +360,13 @@
           "pos": "Defender"
         },
         {
-          "no": 27,
-          "name": "Ismaël Kandouss",
+          "no": 5,
+          "name": "Jamal Harkass",
           "pos": "Defender"
         },
         {
-          "no": 5,
-          "name": "Jamal Harkass",
+          "no": 27,
+          "name": "Ismaël Kandouss",
           "pos": "Defender"
         },
         {
