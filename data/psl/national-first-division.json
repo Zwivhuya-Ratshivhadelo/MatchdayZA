@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-05T17:24:20+02:00",
+  "updated": "2026-12-05T17:26:53+02:00",
   "log": [
     {
       "pos": 1,
@@ -1160,7 +1160,7 @@
       "match_id": "3019744",
       "url": "https://www.psl.co.za/matchcentre/detail/3019744",
       "home_score": 5,
-      "away_score": 1,
+      "away_score": 2,
       "status": "LIVE",
       "minute": "90'"
     },
@@ -1174,7 +1174,7 @@
       "latest": "82' Goal, Leicesterford City FC",
       "home_score": 1,
       "away_score": 4,
-      "status": "LIVE",
+      "status": "FT",
       "minute": "90+2'"
     },
     {
@@ -1198,7 +1198,7 @@
       "url": "https://www.psl.co.za/matchcentre/detail/3019668",
       "home_score": 1,
       "away_score": 1,
-      "status": "LIVE",
+      "status": "FT",
       "minute": "90'"
     }
   ],
