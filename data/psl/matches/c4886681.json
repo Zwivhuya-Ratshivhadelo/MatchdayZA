@@ -2,10 +2,22 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "90+2'",
+  "minute": "90+4'",
   "home_score": 0,
   "away_score": 0,
   "events": [
+    {
+      "minute": "90'",
+      "type": "yellow",
+      "team": "Orlando Pirates",
+      "player": "Bheki Mabuza"
+    },
+    {
+      "minute": "90'",
+      "type": "yellow",
+      "team": "RSB Berkane",
+      "player": "Haytam Manout"
+    },
     {
       "minute": "90'",
       "type": "yellow",
@@ -33,8 +45,8 @@
     },
     {
       "label": "Attacks",
-      "home": "113",
-      "away": "78"
+      "home": "116",
+      "away": "80"
     },
     {
       "label": "Corners",
@@ -43,7 +55,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "10",
+      "home": "11",
       "away": "5"
     },
     {
@@ -64,7 +76,7 @@
     {
       "label": "Yellow Cards",
       "home": "1",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Red Cards",
@@ -74,7 +86,7 @@
     {
       "label": "Expected Goals",
       "home": "0.4",
-      "away": "0.66"
+      "away": "0.6"
     },
     {
       "label": "Total Shots",
@@ -93,7 +105,7 @@
     },
     {
       "label": "Passes Completed",
-      "home": "427",
+      "home": "433",
       "away": "201"
     },
     {
@@ -114,7 +126,7 @@
     {
       "label": "Expected Goals On Target",
       "home": "0.07",
-      "away": "0.22"
+      "away": "0.16"
     },
     {
       "label": "Shots Inside The Box",
@@ -123,8 +135,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "486",
-      "away": "260"
+      "home": "492",
+      "away": "261"
     },
     {
       "label": "Shots Outside The Box",
@@ -148,18 +160,18 @@
     },
     {
       "label": "Passes Own Half",
-      "home": "231",
+      "home": "236",
       "away": "145"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "265",
-      "away": "124"
+      "home": "266",
+      "away": "125"
     },
     {
       "label": "Long Passes Completed",
       "home": "16/30 (53%)",
-      "away": "30/57 (53%)"
+      "away": "30/58 (52%)"
     },
     {
       "label": "Key Passes",
@@ -168,12 +180,12 @@
     },
     {
       "label": "Passes Into Final Third",
-      "home": "87",
+      "home": "88",
       "away": "44"
     },
     {
       "label": "Backward Passes",
-      "home": "73",
+      "home": "74",
       "away": "42"
     },
     {
@@ -183,7 +195,7 @@
     },
     {
       "label": "Expected Goals Conceded",
-      "home": "0.66",
+      "home": "0.6",
       "away": "0.4"
     },
     {
@@ -203,22 +215,22 @@
     },
     {
       "label": "Duels Won",
-      "home": "30",
+      "home": "32",
       "away": "32"
     },
     {
       "label": "Aerial Duels Won",
-      "home": "5/14 (36%)",
-      "away": "9/14 (64%)"
+      "home": "6/15 (40%)",
+      "away": "9/15 (60%)"
     },
     {
       "label": "Ground Duels Won",
-      "home": "25/47 (53%)",
-      "away": "23/48 (48%)"
+      "home": "26/48 (54%)",
+      "away": "23/49 (47%)"
     },
     {
       "label": "Was Fouled",
-      "home": "10",
+      "home": "11",
       "away": "5"
     },
     {
@@ -239,12 +251,12 @@
     {
       "label": "Possession Lost",
       "home": "100",
-      "away": "98"
+      "away": "99"
     },
     {
       "label": "Fouls",
-      "home": "6",
-      "away": "11"
+      "home": "7",
+      "away": "12"
     }
   ],
   "lineups": [
