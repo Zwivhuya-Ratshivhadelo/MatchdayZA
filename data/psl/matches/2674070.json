@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-05T18:22:25+02:00",
+  "updated": "2026-12-05T18:24:33+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "20'",
+  "minute": "22'",
   "events": [
+    {
+      "minute": "22'",
+      "type": "sub",
+      "team": "Sekhukhune United",
+      "player_in": "Bright Ndlovu",
+      "player_out": "Tsepo Matsimbi"
+    },
     {
       "minute": "0'",
       "type": "kickoff"
