@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-05T17:01:55+02:00",
+  "updated": "2026-12-05T17:04:40+02:00",
   "log": [
     {
       "pos": 1,
@@ -1153,11 +1153,11 @@
       "venue": "King Goodwill Zwelithini Stadium, Durban",
       "match_id": "2674066",
       "url": "https://www.psl.co.za/matchcentre/detail/2674066-golden-arrows-vs-kruger-united",
-      "latest": "65' Sub, Golden Arrows: Nqobeko Dlamini on for Khulekani Shezi",
-      "home_score": 1,
+      "latest": "73' Goal, Lungelo Nguse (Golden Arrows)",
+      "home_score": 2,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "72'"
+      "minute": "73'"
     },
     {
       "home": "Orlando Pirates",
