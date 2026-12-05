@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-05T19:39:54+02:00",
+  "updated": "2026-12-05T19:42:03+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "81'",
+  "minute": "83'",
   "events": [
+    {
+      "minute": "81'",
+      "type": "sub",
+      "team": "AmaZulu",
+      "player_in": "Thapelo Matlhoko",
+      "player_out": "Thando Ngwenya"
+    },
     {
       "minute": "81'",
       "type": "sub",
@@ -146,7 +153,7 @@
     {
       "label": "Fouls",
       "home": "18",
-      "away": "9"
+      "away": "10"
     },
     {
       "label": "Yellow Cards",
