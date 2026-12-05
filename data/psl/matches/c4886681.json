@@ -2,7 +2,7 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "17'",
+  "minute": "19'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
@@ -15,11 +15,11 @@
     {
       "label": "Attacks",
       "home": "21",
-      "away": "17"
+      "away": "19"
     },
     {
       "label": "Corners",
-      "home": "1",
+      "home": "2",
       "away": "0"
     },
     {
@@ -114,7 +114,7 @@
     },
     {
       "label": "Crosses Completed",
-      "home": "1/1 (100%)",
+      "home": "1/2 (50%)",
       "away": "0/1 (0%)"
     },
     {
@@ -124,7 +124,7 @@
     },
     {
       "label": "Passes Opposition Half",
-      "home": "45",
+      "home": "46",
       "away": "23"
     },
     {
@@ -165,12 +165,12 @@
     {
       "label": "Clearances",
       "home": "1",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Duels Won",
       "home": "7",
-      "away": "6"
+      "away": "7"
     },
     {
       "label": "Was Fouled",
@@ -189,7 +189,7 @@
     },
     {
       "label": "Possession Lost",
-      "home": "19",
+      "home": "20",
       "away": "18"
     },
     {
