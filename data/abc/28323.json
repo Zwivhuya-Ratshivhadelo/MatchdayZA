@@ -5,7 +5,7 @@
   "name": "LP Limpopo Stream B",
   "slug": "lp-limpopo-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17737&stream_id=28323",
-  "updated": "2026-12-04T22:31:49+02:00",
+  "updated": "2026-12-05T06:31:27+02:00",
   "log": [
     {
       "pos": 1,
@@ -695,54 +695,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Ditlou FC",
-      "away": "Gosebo United FC",
-      "match_no": 56,
-      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=56&s=l",
-      "date": "2026-12-04T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "The Dolphins FC",
-      "away": "Makotopong Bahumi FC",
-      "match_no": 57,
-      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=57&s=l",
-      "date": "2026-12-04T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Ramatlaohle Mogalakwena United FC",
-      "away": "Mohlabile United FC",
-      "match_no": 59,
-      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=59&s=l",
-      "date": "2026-12-04T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Phinnet City FC",
-      "away": "Mokopane Pj Stars FC",
-      "match_no": 60,
-      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=60&s=l",
-      "date": "2026-12-04T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Eleven Fast Tigers",
-      "away": "Baroka FC",
-      "match_no": 55,
-      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=55&s=l",
-      "date": "2026-12-04T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Royal Pirates",
-      "away": "Mighty",
-      "match_no": 58,
-      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=58&s=l",
-      "date": "2026-12-04T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Eleven Fast Tigers",
       "away": "Baroka FC",

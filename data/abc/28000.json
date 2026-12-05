@@ -5,7 +5,7 @@
   "name": "GP Stream B",
   "slug": "gp-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17711&stream_id=28000",
-  "updated": "2026-12-04T22:31:25+02:00",
+  "updated": "2026-12-05T06:31:09+02:00",
   "log": [
     {
       "pos": 1,
@@ -665,30 +665,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Dube Continental FC",
-      "away": "Leruma United",
-      "match_no": 56,
-      "url": "https://inqaku.com/match/view?stream_id=28000&match_no=56&s=l",
-      "date": "2026-12-04T14:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Young Pirates FC",
-      "away": "Orlando Pirates FC",
-      "match_no": 59,
-      "url": "https://inqaku.com/match/view?stream_id=28000&match_no=59&s=l",
-      "date": "2026-12-04T18:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Wits University FC",
-      "away": "TUT FC",
-      "match_no": 60,
-      "url": "https://inqaku.com/match/view?stream_id=28000&match_no=60&s=l",
-      "date": "2026-12-04T18:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Jomo Cosmos FC",
       "away": "Doornkop Students",

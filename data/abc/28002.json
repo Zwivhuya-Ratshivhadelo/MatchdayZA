@@ -5,106 +5,118 @@
   "name": "WC Stream A",
   "slug": "wc-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17738&stream_id=28002",
-  "updated": "2026-12-04T22:32:23+02:00",
+  "updated": "2026-12-05T06:31:58+02:00",
   "log": [
     {
       "pos": 1,
       "team": "FN Rangers",
-      "p": 10,
+      "p": 11,
       "w": 6,
-      "d": 3,
+      "d": 4,
       "l": 1,
-      "gf": 17,
-      "ga": 4,
+      "gf": 19,
+      "ga": 6,
       "gd": 13,
-      "pts": 21
+      "pts": 22
     },
     {
       "pos": 2,
       "team": "Hanover Park",
-      "p": 10,
+      "p": 11,
       "w": 5,
-      "d": 5,
+      "d": 6,
       "l": 0,
-      "gf": 35,
-      "ga": 13,
+      "gf": 37,
+      "ga": 15,
       "gd": 22,
-      "pts": 20
+      "pts": 21
     },
     {
       "pos": 3,
       "team": "Young Bafana",
-      "p": 10,
+      "p": 11,
       "w": 5,
-      "d": 3,
+      "d": 4,
       "l": 2,
-      "gf": 17,
-      "ga": 12,
+      "gf": 18,
+      "ga": 13,
       "gd": 5,
-      "pts": 18
+      "pts": 19
     },
     {
       "pos": 4,
-      "team": "Ubuntu Football Club",
-      "p": 10,
+      "team": "Ikapa Sporting FC",
+      "p": 11,
       "w": 5,
-      "d": 2,
+      "d": 3,
       "l": 3,
-      "gf": 21,
-      "ga": 19,
+      "gf": 23,
+      "ga": 21,
       "gd": 2,
-      "pts": 17
+      "pts": 18
     },
     {
       "pos": 5,
-      "team": "Ikapa Sporting FC",
-      "p": 10,
-      "w": 4,
+      "team": "Ubuntu Football Club",
+      "p": 11,
+      "w": 5,
       "d": 3,
       "l": 3,
-      "gf": 21,
-      "ga": 20,
-      "gd": 1,
-      "pts": 15
+      "gf": 23,
+      "ga": 21,
+      "gd": 2,
+      "pts": 18
     },
     {
       "pos": 6,
-      "team": "HBU FC",
-      "p": 10,
+      "team": "Inter City FFC",
+      "p": 11,
       "w": 4,
-      "d": 3,
+      "d": 4,
       "l": 3,
-      "gf": 12,
-      "ga": 11,
+      "gf": 18,
+      "ga": 17,
       "gd": 1,
-      "pts": 15
+      "pts": 16
     },
     {
       "pos": 7,
-      "team": "Inter City FFC",
-      "p": 10,
-      "w": 3,
-      "d": 4,
-      "l": 3,
-      "gf": 15,
-      "ga": 17,
-      "gd": -2,
-      "pts": 13
+      "team": "HBU FC",
+      "p": 11,
+      "w": 4,
+      "d": 3,
+      "l": 4,
+      "gf": 13,
+      "ga": 13,
+      "gd": 0,
+      "pts": 15
     },
     {
       "pos": 8,
       "team": "Cape Town Spurs",
-      "p": 10,
+      "p": 11,
       "w": 1,
-      "d": 8,
+      "d": 9,
       "l": 1,
-      "gf": 15,
-      "ga": 12,
+      "gf": 16,
+      "ga": 13,
       "gd": 3,
-      "pts": 11
+      "pts": 12
     },
     {
       "pos": 9,
+      "team": "Seaside Spurs FC",
+      "p": 11,
+      "w": 2,
+      "d": 5,
+      "l": 4,
+      "gf": 15,
+      "ga": 19,
+      "gd": -4,
+      "pts": 11
+    },
+    {
+      "pos": 10,
       "team": "Santos FC",
       "p": 10,
       "w": 3,
@@ -114,18 +126,6 @@
       "ga": 19,
       "gd": -10,
       "pts": 11
-    },
-    {
-      "pos": 10,
-      "team": "Seaside Spurs FC",
-      "p": 10,
-      "w": 2,
-      "d": 4,
-      "l": 4,
-      "gf": 13,
-      "ga": 17,
-      "gd": -4,
-      "pts": 10
     },
     {
       "pos": 11,
@@ -142,13 +142,13 @@
     {
       "pos": 12,
       "team": "Harambee FC",
-      "p": 10,
+      "p": 11,
       "w": 1,
       "d": 1,
-      "l": 8,
+      "l": 9,
       "gf": 5,
-      "ga": 25,
-      "gd": -20,
+      "ga": 28,
+      "gd": -23,
       "pts": 4
     }
   ],
@@ -752,25 +752,59 @@
       "home_score": 2,
       "away_score": 2,
       "status": "FT"
+    },
+    {
+      "home": "Seaside Spurs FC",
+      "away": "FN Rangers",
+      "match_no": 71,
+      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=71&s=l",
+      "date": "2026-11-27",
+      "home_score": 2,
+      "away_score": 2,
+      "status": "FT"
+    },
+    {
+      "home": "Ikapa Sporting FC",
+      "away": "HBU FC",
+      "match_no": 70,
+      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=70&s=l",
+      "date": "2026-11-27",
+      "home_score": 2,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Inter City FFC",
+      "away": "Harambee FC",
+      "match_no": 67,
+      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=67&s=l",
+      "date": "2026-11-27",
+      "home_score": 3,
+      "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Young Bafana",
+      "away": "Cape Town Spurs",
+      "match_no": 69,
+      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=69&s=l",
+      "date": "2026-11-28",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Ubuntu Football Club",
+      "away": "Hanover Park",
+      "match_no": 68,
+      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=68&s=l",
+      "date": "2026-11-28",
+      "home_score": 2,
+      "away_score": 2,
+      "status": "FT"
     }
   ],
   "fixtures": [
-    {
-      "home": "Inter City FFC",
-      "away": "Young Bafana",
-      "match_no": 74,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=74&s=l",
-      "date": "2026-12-04T19:30:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Hanover Park",
-      "away": "Ikapa Sporting FC",
-      "match_no": 75,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=75&s=l",
-      "date": "2026-12-04T19:30:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Cape Town Spurs",
       "away": "Seaside Spurs FC",
@@ -800,6 +834,14 @@
       "away": "Saxon Rovers FC",
       "match_no": 78,
       "url": "https://inqaku.com/match/view?stream_id=28002&match_no=78&s=l",
+      "date": "2026-12-05T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Inter City FFC",
+      "away": "Young Bafana",
+      "match_no": 74,
+      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=74&s=l",
       "date": "2026-12-05T15:00:00+02:00",
       "status": "NS"
     },
@@ -849,6 +891,14 @@
       "match_no": 5,
       "url": "https://inqaku.com/match/view?stream_id=28002&match_no=5&s=l",
       "date": "2026-12-12T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Saxon Rovers FC",
+      "away": "Santos FC",
+      "match_no": 6,
+      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=6&s=l",
+      "date": "2026-12-16T15:00:00+02:00",
       "status": "NS"
     },
     {

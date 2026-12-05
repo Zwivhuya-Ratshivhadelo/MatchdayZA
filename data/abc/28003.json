@@ -5,43 +5,43 @@
   "name": "WC Stream B",
   "slug": "wc-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17738&stream_id=28003",
-  "updated": "2026-12-04T22:32:27+02:00",
+  "updated": "2026-12-05T06:32:03+02:00",
   "log": [
     {
       "pos": 1,
       "team": "Grassy Park United",
-      "p": 10,
-      "w": 7,
+      "p": 11,
+      "w": 8,
       "d": 2,
       "l": 1,
-      "gf": 28,
+      "gf": 32,
       "ga": 10,
-      "gd": 18,
-      "pts": 23
+      "gd": 22,
+      "pts": 26
     },
     {
       "pos": 2,
       "team": "Batalions FC",
-      "p": 10,
-      "w": 7,
+      "p": 11,
+      "w": 8,
       "d": 0,
       "l": 3,
-      "gf": 18,
-      "ga": 10,
-      "gd": 8,
-      "pts": 21
+      "gf": 20,
+      "ga": 11,
+      "gd": 9,
+      "pts": 24
     },
     {
       "pos": 3,
       "team": "Ammar Soccer Academy",
-      "p": 9,
-      "w": 5,
+      "p": 10,
+      "w": 6,
       "d": 3,
       "l": 1,
-      "gf": 15,
+      "gf": 18,
       "ga": 8,
-      "gd": 7,
-      "pts": 18
+      "gd": 10,
+      "pts": 21
     },
     {
       "pos": 4,
@@ -57,18 +57,30 @@
     },
     {
       "pos": 5,
-      "team": "Diadora FC",
-      "p": 8,
+      "team": "FC Kayamandi",
+      "p": 9,
       "w": 4,
-      "d": 1,
+      "d": 2,
       "l": 3,
-      "gf": 13,
-      "ga": 9,
-      "gd": 4,
-      "pts": 13
+      "gf": 18,
+      "ga": 8,
+      "gd": 10,
+      "pts": 14
     },
     {
       "pos": 6,
+      "team": "Diadora FC",
+      "p": 9,
+      "w": 4,
+      "d": 1,
+      "l": 4,
+      "gf": 14,
+      "ga": 11,
+      "gd": 3,
+      "pts": 13
+    },
+    {
+      "pos": 7,
       "team": "Maties FC",
       "p": 9,
       "w": 4,
@@ -80,75 +92,63 @@
       "pts": 13
     },
     {
-      "pos": 7,
-      "team": "FC Kayamandi",
-      "p": 8,
-      "w": 3,
-      "d": 2,
-      "l": 3,
-      "gf": 16,
-      "ga": 7,
-      "gd": 9,
-      "pts": 11
-    },
-    {
       "pos": 8,
       "team": "Ubuntu Spartans FC",
-      "p": 7,
-      "w": 3,
+      "p": 8,
+      "w": 4,
       "d": 0,
       "l": 4,
-      "gf": 15,
-      "ga": 18,
-      "gd": -3,
-      "pts": 9
+      "gf": 17,
+      "ga": 19,
+      "gd": -2,
+      "pts": 12
     },
     {
       "pos": 9,
       "team": "Barcelona FC",
-      "p": 9,
+      "p": 10,
       "w": 2,
       "d": 2,
-      "l": 5,
-      "gf": 9,
-      "ga": 19,
-      "gd": -10,
+      "l": 6,
+      "gf": 10,
+      "ga": 21,
+      "gd": -11,
       "pts": 8
     },
     {
       "pos": 10,
       "team": "Mbekweni Cosmos FC",
-      "p": 9,
+      "p": 10,
       "w": 2,
       "d": 1,
-      "l": 6,
+      "l": 7,
       "gf": 9,
-      "ga": 21,
-      "gd": -12,
+      "ga": 25,
+      "gd": -16,
       "pts": 7
     },
     {
       "pos": 11,
       "team": "Relentless Football",
-      "p": 9,
+      "p": 10,
       "w": 1,
       "d": 1,
-      "l": 7,
+      "l": 8,
       "gf": 9,
-      "ga": 27,
-      "gd": -18,
+      "ga": 30,
+      "gd": -21,
       "pts": 4
     },
     {
       "pos": 12,
       "team": "Royal Blues FC",
-      "p": 8,
+      "p": 9,
       "w": 0,
       "d": 3,
-      "l": 5,
-      "gf": 11,
-      "ga": 19,
-      "gd": -8,
+      "l": 6,
+      "gf": 12,
+      "ga": 21,
+      "gd": -9,
       "pts": 3
     }
   ],
@@ -672,33 +672,59 @@
       "home_score": 3,
       "away_score": 4,
       "status": "FT"
+    },
+    {
+      "home": "Ubuntu Spartans FC",
+      "away": "Barcelona FC",
+      "match_no": 72,
+      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=72&s=l",
+      "date": "2026-11-28",
+      "home_score": 2,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Batalions FC",
+      "away": "Royal Blues FC",
+      "match_no": 71,
+      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=71&s=l",
+      "date": "2026-11-28",
+      "home_score": 2,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Relentless Football",
+      "away": "Ammar Soccer Academy",
+      "match_no": 68,
+      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=68&s=l",
+      "date": "2026-11-28",
+      "home_score": 0,
+      "away_score": 3,
+      "status": "FT"
+    },
+    {
+      "home": "FC Kayamandi",
+      "away": "Diadora FC",
+      "match_no": 67,
+      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=67&s=l",
+      "date": "2026-11-28",
+      "home_score": 2,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Mbekweni Cosmos FC",
+      "away": "Grassy Park United",
+      "match_no": 69,
+      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=69&s=l",
+      "date": "2026-11-28",
+      "home_score": 0,
+      "away_score": 4,
+      "status": "FT"
     }
   ],
   "fixtures": [
-    {
-      "home": "Maties FC",
-      "away": "Ubuntu Spartans FC",
-      "match_no": 77,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=77&s=l",
-      "date": "2026-12-04T19:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Grassy Park United",
-      "away": "Batalions FC",
-      "match_no": 76,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=76&s=l",
-      "date": "2026-12-04T19:30:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Diadora FC",
-      "away": "Relentless Football",
-      "match_no": 73,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=73&s=l",
-      "date": "2026-12-04T20:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "FC Kayamandi",
       "away": "Mbekweni Cosmos FC",
