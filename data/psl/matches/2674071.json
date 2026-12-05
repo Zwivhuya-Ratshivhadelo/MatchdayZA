@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Milford FC",
   "away": "Kaizer Chiefs",
-  "updated": "2026-12-05T17:07:20+02:00",
+  "updated": "2026-12-05T17:10:03+02:00",
   "home_score": 1,
   "away_score": 2,
   "status": "LIVE",
-  "minute": "77'",
+  "minute": "81'",
   "events": [
+    {
+      "minute": "81'",
+      "type": "sub",
+      "team": "Milford",
+      "player_in": "Jabulile Gxakoshe",
+      "player_out": "Siphosethu Ndlabi"
+    },
     {
       "minute": "68'",
       "type": "sub",
@@ -108,17 +115,17 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "6",
+      "home": "7",
       "away": "10"
     },
     {
       "label": "Shots on target",
-      "home": "2",
+      "home": "3",
       "away": "3"
     },
     {
       "label": "Corners",
-      "home": "4",
+      "home": "5",
       "away": "4"
     },
     {

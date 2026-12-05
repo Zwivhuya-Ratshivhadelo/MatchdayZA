@@ -3,12 +3,32 @@
   "comp": "betway-premiership",
   "home": "Golden Arrows",
   "away": "Kruger United",
-  "updated": "2026-12-05T17:07:14+02:00",
+  "updated": "2026-12-05T17:09:55+02:00",
   "home_score": 2,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "75'",
+  "minute": "82'",
   "events": [
+    {
+      "minute": "81'",
+      "type": "sub",
+      "team": "Kruger United",
+      "player_in": "Lesedi Kapinga",
+      "player_out": "Celimpilo Ngema"
+    },
+    {
+      "minute": "81'",
+      "type": "sub",
+      "team": "Kruger United",
+      "player_in": "Aphiwe Mpothwe",
+      "player_out": "Ntsako Makhubela"
+    },
+    {
+      "minute": "79'",
+      "type": "yellow",
+      "player": "Motsie Matima",
+      "team": "Kruger United"
+    },
     {
       "minute": "73'",
       "type": "goal",
@@ -93,7 +113,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "7",
+      "home": "9",
       "away": "8"
     },
     {
@@ -113,13 +133,13 @@
     },
     {
       "label": "Fouls",
-      "home": "11",
-      "away": "9"
+      "home": "12",
+      "away": "11"
     },
     {
       "label": "Yellow Cards",
       "home": "0",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Red Cards",
