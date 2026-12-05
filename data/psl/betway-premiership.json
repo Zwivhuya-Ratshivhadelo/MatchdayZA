@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-05T19:31:20+02:00",
+  "updated": "2026-12-05T19:33:28+02:00",
   "log": [
     {
       "pos": 1,
@@ -1193,8 +1193,8 @@
       "home_score": 2,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "70'",
-      "latest": "70' Sub, Polokwane City: Sapholwethu Kelepu on for Ndamulelo Maphangule"
+      "minute": "73'",
+      "latest": "72' Sub, Mamelodi Sundowns: Themba Zwane on for Tsiki Ntsabeleng"
     },
     {
       "home": "Sekhukhune United",
@@ -1203,11 +1203,11 @@
       "venue": "Peter Mokaba Stadium, Polokwane",
       "match_id": "2674070",
       "url": "https://www.psl.co.za/matchcentre/detail/2674070-sekhukhune-united-vs-amazulu-fc",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "status": "LIVE",
       "minute": "71'",
-      "latest": "68' Sub, AmaZulu: Keenan Phillips on for Nkosikhona Radebe"
+      "latest": "71' Own goal, Riaan Hanamub (AmaZulu)"
     }
   ],
   "fixtures": [

@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Mamelodi Sundowns",
   "away": "Polokwane City",
-  "updated": "2026-12-05T19:31:14+02:00",
+  "updated": "2026-12-05T19:33:27+02:00",
   "home_score": 2,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "70'",
+  "minute": "73'",
   "events": [
+    {
+      "minute": "72'",
+      "type": "sub",
+      "team": "Mamelodi Sundowns",
+      "player_in": "Themba Zwane",
+      "player_out": "Tsiki Ntsabeleng"
+    },
     {
       "minute": "70'",
       "type": "sub",
@@ -98,7 +105,7 @@
     },
     {
       "label": "Fouls",
-      "home": "8",
+      "home": "9",
       "away": "8"
     },
     {
