@@ -1,0 +1,273 @@
+{
+  "home": "Maghreb Fès",
+  "away": "Al Hilal Omdurman",
+  "status": "LIVE",
+  "minute": "1'",
+  "home_score": 0,
+  "away_score": 0,
+  "events": [],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "100%",
+      "away": "0%"
+    },
+    {
+      "label": "Attacks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Maghreb Fès",
+      "starting": [
+        {
+          "no": 16,
+          "name": "Salaheddine Chihab",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 21,
+          "name": "Marouane Ouhrou",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Adil Rhaili",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Diogo Calila",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Aymane Chbani",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Oussama Noureddine",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Achraf Harmach",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Devin Titus",
+          "pos": "Attacker"
+        },
+        {
+          "no": 17,
+          "name": "Anas El Mahraoui",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Tshegofatso Mabasa",
+          "pos": "Attacker"
+        },
+        {
+          "no": 30,
+          "name": "Hamza Afsal",
+          "pos": "Midfielder"
+        }
+      ],
+      "subs": [
+        {
+          "no": 12,
+          "name": "Oussama Errahmany",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 15,
+          "name": "Abdellah Khafifi",
+          "pos": "Defender"
+        },
+        {
+          "no": 20,
+          "name": "Salaheddine Ghedamsi",
+          "pos": "Defender"
+        },
+        {
+          "no": 31,
+          "name": "Mounir El Gouj",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Amine El Farissi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Khalid Baba",
+          "pos": "Attacker"
+        },
+        {
+          "no": 14,
+          "name": "Adam Brika",
+          "pos": "Attacker"
+        },
+        {
+          "no": 28,
+          "name": "Abdoul Kabir Ouédraogo",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Christopher Ibayi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 4,
+          "name": "Samba Mbengue",
+          "pos": "Defender"
+        },
+        {
+          "no": 11,
+          "name": "Soulyman Allouch",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Amine El Karma",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Al Hilal Omdurman",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Farid Ouédraogo",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 12,
+          "name": "Ernest Luzolo",
+          "pos": "Defender"
+        },
+        {
+          "no": 29,
+          "name": "Babé Diarra",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Yaser Awad",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 23,
+          "name": "Ahmed M'Bracek",
+          "pos": "Attacker"
+        },
+        {
+          "no": 15,
+          "name": "Salaheldin Adil",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Abdelrazig Abderraouf Omer",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Mohammed Rawa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 4,
+          "name": "Altayeb Abaker",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Mohamed Abdelrahman",
+          "pos": "Attacker"
+        },
+        {
+          "no": 38,
+          "name": "Ivan Jordan Nana",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 33,
+          "name": "Mohamed Moustapha",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 13,
+          "name": "Omar Tamba",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Mamudu Kamaradini",
+          "pos": "Defender"
+        },
+        {
+          "no": 14,
+          "name": "Aprocius Petrus",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 22,
+          "name": "Haman Mandjan",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Adama Coulibaly",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Ansumana Samura",
+          "pos": "Attacker"
+        },
+        {
+          "no": 31,
+          "name": "Sunday Adetunji",
+          "pos": "Attacker"
+        },
+        {
+          "no": 39,
+          "name": "Ahmed Moctar",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Joe Zinnbauer",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade d'Honneur"
+}
