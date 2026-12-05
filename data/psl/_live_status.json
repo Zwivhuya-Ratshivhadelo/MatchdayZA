@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-05T19:56:04+02:00",
+  "time": "2026-12-05T19:56:20+02:00",
   "links_found": 6,
   "games": [
     {
@@ -10,7 +10,9 @@
     },
     {
       "game": "Sekhukhune United v AmaZulu FC",
-      "kickoff": "2026-12-05T18:00:00+02:00"
+      "kickoff": "2026-12-05T18:00:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674070",
+      "page": "FT 1-1, line-ups 2"
     }
   ]
 }
