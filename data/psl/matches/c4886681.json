@@ -2,7 +2,7 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "69'",
+  "minute": "71'",
   "home_score": 0,
   "away_score": 0,
   "events": [
@@ -28,12 +28,12 @@
     {
       "label": "Attacks",
       "home": "93",
-      "away": "60"
+      "away": "61"
     },
     {
       "label": "Corners",
       "home": "4",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Free Kicks",
@@ -67,13 +67,13 @@
     },
     {
       "label": "Expected Goals",
-      "home": "0.22",
+      "home": "0.35",
       "away": "0.39"
     },
     {
       "label": "Total Shots",
       "home": "8",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Shots On Target",
@@ -93,7 +93,7 @@
     {
       "label": "Shots Off Target",
       "home": "5",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Shots Blocked",
@@ -113,7 +113,7 @@
     {
       "label": "Shots Inside The Box",
       "home": "5",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Total Passes",
@@ -133,12 +133,12 @@
     {
       "label": "Expected Assists",
       "home": "0.43",
-      "away": "0.28"
+      "away": "0.3"
     },
     {
       "label": "Crosses Completed",
       "home": "4/10 (40%)",
-      "away": "2/6 (33%)"
+      "away": "3/7 (43%)"
     },
     {
       "label": "Passes Own Half",
@@ -148,7 +148,7 @@
     {
       "label": "Passes Opposition Half",
       "home": "210",
-      "away": "100"
+      "away": "101"
     },
     {
       "label": "Long Passes Completed",
@@ -158,7 +158,7 @@
     {
       "label": "Key Passes",
       "home": "7",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Passes Into Final Third",
@@ -178,7 +178,7 @@
     {
       "label": "Expected Goals Conceded",
       "home": "0.39",
-      "away": "0.22"
+      "away": "0.35"
     },
     {
       "label": "Goalkeeper Saves",
@@ -192,7 +192,7 @@
     },
     {
       "label": "Clearances",
-      "home": "5",
+      "home": "6",
       "away": "14"
     },
     {
@@ -202,7 +202,7 @@
     },
     {
       "label": "Aerial Duels Won",
-      "home": "4/9 (44%)",
+      "home": "4/10 (40%)",
       "away": "5/9 (56%)"
     },
     {
@@ -425,6 +425,16 @@
       ],
       "subs": [
         {
+          "no": 8,
+          "name": "Ayoub Khairi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Hamza Raji",
+          "pos": "Attacker"
+        },
+        {
           "no": 22,
           "name": "Youssef El Motie",
           "pos": "Goalkeeper"
@@ -445,11 +455,6 @@
           "pos": "Midfielder"
         },
         {
-          "no": 8,
-          "name": "Ayoub Khairi",
-          "pos": "Midfielder"
-        },
-        {
           "no": 32,
           "name": "Mohamed Ouyahia",
           "pos": "Midfielder"
@@ -462,11 +467,6 @@
         {
           "no": 21,
           "name": "Youness El Kaabi",
-          "pos": "Attacker"
-        },
-        {
-          "no": 7,
-          "name": "Hamza Raji",
           "pos": "Attacker"
         },
         {
