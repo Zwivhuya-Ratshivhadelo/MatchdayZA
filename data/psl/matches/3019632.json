@@ -1,0 +1,91 @@
+{
+  "match_id": "3019632",
+  "comp": "national-first-division",
+  "home": "Leicesterford City FC",
+  "away": "The Bees",
+  "updated": "2026-12-05T16:59:17+02:00",
+  "home_score": 0,
+  "away_score": 3,
+  "status": "LIVE",
+  "minute": "68'",
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "53%",
+      "away": "47%"
+    },
+    {
+      "label": "Attacks",
+      "home": "123",
+      "away": "111"
+    },
+    {
+      "label": "Corners",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "10",
+      "away": "2"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "18",
+      "away": "11"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "15",
+      "away": "6"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [],
+  "events": [
+    {
+      "minute": "63'",
+      "type": "goal",
+      "team": "The Bees",
+      "player": "",
+      "score": [
+        0,
+        3
+      ]
+    },
+    {
+      "minute": "36'",
+      "type": "goal",
+      "team": "The Bees",
+      "player": "",
+      "score": [
+        0,
+        2
+      ]
+    },
+    {
+      "minute": "18'",
+      "type": "goal",
+      "team": "The Bees",
+      "player": "",
+      "score": [
+        0,
+        1
+      ]
+    }
+  ]
+}

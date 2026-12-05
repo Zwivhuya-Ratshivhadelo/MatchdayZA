@@ -1,0 +1,60 @@
+{
+  "match_id": "3019744",
+  "comp": "national-first-division",
+  "home": "Hope FC",
+  "away": "Upington City",
+  "updated": "2026-12-05T16:59:16+02:00",
+  "home_score": 4,
+  "away_score": 0,
+  "status": "LIVE",
+  "minute": "68'",
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "48%",
+      "away": "52%"
+    },
+    {
+      "label": "Attacks",
+      "home": "52",
+      "away": "68"
+    },
+    {
+      "label": "Corners",
+      "home": "1",
+      "away": "4"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "11",
+      "away": "9"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "2"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "21",
+      "away": "13"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "4",
+      "away": "6"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [],
+  "events": []
+}

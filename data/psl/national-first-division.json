@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-05T13:30:21+02:00",
+  "updated": "2026-12-05T16:59:22+02:00",
   "log": [
     {
       "pos": 1,
@@ -1151,43 +1151,66 @@
       "home_score": 2,
       "away_score": 2,
       "status": "FT"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "Hope FC",
       "away": "Upington City",
       "date": "2026-12-05T15:30:00+02:00",
       "venue": "Athlone Stadium, Cape Town",
-      "status": "NS"
+      "match_id": "3019744",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019744",
+      "home_score": 4,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "68'"
     },
     {
       "home": "Leicesterford City FC",
       "away": "The Bees",
       "date": "2026-12-05T15:30:00+02:00",
       "venue": "Dobsonville Stadium, Soweto, Johannesburg",
-      "status": "NS"
+      "match_id": "3019632",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019632",
+      "latest": "63' Goal, The Bees",
+      "home_score": 0,
+      "away_score": 3,
+      "status": "LIVE",
+      "minute": "68'"
     },
     {
       "home": "Midlands Wanderers",
       "away": "Cape Town City FC",
       "date": "2026-12-05T15:30:00+02:00",
       "venue": "Harry Gwala Stadium, Pietermaritzburg",
-      "status": "NS"
-    },
-    {
-      "home": "NWU FC",
-      "away": "Hungry Lions",
-      "date": "2026-12-05T15:30:00+02:00",
-      "venue": "NWU Fanie Du Toit Sports Ground, Potchefstroom",
-      "status": "NS"
+      "match_id": "3019619",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019619",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "67'"
     },
     {
       "home": "University of Pretoria",
       "away": "Magesi FC",
       "date": "2026-12-05T15:30:00+02:00",
       "venue": "Tuks Stadium, Pretoria",
-      "status": "NS"
+      "match_id": "3019668",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019668",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "73'"
+    }
+  ],
+  "fixtures": [
+    {
+      "home": "NWU FC",
+      "away": "Hungry Lions",
+      "date": "2026-12-05T15:30:00+02:00",
+      "venue": "NWU Fanie Du Toit Sports Ground, Potchefstroom",
+      "status": "NS",
+      "match_id": "2682172",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682172"
     },
     {
       "home": "Hungry Lions",

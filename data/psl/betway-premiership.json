@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-05T13:30:27+02:00",
+  "updated": "2026-12-05T16:59:13+02:00",
   "log": [
     {
       "pos": 1,
@@ -1145,30 +1145,46 @@
       "away_score": 0,
       "status": "FT",
       "minute": "90+4'"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "Golden Arrows",
       "away": "Kruger United",
       "date": "2026-12-05T15:30:00+02:00",
       "venue": "King Goodwill Zwelithini Stadium, Durban",
-      "status": "NS"
+      "match_id": "2674066",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674066-golden-arrows-vs-kruger-united",
+      "latest": "65' Sub, Golden Arrows: Nqobeko Dlamini on for Khulekani Shezi",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "70'"
     },
     {
       "home": "Orlando Pirates",
       "away": "Stellenbosch FC",
       "date": "2026-12-05T15:30:00+02:00",
       "venue": "Orlando Amstel Arena, Soweto",
-      "status": "NS"
+      "match_id": "2674068",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674068",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE"
     },
     {
       "home": "Milford FC",
       "away": "Kaizer Chiefs",
       "date": "2026-12-05T15:30:00+02:00",
       "venue": "Chatsworth Stadium, Chatsworth",
-      "status": "NS"
-    },
+      "match_id": "2674071",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674071-milford-fc-vs-kaizer-chiefs",
+      "latest": "68' Sub, Kaizer Chiefs: Mduduzi Shabalala on for Elias Mokwana",
+      "home_score": 1,
+      "away_score": 2,
+      "status": "LIVE",
+      "minute": "71'"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Mamelodi Sundowns",
       "away": "Polokwane City",

@@ -1,11 +1,60 @@
 {
-  "time": "2026-12-05T16:57:14+02:00",
-  "links_found": 0,
+  "time": "2026-12-05T16:58:58+02:00",
+  "links_found": 14,
   "games": [
     {
-      "game": "Orlando Pirates v RSB Berkane",
-      "kickoff": "2026-12-05T15:00:00+02:00",
-      "365scores": "FT 0-0 "
+      "game": "Golden Arrows v Kruger United",
+      "kickoff": "2026-12-05T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674066-golden-arrows-vs-kruger-united",
+      "page": "LIVE 1-0, line-ups 2"
+    },
+    {
+      "game": "Orlando Pirates v Stellenbosch FC",
+      "kickoff": "2026-12-05T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674068",
+      "page": "LIVE 0-0, line-ups 0",
+      "365scores": "not found"
+    },
+    {
+      "game": "Milford FC v Kaizer Chiefs",
+      "kickoff": "2026-12-05T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674071-milford-fc-vs-kaizer-chiefs",
+      "page": "LIVE 1-2, line-ups 2"
+    },
+    {
+      "game": "Hope FC v Upington City",
+      "kickoff": "2026-12-05T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/3019744",
+      "page": "NS None-None, line-ups 0",
+      "365scores": "LIVE 4-0 68'"
+    },
+    {
+      "game": "Leicesterford City FC v The Bees",
+      "kickoff": "2026-12-05T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/3019632",
+      "page": "NS None-None, line-ups 0",
+      "365scores": "LIVE 0-3 68'"
+    },
+    {
+      "game": "Midlands Wanderers v Cape Town City FC",
+      "kickoff": "2026-12-05T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/3019619",
+      "page": "NS None-None, line-ups 0",
+      "365scores": "LIVE 0-0 67'"
+    },
+    {
+      "game": "NWU FC v Hungry Lions",
+      "kickoff": "2026-12-05T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2682172",
+      "page": "NS None-None, line-ups 0",
+      "365scores": "not found"
+    },
+    {
+      "game": "University of Pretoria v Magesi FC",
+      "kickoff": "2026-12-05T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/3019668",
+      "page": "NS None-None, line-ups 0",
+      "365scores": "LIVE 1-0 73'"
     }
   ]
 }

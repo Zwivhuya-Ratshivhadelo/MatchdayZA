@@ -1,0 +1,361 @@
+{
+  "match_id": "2674071",
+  "comp": "betway-premiership",
+  "home": "Milford FC",
+  "away": "Kaizer Chiefs",
+  "updated": "2026-12-05T16:59:13+02:00",
+  "home_score": 1,
+  "away_score": 2,
+  "status": "LIVE",
+  "minute": "71'",
+  "events": [
+    {
+      "minute": "68'",
+      "type": "sub",
+      "team": "Kaizer Chiefs",
+      "player_in": "Mduduzi Shabalala",
+      "player_out": "Elias Mokwana"
+    },
+    {
+      "minute": "68'",
+      "type": "sub",
+      "team": "Kaizer Chiefs",
+      "player_in": "Wandile Duba",
+      "player_out": "Flávio Silva"
+    },
+    {
+      "minute": "61'",
+      "type": "sub",
+      "team": "Milford",
+      "player_in": "Sicelo Masilela",
+      "player_out": "Tonny Mbunga"
+    },
+    {
+      "minute": "61'",
+      "type": "sub",
+      "team": "Milford",
+      "player_in": "Thabana Mabena",
+      "player_out": "Menzi Chili"
+    },
+    {
+      "minute": "61'",
+      "type": "sub",
+      "team": "Milford",
+      "player_in": "Vusumuzi Mthabela",
+      "player_out": "Cebolenkosi Mthethwa"
+    },
+    {
+      "minute": "59'",
+      "type": "yellow",
+      "player": "Menzi Chili",
+      "team": "Milford"
+    },
+    {
+      "minute": "53'",
+      "type": "yellow",
+      "player": "Cebolenkosi Mthethwa",
+      "team": "Milford"
+    },
+    {
+      "minute": "45'",
+      "type": "second_half"
+    },
+    {
+      "minute": "45+3'",
+      "type": "half_time"
+    },
+    {
+      "minute": "32'",
+      "type": "yellow",
+      "player": "Dillan Solomons",
+      "team": "Kaizer Chiefs"
+    },
+    {
+      "minute": "28'",
+      "type": "goal",
+      "player": "Lebohang Maboe",
+      "team": "Kaizer Chiefs",
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "minute": "13'",
+      "type": "goal",
+      "player": "Tonny Mbunga",
+      "team": "Milford",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "minute": "6'",
+      "type": "goal",
+      "player": "Siphesihle Ndlovu",
+      "team": "Kaizer Chiefs",
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "minute": "0'",
+      "type": "kickoff"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Shots",
+      "home": "5",
+      "away": "10"
+    },
+    {
+      "label": "Shots on target",
+      "home": "2",
+      "away": "3"
+    },
+    {
+      "label": "Corners",
+      "home": "4",
+      "away": "4"
+    },
+    {
+      "label": "Offsides",
+      "home": "2",
+      "away": "3"
+    },
+    {
+      "label": "Fouls",
+      "home": "9",
+      "away": "10"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Milford FC",
+      "starting": [
+        {
+          "no": "32",
+          "name": "Siphamandla Hleza",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "14",
+          "name": "S Mdluli",
+          "pos": "Defender"
+        },
+        {
+          "no": "3",
+          "name": "M Mbhele",
+          "pos": "Defender"
+        },
+        {
+          "no": "23",
+          "name": "T Bhengu",
+          "pos": "Defender"
+        },
+        {
+          "no": "22",
+          "name": "O Cele",
+          "pos": "Defender"
+        },
+        {
+          "no": "55",
+          "name": "C Mthethwa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "11",
+          "name": "M Zikakayo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "38",
+          "name": "Y Nomandela",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "75",
+          "name": "T Mbunga",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "10",
+          "name": "M Chili",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "21",
+          "name": "S Ndlabi",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "17",
+          "name": "J Gxakoshe",
+          "pos": "Substitute"
+        },
+        {
+          "no": "30",
+          "name": "M Madondo",
+          "pos": "Substitute"
+        },
+        {
+          "no": "8",
+          "name": "M Mkhize",
+          "pos": "Substitute"
+        },
+        {
+          "no": "35",
+          "name": "T Mabena",
+          "pos": "Substitute"
+        },
+        {
+          "no": "5",
+          "name": "Vusumuzi Mthabela",
+          "pos": "Substitute"
+        },
+        {
+          "no": "90",
+          "name": "S Masilela",
+          "pos": "Substitute"
+        },
+        {
+          "no": "18",
+          "name": "K Khwanya",
+          "pos": "Substitute"
+        },
+        {
+          "no": "19",
+          "name": "L Dyonasi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "25",
+          "name": "K Sigadi",
+          "pos": "Substitute"
+        }
+      ]
+    },
+    {
+      "team": "Kaizer Chiefs",
+      "starting": [
+        {
+          "no": "1",
+          "name": "Brandon Petersen",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "24",
+          "name": "R Dortley",
+          "pos": "Defender"
+        },
+        {
+          "no": "4",
+          "name": "Zitha Kwinika",
+          "pos": "Defender"
+        },
+        {
+          "no": "18",
+          "name": "Dillan Solomons",
+          "pos": "Defender"
+        },
+        {
+          "no": "48",
+          "name": "B Cross",
+          "pos": "Defender"
+        },
+        {
+          "no": "28",
+          "name": "M Vilakazi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "14",
+          "name": "E Mokwana",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "6",
+          "name": "Lebohang Maboe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "8",
+          "name": "Siphesihle Ndlovu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "13",
+          "name": "Pule Mmodi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "77",
+          "name": "F Silva",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "29",
+          "name": "Paseka Mako",
+          "pos": "Substitute"
+        },
+        {
+          "no": "17",
+          "name": "Asenele Velebayi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "44",
+          "name": "Bruce Bvuma",
+          "pos": "Substitute"
+        },
+        {
+          "no": "7",
+          "name": "M Shabalala",
+          "pos": "Substitute"
+        },
+        {
+          "no": "39",
+          "name": "Reeve Frosler",
+          "pos": "Substitute"
+        },
+        {
+          "no": "47",
+          "name": "W Duba",
+          "pos": "Substitute"
+        },
+        {
+          "no": "84",
+          "name": "IM Ferreira Dos Santos",
+          "pos": "Substitute"
+        },
+        {
+          "no": "34",
+          "name": "T Mabaso",
+          "pos": "Substitute"
+        },
+        {
+          "no": "70",
+          "name": "L Phili",
+          "pos": "Substitute"
+        }
+      ]
+    }
+  ]
+}
