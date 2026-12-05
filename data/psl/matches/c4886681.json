@@ -2,10 +2,17 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "45+2'",
+  "minute": "45+4'",
   "home_score": 0,
   "away_score": 0,
-  "events": [],
+  "events": [
+    {
+      "minute": "45'",
+      "type": "yellow",
+      "team": "Orlando Pirates",
+      "player": "Nkosikhona Ndaba"
+    }
+  ],
   "stats": [
     {
       "label": "Possession",
@@ -35,7 +42,7 @@
     {
       "label": "Throw-Ins",
       "home": "8",
-      "away": "6"
+      "away": "8"
     },
     {
       "label": "Goal Kicks",
@@ -44,7 +51,7 @@
     },
     {
       "label": "Yellow Cards",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
@@ -74,8 +81,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "226",
-      "away": "121"
+      "home": "238",
+      "away": "132"
     },
     {
       "label": "Shots Off Target",
@@ -104,8 +111,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "254",
-      "away": "152"
+      "home": "269",
+      "away": "165"
     },
     {
       "label": "Shots Outside The Box",
@@ -119,23 +126,23 @@
     },
     {
       "label": "Crosses Completed",
-      "home": "2/4 (50%)",
+      "home": "2/5 (40%)",
       "away": "1/4 (25%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "116",
-      "away": "92"
+      "home": "124",
+      "away": "98"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "142",
-      "away": "64"
+      "home": "150",
+      "away": "71"
     },
     {
       "label": "Long Passes Completed",
-      "home": "12/16 (75%)",
-      "away": "19/33 (58%)"
+      "home": "13/18 (72%)",
+      "away": "21/36 (58%)"
     },
     {
       "label": "Key Passes",
@@ -144,17 +151,17 @@
     },
     {
       "label": "Passes Into Final Third",
-      "home": "51",
-      "away": "21"
+      "home": "54",
+      "away": "26"
     },
     {
       "label": "Backward Passes",
-      "home": "38",
-      "away": "25"
+      "home": "39",
+      "away": "26"
     },
     {
       "label": "Interceptions",
-      "home": "5",
+      "home": "6",
       "away": "4"
     },
     {
@@ -174,13 +181,13 @@
     },
     {
       "label": "Clearances",
-      "home": "4",
+      "home": "5",
       "away": "10"
     },
     {
       "label": "Duels Won",
       "home": "15",
-      "away": "17"
+      "away": "19"
     },
     {
       "label": "Aerial Duels Won",
@@ -189,8 +196,8 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "14/28 (50%)",
-      "away": "14/28 (50%)"
+      "home": "14/30 (47%)",
+      "away": "16/30 (53%)"
     },
     {
       "label": "Was Fouled",
@@ -200,7 +207,7 @@
     {
       "label": "Successful Dribbles",
       "home": "3/7 (43%)",
-      "away": "2/2 (100%)"
+      "away": "4/4 (100%)"
     },
     {
       "label": "Was Dribbled Past",
@@ -214,8 +221,8 @@
     },
     {
       "label": "Possession Lost",
-      "home": "49",
-      "away": "50"
+      "home": "54",
+      "away": "55"
     },
     {
       "label": "Fouls",
