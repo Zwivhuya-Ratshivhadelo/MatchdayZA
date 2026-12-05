@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-05T17:21:08+02:00",
+  "updated": "2026-12-05T17:24:12+02:00",
   "log": [
     {
       "pos": 1,
@@ -1157,7 +1157,7 @@
       "home_score": 3,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "90'"
+      "minute": "90+5'"
     },
     {
       "home": "Orlando Pirates",
@@ -1177,10 +1177,10 @@
       "venue": "Chatsworth Stadium, Chatsworth",
       "match_id": "2674071",
       "url": "https://www.psl.co.za/matchcentre/detail/2674071-milford-fc-vs-kaizer-chiefs",
-      "latest": "82' Sub, Kaizer Chiefs: Paseka Mako on for Bradley Cross",
+      "latest": "90+5' Full time",
       "home_score": 1,
       "away_score": 2,
-      "status": "LIVE",
+      "status": "FT",
       "minute": "90+2'"
     }
   ],

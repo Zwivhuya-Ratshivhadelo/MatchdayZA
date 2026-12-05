@@ -3,7 +3,7 @@
   "comp": "national-first-division",
   "home": "University of Pretoria",
   "away": "Magesi FC",
-  "updated": "2026-12-05T17:21:26+02:00",
+  "updated": "2026-12-05T17:24:20+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
@@ -16,8 +16,8 @@
     },
     {
       "label": "Attacks",
-      "home": "86",
-      "away": "78"
+      "home": "87",
+      "away": "80"
     },
     {
       "label": "Corners",

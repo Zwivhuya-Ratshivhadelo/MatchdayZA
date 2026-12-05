@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-05T17:20:57+02:00",
-  "links_found": 14,
+  "time": "2026-12-05T17:23:48+02:00",
+  "links_found": 13,
   "games": [
     {
       "game": "Golden Arrows v Kruger United",
@@ -17,9 +17,7 @@
     },
     {
       "game": "Milford FC v Kaizer Chiefs",
-      "kickoff": "2026-12-05T15:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674071-milford-fc-vs-kaizer-chiefs",
-      "page": "LIVE 1-2, line-ups 2"
+      "kickoff": "2026-12-05T15:30:00+02:00"
     },
     {
       "game": "Hope FC v Upington City",
@@ -33,14 +31,14 @@
       "kickoff": "2026-12-05T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019632",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 1-4 90'"
+      "365scores": "LIVE 1-4 90+2'"
     },
     {
       "game": "Midlands Wanderers v Cape Town City FC",
       "kickoff": "2026-12-05T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019619",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 1-0 89'"
+      "365scores": "LIVE 1-0 90'"
     },
     {
       "game": "NWU FC v Hungry Lions",
