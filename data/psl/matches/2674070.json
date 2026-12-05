@@ -3,12 +3,48 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-05T19:35:37+02:00",
+  "updated": "2026-12-05T19:37:46+02:00",
   "home_score": 1,
-  "away_score": 0,
+  "away_score": 1,
   "status": "LIVE",
-  "minute": "77'",
+  "minute": "79'",
   "events": [
+    {
+      "minute": "79'",
+      "type": "yellow",
+      "player": "Bright Ndlovu",
+      "team": "Sekhukhune United"
+    },
+    {
+      "minute": "78'",
+      "type": "sub",
+      "team": "AmaZulu",
+      "player_in": "Moses Shumah",
+      "player_out": "Mondli Mbanjwa"
+    },
+    {
+      "minute": "78'",
+      "type": "sub",
+      "team": "AmaZulu",
+      "player_in": "Langelihle Mhlongo",
+      "player_out": "Liam Bern"
+    },
+    {
+      "minute": "77'",
+      "type": "goal",
+      "player": "Riaan Hanamub",
+      "team": "AmaZulu",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "minute": "77'",
+      "type": "yellow",
+      "player": "Bethuel Muzeu",
+      "team": "Sekhukhune United"
+    },
     {
       "minute": "71'",
       "type": "own_goal",
@@ -83,12 +119,12 @@
     {
       "label": "Shots",
       "home": "14",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Shots on target",
       "home": "3",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Corners",
@@ -102,12 +138,12 @@
     },
     {
       "label": "Fouls",
-      "home": "17",
+      "home": "18",
       "away": "9"
     },
     {
       "label": "Yellow Cards",
-      "home": "1",
+      "home": "3",
       "away": "1"
     },
     {
