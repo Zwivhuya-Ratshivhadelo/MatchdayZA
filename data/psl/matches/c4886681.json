@@ -2,20 +2,20 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "33'",
+  "minute": "35'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
   "stats": [
     {
       "label": "Possession",
-      "home": "64%",
-      "away": "36%"
+      "home": "61%",
+      "away": "39%"
     },
     {
       "label": "Attacks",
-      "home": "34",
-      "away": "24"
+      "home": "38",
+      "away": "27"
     },
     {
       "label": "Corners",
@@ -24,7 +24,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "3",
+      "home": "4",
       "away": "4"
     },
     {
@@ -40,7 +40,7 @@
     {
       "label": "Goal Kicks",
       "home": "2",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Yellow Cards",
@@ -74,8 +74,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "147",
-      "away": "73"
+      "home": "148",
+      "away": "84"
     },
     {
       "label": "Shots Off Target",
@@ -104,8 +104,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "167",
-      "away": "93"
+      "home": "168",
+      "away": "105"
     },
     {
       "label": "Shots Outside The Box",
@@ -124,18 +124,18 @@
     },
     {
       "label": "Passes Own Half",
-      "home": "81",
-      "away": "62"
+      "home": "82",
+      "away": "69"
     },
     {
       "label": "Passes Opposition Half",
       "home": "89",
-      "away": "34"
+      "away": "39"
     },
     {
       "label": "Long Passes Completed",
       "home": "8/11 (73%)",
-      "away": "9/19 (47%)"
+      "away": "10/20 (50%)"
     },
     {
       "label": "Key Passes",
@@ -145,12 +145,12 @@
     {
       "label": "Passes Into Final Third",
       "home": "35",
-      "away": "12"
+      "away": "13"
     },
     {
       "label": "Backward Passes",
       "home": "24",
-      "away": "13"
+      "away": "15"
     },
     {
       "label": "Interceptions",
@@ -179,8 +179,8 @@
     },
     {
       "label": "Duels Won",
-      "home": "12",
-      "away": "10"
+      "home": "13",
+      "away": "11"
     },
     {
       "label": "Aerial Duels Won",
@@ -189,18 +189,18 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "11/19 (58%)",
-      "away": "8/19 (42%)"
+      "home": "12/22 (55%)",
+      "away": "9/21 (43%)"
     },
     {
       "label": "Was Fouled",
-      "home": "3",
+      "home": "4",
       "away": "4"
     },
     {
       "label": "Successful Dribbles",
       "home": "3/5 (60%)",
-      "away": "0/0"
+      "away": "1/1 (100%)"
     },
     {
       "label": "Was Dribbled Past",
@@ -214,13 +214,13 @@
     },
     {
       "label": "Possession Lost",
-      "home": "33",
-      "away": "34"
+      "home": "34",
+      "away": "35"
     },
     {
       "label": "Fouls",
       "home": "5",
-      "away": "3"
+      "away": "4"
     }
   ],
   "lineups": [
