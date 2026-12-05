@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-05T19:52:53+02:00",
-  "links_found": 8,
+  "time": "2026-12-05T19:55:00+02:00",
+  "links_found": 7,
   "games": [
     {
       "game": "Mamelodi Sundowns v Polokwane City",
@@ -10,9 +10,7 @@
     },
     {
       "game": "Sekhukhune United v AmaZulu FC",
-      "kickoff": "2026-12-05T18:00:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674070-sekhukhune-united-vs-amazulu-fc",
-      "page": "FT 1-1, line-ups 2"
+      "kickoff": "2026-12-05T18:00:00+02:00"
     }
   ]
 }
