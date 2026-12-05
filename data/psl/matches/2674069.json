@@ -3,12 +3,22 @@
   "comp": "betway-premiership",
   "home": "Mamelodi Sundowns",
   "away": "Polokwane City",
-  "updated": "2026-12-05T19:46:29+02:00",
-  "home_score": 2,
+  "updated": "2026-12-05T19:48:38+02:00",
+  "home_score": 3,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "85'",
+  "minute": "87'",
   "events": [
+    {
+      "minute": "87'",
+      "type": "goal",
+      "player": "Teboho Mokoena",
+      "team": "Mamelodi Sundowns",
+      "score": [
+        3,
+        0
+      ]
+    },
     {
       "minute": "84'",
       "type": "sub",
@@ -105,12 +115,12 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "23",
+      "home": "24",
       "away": "10"
     },
     {
       "label": "Shots on target",
-      "home": "7",
+      "home": "8",
       "away": "1"
     },
     {
@@ -174,6 +184,11 @@
           "pos": "Midfielder"
         },
         {
+          "no": "9",
+          "name": "A De Oliveira Sales",
+          "pos": "Midfielder"
+        },
+        {
           "no": "34",
           "name": "T Ntsabeleng",
           "pos": "Midfielder"
@@ -191,11 +206,6 @@
         {
           "no": "13",
           "name": "Iqraam Rayners",
-          "pos": "Striker"
-        },
-        {
-          "no": "9",
-          "name": "A De Oliveira Sales",
           "pos": "Striker"
         }
       ],
