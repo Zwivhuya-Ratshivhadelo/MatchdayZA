@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-05T19:13:59+02:00",
+  "updated": "2026-12-05T19:16:08+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "55'",
+  "minute": "57'",
   "events": [
     {
       "minute": "55'",
@@ -24,7 +24,7 @@
       "player_out": "Chibuike Ohizu"
     },
     {
-      "minute": "55'",
+      "minute": "54'",
       "type": "sub",
       "team": "Sekhukhune United",
       "player_in": "Thato Khiba",
@@ -79,7 +79,7 @@
     },
     {
       "label": "Fouls",
-      "home": "13",
+      "home": "14",
       "away": "6"
     },
     {
