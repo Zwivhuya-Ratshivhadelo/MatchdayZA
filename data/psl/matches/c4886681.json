@@ -2,7 +2,7 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "80'",
+  "minute": "82'",
   "home_score": 0,
   "away_score": 0,
   "events": [
@@ -27,8 +27,8 @@
     },
     {
       "label": "Attacks",
-      "home": "106",
-      "away": "69"
+      "home": "107",
+      "away": "71"
     },
     {
       "label": "Corners",
@@ -37,7 +37,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "8",
+      "home": "9",
       "away": "5"
     },
     {
@@ -87,8 +87,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "388",
-      "away": "192"
+      "home": "391",
+      "away": "193"
     },
     {
       "label": "Shots Off Target",
@@ -117,8 +117,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "443",
-      "away": "246"
+      "home": "448",
+      "away": "247"
     },
     {
       "label": "Shots Outside The Box",
@@ -142,17 +142,17 @@
     },
     {
       "label": "Passes Own Half",
-      "home": "212",
-      "away": "143"
+      "home": "215",
+      "away": "144"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "241",
+      "home": "243",
       "away": "110"
     },
     {
       "label": "Long Passes Completed",
-      "home": "14/26 (54%)",
+      "home": "14/27 (52%)",
       "away": "28/52 (54%)"
     },
     {
@@ -188,7 +188,7 @@
     {
       "label": "Tackles Won",
       "home": "6/9 (67%)",
-      "away": "11/14 (79%)"
+      "away": "10/13 (77%)"
     },
     {
       "label": "Clearances",
@@ -197,8 +197,8 @@
     },
     {
       "label": "Duels Won",
-      "home": "26",
-      "away": "29"
+      "home": "27",
+      "away": "28"
     },
     {
       "label": "Aerial Duels Won",
@@ -207,22 +207,22 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "22/44 (50%)",
-      "away": "22/44 (50%)"
+      "home": "23/45 (51%)",
+      "away": "21/43 (49%)"
     },
     {
       "label": "Was Fouled",
-      "home": "8",
+      "home": "9",
       "away": "5"
     },
     {
       "label": "Successful Dribbles",
-      "home": "5/13 (38%)",
+      "home": "5/12 (42%)",
       "away": "4/4 (100%)"
     },
     {
       "label": "Was Dribbled Past",
-      "home": "8",
+      "home": "7",
       "away": "0"
     },
     {
@@ -232,12 +232,12 @@
     },
     {
       "label": "Possession Lost",
-      "home": "92",
+      "home": "93",
       "away": "89"
     },
     {
       "label": "Fouls",
-      "home": "6",
+      "home": "7",
       "away": "8"
     }
   ],
@@ -430,6 +430,16 @@
           "pos": "Midfielder"
         },
         {
+          "no": 32,
+          "name": "Mohamed Ouyahia",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Youness El Kaabi",
+          "pos": "Attacker"
+        },
+        {
           "no": 7,
           "name": "Hamza Raji",
           "pos": "Attacker"
@@ -455,19 +465,9 @@
           "pos": "Midfielder"
         },
         {
-          "no": 32,
-          "name": "Mohamed Ouyahia",
-          "pos": "Midfielder"
-        },
-        {
           "no": 18,
           "name": "Mohamed Amine Essahel",
           "pos": "Midfielder"
-        },
-        {
-          "no": 21,
-          "name": "Youness El Kaabi",
-          "pos": "Attacker"
         },
         {
           "no": -1,
