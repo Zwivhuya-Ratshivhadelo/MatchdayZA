@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-05T18:37:31+02:00",
+  "updated": "2026-12-05T18:39:39+02:00",
   "log": [
     {
       "pos": 1,
@@ -1194,7 +1194,7 @@
       "away_score": 0,
       "status": "LIVE",
       "minute": "36'",
-      "latest": "15' Yellow card, Mothobi Mvala (Mamelodi Sundowns)"
+      "latest": "36' Yellow card, Marcelo Allende (Mamelodi Sundowns)"
     },
     {
       "home": "Sekhukhune United",
@@ -1206,7 +1206,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "34'",
+      "minute": "38'",
       "latest": "22' Sub, Sekhukhune United: Bright Ndlovu on for Tsepo Matsimbi"
     }
   ],

@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Mamelodi Sundowns",
   "away": "Polokwane City",
-  "updated": "2026-12-05T18:37:29+02:00",
+  "updated": "2026-12-05T18:39:37+02:00",
   "home_score": 2,
   "away_score": 0,
   "status": "LIVE",
   "minute": "36'",
   "events": [
+    {
+      "minute": "36'",
+      "type": "yellow",
+      "player": "Marcelo Allende",
+      "team": "Mamelodi Sundowns"
+    },
     {
       "minute": "15'",
       "type": "yellow",
@@ -63,12 +69,12 @@
     },
     {
       "label": "Fouls",
-      "home": "2",
+      "home": "3",
       "away": "5"
     },
     {
       "label": "Yellow Cards",
-      "home": "1",
+      "home": "2",
       "away": "0"
     },
     {
