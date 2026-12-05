@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-05T19:07:32+02:00",
+  "updated": "2026-12-05T19:09:41+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "49'",
+  "minute": "52'",
   "events": [
     {
       "minute": "45'",
@@ -38,7 +38,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "6",
+      "home": "7",
       "away": "1"
     },
     {
@@ -58,8 +58,8 @@
     },
     {
       "label": "Fouls",
-      "home": "10",
-      "away": "5"
+      "home": "12",
+      "away": "6"
     },
     {
       "label": "Yellow Cards",
