@@ -3,18 +3,64 @@
   "comp": "betway-premiership",
   "home": "Mamelodi Sundowns",
   "away": "Polokwane City",
-  "updated": "2026-12-05T18:07:19+02:00",
+  "updated": "2026-12-05T18:09:27+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "4'",
+  "minute": "7'",
   "events": [
+    {
+      "minute": "7'",
+      "type": "goal",
+      "player": "Siyanda Ndlovu",
+      "team": "Mamelodi Sundowns",
+      "score": [
+        1,
+        0
+      ]
+    },
     {
       "minute": "0'",
       "type": "kickoff"
     }
   ],
-  "stats": [],
+  "stats": [
+    {
+      "label": "Shots",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Shots on target",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Corners",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    }
+  ],
   "lineups": [
     {
       "team": "Mamelodi Sundowns",
