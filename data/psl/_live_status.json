@@ -1,12 +1,12 @@
 {
-  "time": "2026-12-05T17:09:52+02:00",
+  "time": "2026-12-05T17:12:34+02:00",
   "links_found": 14,
   "games": [
     {
       "game": "Golden Arrows v Kruger United",
       "kickoff": "2026-12-05T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/2674066-golden-arrows-vs-kruger-united",
-      "page": "LIVE 2-0, line-ups 2"
+      "page": "LIVE 3-0, line-ups 2"
     },
     {
       "game": "Orlando Pirates v Stellenbosch FC",
@@ -26,21 +26,21 @@
       "kickoff": "2026-12-05T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019744",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 4-1 79'"
+      "365scores": "LIVE 4-1 81'"
     },
     {
       "game": "Leicesterford City FC v The Bees",
       "kickoff": "2026-12-05T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019632",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 0-4 79'"
+      "365scores": "LIVE 0-4 81'"
     },
     {
       "game": "Midlands Wanderers v Cape Town City FC",
       "kickoff": "2026-12-05T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019619",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 1-0 78'"
+      "365scores": "LIVE 1-0 81'"
     },
     {
       "game": "NWU FC v Hungry Lions",
@@ -54,7 +54,7 @@
       "kickoff": "2026-12-05T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019668",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 1-0 83'"
+      "365scores": "LIVE 1-0 86'"
     }
   ]
 }

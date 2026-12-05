@@ -3,11 +3,11 @@
   "comp": "national-first-division",
   "home": "Leicesterford City FC",
   "away": "The Bees",
-  "updated": "2026-12-05T17:10:07+02:00",
+  "updated": "2026-12-05T17:12:56+02:00",
   "home_score": 0,
   "away_score": 4,
   "status": "LIVE",
-  "minute": "79'",
+  "minute": "81'",
   "stats": [
     {
       "label": "Possession",
@@ -16,8 +16,8 @@
     },
     {
       "label": "Attacks",
-      "home": "133",
-      "away": "118"
+      "home": "141",
+      "away": "121"
     },
     {
       "label": "Corners",

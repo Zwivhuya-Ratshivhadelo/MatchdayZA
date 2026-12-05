@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Milford FC",
   "away": "Kaizer Chiefs",
-  "updated": "2026-12-05T17:10:03+02:00",
+  "updated": "2026-12-05T17:12:52+02:00",
   "home_score": 1,
   "away_score": 2,
   "status": "LIVE",
-  "minute": "81'",
+  "minute": "82'",
   "events": [
+    {
+      "minute": "82'",
+      "type": "sub",
+      "team": "Kaizer Chiefs",
+      "player_in": "Paseka Mako",
+      "player_out": "Bradley Cross"
+    },
+    {
+      "minute": "82'",
+      "type": "sub",
+      "team": "Kaizer Chiefs",
+      "player_in": "Thulani Mabaso",
+      "player_out": "Siphesihle Ndlovu"
+    },
     {
       "minute": "81'",
       "type": "sub",
