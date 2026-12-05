@@ -2,7 +2,7 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "63'",
+  "minute": "65'",
   "home_score": 0,
   "away_score": 0,
   "events": [
@@ -22,13 +22,13 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "64%",
-      "away": "36%"
+      "home": "65%",
+      "away": "35%"
     },
     {
       "label": "Attacks",
-      "home": "85",
-      "away": "54"
+      "home": "90",
+      "away": "55"
     },
     {
       "label": "Corners",
@@ -37,8 +37,8 @@
     },
     {
       "label": "Free Kicks",
-      "home": "7",
-      "away": "6"
+      "home": "8",
+      "away": "5"
     },
     {
       "label": "Offsides",
@@ -47,13 +47,13 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "13",
+      "home": "14",
       "away": "11"
     },
     {
       "label": "Goal Kicks",
       "home": "3",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Yellow Cards",
@@ -67,12 +67,12 @@
     },
     {
       "label": "Expected Goals",
-      "home": "0.15",
+      "home": "0.19",
       "away": "0.23"
     },
     {
       "label": "Total Shots",
-      "home": "5",
+      "home": "7",
       "away": "3"
     },
     {
@@ -87,12 +87,12 @@
     },
     {
       "label": "Passes Completed",
-      "home": "325",
+      "home": "337",
       "away": "161"
     },
     {
       "label": "Shots Off Target",
-      "home": "2",
+      "home": "4",
       "away": "1"
     },
     {
@@ -117,18 +117,18 @@
     },
     {
       "label": "Total Passes",
-      "home": "370",
-      "away": "207"
+      "home": "382",
+      "away": "208"
     },
     {
       "label": "Shots Outside The Box",
-      "home": "1",
+      "home": "3",
       "away": "2"
     },
     {
       "label": "Expected Assists",
-      "home": "0.32",
-      "away": "0.2"
+      "home": "0.35",
+      "away": "0.21"
     },
     {
       "label": "Crosses Completed",
@@ -137,32 +137,32 @@
     },
     {
       "label": "Passes Own Half",
-      "home": "188",
+      "home": "193",
       "away": "126"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "191",
-      "away": "86"
+      "home": "198",
+      "away": "87"
     },
     {
       "label": "Long Passes Completed",
       "home": "14/25 (56%)",
-      "away": "25/46 (54%)"
+      "away": "25/47 (53%)"
     },
     {
       "label": "Key Passes",
-      "home": "4",
+      "home": "6",
       "away": "3"
     },
     {
       "label": "Passes Into Final Third",
-      "home": "62",
+      "home": "66",
       "away": "30"
     },
     {
       "label": "Backward Passes",
-      "home": "57",
+      "home": "58",
       "away": "34"
     },
     {
@@ -173,7 +173,7 @@
     {
       "label": "Expected Goals Conceded",
       "home": "0.23",
-      "away": "0.15"
+      "away": "0.19"
     },
     {
       "label": "Goalkeeper Saves",
@@ -192,8 +192,8 @@
     },
     {
       "label": "Duels Won",
-      "home": "21",
-      "away": "23"
+      "home": "23",
+      "away": "22"
     },
     {
       "label": "Aerial Duels Won",
@@ -202,17 +202,17 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "18/36 (50%)",
-      "away": "19/37 (51%)"
+      "home": "20/38 (53%)",
+      "away": "18/38 (47%)"
     },
     {
       "label": "Was Fouled",
-      "home": "7",
-      "away": "6"
+      "home": "8",
+      "away": "5"
     },
     {
       "label": "Successful Dribbles",
-      "home": "4/9 (44%)",
+      "home": "5/10 (50%)",
       "away": "4/4 (100%)"
     },
     {
@@ -228,12 +228,12 @@
     {
       "label": "Possession Lost",
       "home": "76",
-      "away": "77"
+      "away": "78"
     },
     {
       "label": "Fouls",
       "home": "6",
-      "away": "7"
+      "away": "8"
     }
   ],
   "lineups": [
