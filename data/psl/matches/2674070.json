@@ -3,12 +3,33 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-05T19:11:50+02:00",
+  "updated": "2026-12-05T19:13:59+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "53'",
+  "minute": "55'",
   "events": [
+    {
+      "minute": "55'",
+      "type": "sub",
+      "team": "Sekhukhune United",
+      "player_in": "Mcedi Vandala",
+      "player_out": "Thabang Makubo"
+    },
+    {
+      "minute": "55'",
+      "type": "sub",
+      "team": "Sekhukhune United",
+      "player_in": "Bethuel Muzeu",
+      "player_out": "Chibuike Ohizu"
+    },
+    {
+      "minute": "55'",
+      "type": "sub",
+      "team": "Sekhukhune United",
+      "player_in": "Thato Khiba",
+      "player_out": "Givemore Khupe"
+    },
     {
       "minute": "45'",
       "type": "second_half"
@@ -38,17 +59,17 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "7",
+      "home": "9",
       "away": "1"
     },
     {
       "label": "Shots on target",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
       "label": "Corners",
-      "home": "1",
+      "home": "2",
       "away": "0"
     },
     {
@@ -58,7 +79,7 @@
     },
     {
       "label": "Fouls",
-      "home": "12",
+      "home": "13",
       "away": "6"
     },
     {
