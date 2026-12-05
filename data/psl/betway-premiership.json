@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-05T18:09:28+02:00",
+  "updated": "2026-12-05T18:11:37+02:00",
   "log": [
     {
       "pos": 1,
@@ -1190,11 +1190,11 @@
       "venue": "Loftus Versfeld Stadium, Pretoria",
       "match_id": "2674069",
       "url": "https://www.psl.co.za/matchcentre/detail/2674069-mamelodi-sundowns-vs-polokwane-city",
-      "home_score": 0,
+      "home_score": 2,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "7'",
-      "latest": "7' Goal, Siyanda Ndlovu (Mamelodi Sundowns)"
+      "minute": "8'",
+      "latest": "8' Goal, Tsiki Ntsabeleng (Mamelodi Sundowns)"
     },
     {
       "home": "Sekhukhune United",
