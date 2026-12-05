@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-05T18:41:47+02:00",
+  "updated": "2026-12-05T18:43:57+02:00",
   "log": [
     {
       "pos": 1,
@@ -1193,7 +1193,7 @@
       "home_score": 2,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "40'",
+      "minute": "41'",
       "latest": "36' Yellow card, Marcelo Allende (Mamelodi Sundowns)"
     },
     {
@@ -1206,7 +1206,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "40'",
+      "minute": "42'",
       "latest": "38' Yellow card, Thabo Nkwana (Sekhukhune United)"
     }
   ],
