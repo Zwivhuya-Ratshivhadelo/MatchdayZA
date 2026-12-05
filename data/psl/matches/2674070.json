@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-05T19:37:46+02:00",
+  "updated": "2026-12-05T19:39:54+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "79'",
+  "minute": "81'",
   "events": [
+    {
+      "minute": "81'",
+      "type": "sub",
+      "team": "Sekhukhune United",
+      "player_in": "Tshepo Mokoane",
+      "player_out": "Thabo Nkwana"
+    },
     {
       "minute": "79'",
       "type": "yellow",

@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-05T19:37:46+02:00",
+  "updated": "2026-12-05T19:39:54+02:00",
   "log": [
     {
       "pos": 1,
@@ -1194,7 +1194,7 @@
       "away_score": 0,
       "status": "LIVE",
       "minute": "77'",
-      "latest": "72' Sub, Mamelodi Sundowns: Themba Zwane on for Tsiki Ntsabeleng"
+      "latest": "77' Yellow card, Edwin Ramaja (Polokwane City)"
     },
     {
       "home": "Sekhukhune United",
@@ -1206,8 +1206,8 @@
       "home_score": 1,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "79'",
-      "latest": "79' Yellow card, Bright Ndlovu (Sekhukhune United)"
+      "minute": "81'",
+      "latest": "81' Sub, Sekhukhune United: Tshepo Mokoane on for Thabo Nkwana"
     }
   ],
   "fixtures": [
