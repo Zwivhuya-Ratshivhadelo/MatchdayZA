@@ -2,7 +2,7 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "HT",
+  "minute": "47'",
   "home_score": 0,
   "away_score": 0,
   "events": [
@@ -21,7 +21,7 @@
     },
     {
       "label": "Attacks",
-      "home": "62",
+      "home": "63",
       "away": "41"
     },
     {
@@ -62,7 +62,7 @@
     {
       "label": "Expected Goals",
       "home": "0.08",
-      "away": "0.22"
+      "away": "0.23"
     },
     {
       "label": "Total Shots",
@@ -146,7 +146,7 @@
     },
     {
       "label": "Key Passes",
-      "home": "2",
+      "home": "3",
       "away": "3"
     },
     {
@@ -166,7 +166,7 @@
     },
     {
       "label": "Expected Goals Conceded",
-      "home": "0.22",
+      "home": "0.23",
       "away": "0.08"
     },
     {
