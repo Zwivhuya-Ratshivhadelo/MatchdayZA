@@ -1,0 +1,374 @@
+{
+  "home": "Al Ahli Tripoli",
+  "away": "AS FAR Rabat",
+  "status": "LIVE",
+  "minute": "HT",
+  "home_score": 2,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "45'",
+      "type": "goal",
+      "team": "Al Ahli Tripoli",
+      "player": "Fiston Mayele",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "minute": "12'",
+      "type": "goal",
+      "team": "Al Ahli Tripoli",
+      "player": "Jean Claude Girumugisha",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "55%",
+      "away": "45%"
+    },
+    {
+      "label": "Attacks",
+      "home": "35",
+      "away": "37"
+    },
+    {
+      "label": "Corners",
+      "home": "2",
+      "away": "2"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "6",
+      "away": "9"
+    },
+    {
+      "label": "Offsides",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "11",
+      "away": "12"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "3",
+      "away": "2"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "7",
+      "away": "8"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "137",
+      "away": "110"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "2",
+      "away": "5"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "3",
+      "away": "2"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "196",
+      "away": "158"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "6/10 (60%)",
+      "away": "7/10 (70%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "10",
+      "away": "11"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "6",
+      "away": "9"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "9",
+      "away": "6"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Al Ahli Tripoli",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Ayman Altihar",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 19,
+          "name": "Mohamed El-Munir",
+          "pos": "Defender"
+        },
+        {
+          "no": 21,
+          "name": "Mohamed Tougai",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Abdelaziz Ali",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Mostafa Shakshak",
+          "pos": "Defender"
+        },
+        {
+          "no": 16,
+          "name": "Maruwan Al-Hbeishi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Mamadou Lamine Camara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Jean Claude Girumugisha",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Hamdou Elhouni",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Fiston Mayele",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Muaid Ellafi",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 12,
+          "name": "Muad Allafi",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 3,
+          "name": "Hocine Dehiri",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Mohammed Al-Ajnaf",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Issahaku Yakubu",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Ibrahim Blati Touré",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 20,
+          "name": "Omran Al-Tawerghi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Tareq Bshara",
+          "pos": "Attacker"
+        },
+        {
+          "no": 14,
+          "name": "Ezzeddin Amer Faraj El Maremi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Fagrie Lakay",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Hossam El Badry",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "AS FAR Rabat",
+      "starting": [
+        {
+          "no": 16,
+          "name": "Ahmed Reda Tagnaouti",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Tó Carneiro",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Marouane Louadni",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Fallou Mendy",
+          "pos": "Defender"
+        },
+        {
+          "no": 18,
+          "name": "Nadir Lougmani",
+          "pos": "Attacker"
+        },
+        {
+          "no": 6,
+          "name": "Zineddine Derrag",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 3,
+          "name": "Anas Bach",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 40,
+          "name": "Abdelfettah Hadraf",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Youssef El Fahli",
+          "pos": "Attacker"
+        },
+        {
+          "no": 13,
+          "name": "Merveil Ndockyt",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 30,
+          "name": "Jephte Kitambala",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 22,
+          "name": "Mohamed Jemjami",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 27,
+          "name": "Ayoub Ait Khassou",
+          "pos": "Defender"
+        },
+        {
+          "no": 26,
+          "name": "Marmouk Nabil",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Jamal Ech-Chamakh",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Khalid Aït Ouarkhane",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 39,
+          "name": "Achraf Missou",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Allan Okello",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Ahmed Hammoudan",
+          "pos": "Attacker"
+        },
+        {
+          "no": 5,
+          "name": "Salaheddine Errahouli",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Pedro Gonçalves",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "11 June Stadium"
+}

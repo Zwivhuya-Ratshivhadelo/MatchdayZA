@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-05T21:00:33+02:00",
+  "updated": "2026-12-05T22:00:38+02:00",
   "log": [],
   "groups": [
     {
@@ -561,26 +561,26 @@
       "log": [
         {
           "pos": 1,
-          "team": "AS FAR Rabat",
-          "p": 1,
-          "w": 1,
+          "team": "Al Ahli Tripoli",
+          "p": 2,
+          "w": 2,
           "d": 0,
           "l": 0,
-          "gf": 3,
+          "gf": 4,
           "ga": 1,
-          "gd": 2,
-          "pts": 3
+          "gd": 3,
+          "pts": 6
         },
         {
           "pos": 2,
-          "team": "Al Ahli Tripoli",
-          "p": 1,
+          "team": "AS FAR Rabat",
+          "p": 2,
           "w": 1,
           "d": 0,
-          "l": 0,
-          "gf": 2,
-          "ga": 1,
-          "gd": 1,
+          "l": 1,
+          "gf": 3,
+          "ga": 3,
+          "gd": 0,
           "pts": 3
         },
         {
@@ -1536,17 +1536,20 @@
       "home_score": 2,
       "away_score": 1,
       "venue": "Estádio 11 de Novembro"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "Al Ahli Tripoli",
       "away": "AS FAR Rabat",
       "date": "2026-12-05T21:00:00+02:00",
       "match_id": "c4886726",
-      "status": "NS",
+      "status": "LIVE",
+      "home_score": 2,
+      "away_score": 0,
+      "minute": "HT",
       "venue": "11 June Stadium"
-    },
+    }
+  ],
+  "fixtures": [
     {
       "home": "Black Bulls Maputo",
       "away": "USM Alger",

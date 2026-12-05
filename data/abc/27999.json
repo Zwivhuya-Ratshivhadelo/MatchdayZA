@@ -5,7 +5,7 @@
   "name": "GP Stream A",
   "slug": "gp-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17711&stream_id=27999",
-  "updated": "2026-12-05T12:31:08+02:00",
+  "updated": "2026-12-05T22:01:02+02:00",
   "log": [
     {
       "pos": 1,
@@ -21,6 +21,18 @@
     },
     {
       "pos": 2,
+      "team": "Dinoko City FC",
+      "p": 10,
+      "w": 6,
+      "d": 2,
+      "l": 2,
+      "gf": 14,
+      "ga": 6,
+      "gd": 8,
+      "pts": 20
+    },
+    {
+      "pos": 3,
       "team": "Ssu M-17 FC",
       "p": 9,
       "w": 5,
@@ -30,18 +42,6 @@
       "ga": 8,
       "gd": 10,
       "pts": 18
-    },
-    {
-      "pos": 3,
-      "team": "Dinoko City FC",
-      "p": 9,
-      "w": 5,
-      "d": 2,
-      "l": 2,
-      "gf": 13,
-      "ga": 6,
-      "gd": 7,
-      "pts": 17
     },
     {
       "pos": 4,
@@ -58,13 +58,13 @@
     {
       "pos": 5,
       "team": "Rrr Rams Football Club",
-      "p": 9,
+      "p": 10,
       "w": 3,
       "d": 4,
-      "l": 2,
+      "l": 3,
       "gf": 11,
-      "ga": 10,
-      "gd": 1,
+      "ga": 11,
+      "gd": 0,
       "pts": 13
     },
     {
@@ -691,6 +691,16 @@
       "date": "2026-12-02",
       "home_score": 3,
       "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Dinoko City FC",
+      "away": "Rrr Rams Football Club",
+      "match_no": 59,
+      "url": "https://inqaku.com/match/view?stream_id=27999&match_no=59&s=l",
+      "date": "2026-12-04",
+      "home_score": 1,
+      "away_score": 0,
       "status": "FT"
     }
   ],
