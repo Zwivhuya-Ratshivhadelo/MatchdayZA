@@ -3,21 +3,21 @@
   "comp": "national-first-division",
   "home": "Hope FC",
   "away": "Upington City",
-  "updated": "2026-12-05T17:12:54+02:00",
+  "updated": "2026-12-05T17:15:37+02:00",
   "home_score": 4,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "81'",
+  "minute": "84'",
   "stats": [
     {
       "label": "Possession",
-      "home": "48%",
-      "away": "52%"
+      "home": "50%",
+      "away": "50%"
     },
     {
       "label": "Attacks",
-      "home": "64",
-      "away": "78"
+      "home": "68",
+      "away": "79"
     },
     {
       "label": "Corners",
