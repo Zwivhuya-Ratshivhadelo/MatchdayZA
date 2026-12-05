@@ -2,10 +2,16 @@
   "home": "Orlando Pirates",
   "away": "RSB Berkane",
   "status": "LIVE",
-  "minute": "90'",
+  "minute": "90+2'",
   "home_score": 0,
   "away_score": 0,
   "events": [
+    {
+      "minute": "90'",
+      "type": "yellow",
+      "team": "RSB Berkane",
+      "player": "Youness El Kaabi"
+    },
     {
       "minute": "60'",
       "type": "yellow",
@@ -27,8 +33,8 @@
     },
     {
       "label": "Attacks",
-      "home": "112",
-      "away": "76"
+      "home": "113",
+      "away": "78"
     },
     {
       "label": "Corners",
@@ -47,8 +53,8 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "20",
-      "away": "14"
+      "home": "21",
+      "away": "15"
     },
     {
       "label": "Goal Kicks",
@@ -67,28 +73,28 @@
     },
     {
       "label": "Expected Goals",
-      "home": "0.38",
-      "away": "0.52"
+      "home": "0.4",
+      "away": "0.66"
     },
     {
       "label": "Total Shots",
       "home": "10",
-      "away": "7"
+      "away": "8"
     },
     {
       "label": "Shots On Target",
       "home": "2",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Big Chances Created",
       "home": "0",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Passes Completed",
-      "home": "424",
-      "away": "198"
+      "home": "427",
+      "away": "201"
     },
     {
       "label": "Shots Off Target",
@@ -108,17 +114,17 @@
     {
       "label": "Expected Goals On Target",
       "home": "0.07",
-      "away": "0.04"
+      "away": "0.22"
     },
     {
       "label": "Shots Inside The Box",
       "home": "7",
-      "away": "5"
+      "away": "6"
     },
     {
       "label": "Total Passes",
-      "home": "483",
-      "away": "255"
+      "home": "486",
+      "away": "260"
     },
     {
       "label": "Shots Outside The Box",
@@ -128,42 +134,42 @@
     {
       "label": "Big Chances Missed",
       "home": "0",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Expected Assists",
       "home": "0.48",
-      "away": "0.33"
+      "away": "0.48"
     },
     {
       "label": "Crosses Completed",
       "home": "4/10 (40%)",
-      "away": "4/8 (50%)"
+      "away": "5/9 (56%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "230",
-      "away": "144"
+      "home": "231",
+      "away": "145"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "263",
-      "away": "119"
+      "home": "265",
+      "away": "124"
     },
     {
       "label": "Long Passes Completed",
       "home": "16/30 (53%)",
-      "away": "30/56 (54%)"
+      "away": "30/57 (53%)"
     },
     {
       "label": "Key Passes",
       "home": "9",
-      "away": "6"
+      "away": "7"
     },
     {
       "label": "Passes Into Final Third",
       "home": "87",
-      "away": "42"
+      "away": "44"
     },
     {
       "label": "Backward Passes",
@@ -177,12 +183,12 @@
     },
     {
       "label": "Expected Goals Conceded",
-      "home": "0.52",
-      "away": "0.38"
+      "home": "0.66",
+      "away": "0.4"
     },
     {
       "label": "Goalkeeper Saves",
-      "home": "1",
+      "home": "2",
       "away": "2"
     },
     {
@@ -192,23 +198,23 @@
     },
     {
       "label": "Clearances",
-      "home": "9",
+      "home": "10",
       "away": "19"
     },
     {
       "label": "Duels Won",
       "home": "30",
-      "away": "31"
+      "away": "32"
     },
     {
       "label": "Aerial Duels Won",
-      "home": "5/13 (38%)",
-      "away": "8/13 (62%)"
+      "home": "5/14 (36%)",
+      "away": "9/14 (64%)"
     },
     {
       "label": "Ground Duels Won",
       "home": "25/47 (53%)",
-      "away": "23/47 (49%)"
+      "away": "23/48 (48%)"
     },
     {
       "label": "Was Fouled",
@@ -232,13 +238,13 @@
     },
     {
       "label": "Possession Lost",
-      "home": "97",
-      "away": "95"
+      "home": "100",
+      "away": "98"
     },
     {
       "label": "Fouls",
       "home": "6",
-      "away": "10"
+      "away": "11"
     }
   ],
   "lineups": [
