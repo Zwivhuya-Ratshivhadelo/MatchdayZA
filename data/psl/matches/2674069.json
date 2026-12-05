@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Mamelodi Sundowns",
   "away": "Polokwane City",
-  "updated": "2026-12-05T18:35:19+02:00",
+  "updated": "2026-12-05T18:37:29+02:00",
   "home_score": 2,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "33'",
+  "minute": "36'",
   "events": [
     {
       "minute": "15'",
@@ -43,7 +43,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "9",
+      "home": "14",
       "away": "2"
     },
     {
