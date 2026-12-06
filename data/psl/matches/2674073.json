@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Richards Bay",
-  "updated": "2026-12-06T17:21:46+02:00",
+  "updated": "2026-12-06T17:24:03+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "90+2'",
+  "minute": "90+5'",
   "events": [
     {
       "minute": "88'",
@@ -158,8 +158,8 @@
     },
     {
       "label": "Fouls",
-      "home": "18",
-      "away": "9"
+      "home": "19",
+      "away": "11"
     },
     {
       "label": "Yellow Cards",
