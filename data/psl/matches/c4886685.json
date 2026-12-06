@@ -1,0 +1,308 @@
+{
+  "home": "FC Nouadhibou",
+  "away": "Esperance ST",
+  "status": "LIVE",
+  "minute": "1'",
+  "home_score": 0,
+  "away_score": 0,
+  "events": [],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "50%",
+      "away": "50%"
+    },
+    {
+      "label": "Attacks",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Corners",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "FC Nouadhibou",
+      "starting": [
+        {
+          "no": 16,
+          "name": "Younoussa Abiboulaye",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 21,
+          "name": "Mohamed Diop",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Demine Saleck",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Mohamed Sarr",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Mohamed Said",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Amadou Mbarakou Soumare",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Mohamed El Abd Sidi Ahmed",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "Kartier Dembélé",
+          "pos": "Attacker"
+        },
+        {
+          "no": 3,
+          "name": "Mamadou Sacko",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 20,
+          "name": "Yassin El Welly",
+          "pos": "Attacker"
+        },
+        {
+          "no": 17,
+          "name": "Abdallahi Mahmoud",
+          "pos": "Midfielder"
+        }
+      ],
+      "subs": [
+        {
+          "no": 1,
+          "name": "Mamadou Mbodj",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 13,
+          "name": "Pape Aly Fall",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Pape Ndoye",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Ethmane M'Heimar",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Mohamed Lemine Hawbott",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Moulaye Idrissa Ba",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Moussa Ball",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Cheikh Hattab",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Moulaye Idrissa Moulaye",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Javi López",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Esperance ST",
+      "starting": [
+        {
+          "no": 32,
+          "name": "Bechir Ben Said",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 6,
+          "name": "Hamza Jelassi",
+          "pos": "Defender"
+        },
+        {
+          "no": 28,
+          "name": "Adem Alilet",
+          "pos": "Defender"
+        },
+        {
+          "no": 20,
+          "name": "Hadj Mahmoud",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Lucas Ribeiro",
+          "pos": "Attacker"
+        },
+        {
+          "no": 21,
+          "name": "Abdramane Konaté",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 13,
+          "name": "Mohamed Dräger",
+          "pos": "Defender"
+        },
+        {
+          "no": 11,
+          "name": "Youcef Belaili",
+          "pos": "Attacker"
+        },
+        {
+          "no": 25,
+          "name": "Raed Chikhaoui",
+          "pos": "Defender"
+        },
+        {
+          "no": 7,
+          "name": "Imad Faraj",
+          "pos": "Attacker"
+        },
+        {
+          "no": 16,
+          "name": "Jesús Castillo",
+          "pos": "Midfielder"
+        }
+      ],
+      "subs": [
+        {
+          "no": 1,
+          "name": "Amanallah Memmich",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Mohamed Ben Ali",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Khalil Guenichi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "Moez Ben Haj Ali",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Hamza Rafia",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 24,
+          "name": "Youssef Becha",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 31,
+          "name": "Chiheb Jebali",
+          "pos": "Attacker"
+        },
+        {
+          "no": 19,
+          "name": "Achraf Jabri",
+          "pos": "Attacker"
+        },
+        {
+          "no": 27,
+          "name": "Hazem Mastouri",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Maël Fernandez Monyebe",
+          "pos": "Attacker"
+        },
+        {
+          "no": 22,
+          "name": "Florian Danho",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Marouane Sahraoui",
+          "pos": "Defender"
+        },
+        {
+          "no": -1,
+          "name": "Pablo Franco Martín",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade Olympique de Nouakchott"
+}
