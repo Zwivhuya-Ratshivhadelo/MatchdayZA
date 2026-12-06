@@ -5,7 +5,7 @@
   "name": "LP Limpopo Stream A",
   "slug": "lp-limpopo-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17737&stream_id=28322",
-  "updated": "2026-12-05T22:01:20+02:00",
+  "updated": "2026-12-06T06:01:15+02:00",
   "log": [
     {
       "pos": 1,
@@ -615,54 +615,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Goue Seuns Cf",
-      "away": "Abc FC",
-      "match_no": 55,
-      "url": "https://inqaku.com/match/view?stream_id=28322&match_no=55&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Baduzah Celtics FC",
-      "away": "Mpheni Defenders",
-      "match_no": 56,
-      "url": "https://inqaku.com/match/view?stream_id=28322&match_no=56&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Selwana White Vultures",
-      "away": "Mukondeni Young Chiefs FC",
-      "match_no": 57,
-      "url": "https://inqaku.com/match/view?stream_id=28322&match_no=57&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Vondwe Xi Bullets",
-      "away": "Musina United",
-      "match_no": 58,
-      "url": "https://inqaku.com/match/view?stream_id=28322&match_no=58&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Tzaneen United FC",
-      "away": "Phalaborwa United FC",
-      "match_no": 59,
-      "url": "https://inqaku.com/match/view?stream_id=28322&match_no=59&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Ramahantsha Blackpool FC",
-      "away": "Nkowankowa Continental",
-      "match_no": 60,
-      "url": "https://inqaku.com/match/view?stream_id=28322&match_no=60&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Phalaborwa United FC",
       "away": "Mpheni Defenders",

@@ -5,7 +5,7 @@
   "name": "NC Stream B",
   "slug": "nc-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17734&stream_id=28885",
-  "updated": "2026-12-05T22:01:52+02:00",
+  "updated": "2026-12-06T06:01:47+02:00",
   "log": [
     {
       "pos": 1,
@@ -445,54 +445,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Ocean Swallows",
-      "away": "Saints FC",
-      "match_no": 31,
-      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=31&s=l",
-      "date": "2026-12-05T14:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "United Rovers",
-      "away": "Psd FC",
-      "match_no": 32,
-      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=32&s=l",
-      "date": "2026-12-05T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "G Stasie FC",
-      "away": "Pampierstad Express FC",
-      "match_no": 33,
-      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=33&s=l",
-      "date": "2026-12-05T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Bovua FC",
-      "away": "Jacksa Spears FC",
-      "match_no": 34,
-      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=34&s=l",
-      "date": "2026-12-05T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Gaza United FC",
-      "away": "Skema Unite FC",
-      "match_no": 35,
-      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=35&s=l",
-      "date": "2026-12-05T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "SPU FC",
-      "away": "Destiny United FC",
-      "match_no": 36,
-      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=36&s=l",
-      "date": "2026-12-05T16:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Saints FC",
       "away": "United Rovers",

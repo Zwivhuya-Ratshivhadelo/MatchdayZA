@@ -5,7 +5,7 @@
   "name": "WC Stream A",
   "slug": "wc-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17738&stream_id=28002",
-  "updated": "2026-12-05T22:01:56+02:00",
+  "updated": "2026-12-06T06:01:51+02:00",
   "log": [
     {
       "pos": 1,
@@ -805,46 +805,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Cape Town Spurs",
-      "away": "Seaside Spurs FC",
-      "match_no": 76,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=76&s=l",
-      "date": "2026-12-05T14:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Harambee FC",
-      "away": "Ubuntu Football Club",
-      "match_no": 73,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=73&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "HBU FC",
-      "away": "Santos FC",
-      "match_no": 77,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=77&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "FN Rangers",
-      "away": "Saxon Rovers FC",
-      "match_no": 78,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=78&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Inter City FFC",
-      "away": "Young Bafana",
-      "match_no": 74,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=74&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Hanover Park",
       "away": "Ubuntu Football Club",

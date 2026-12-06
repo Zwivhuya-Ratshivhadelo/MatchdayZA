@@ -5,7 +5,7 @@
   "name": "NC Stream A",
   "slug": "nc-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17734&stream_id=28884",
-  "updated": "2026-12-05T22:01:47+02:00",
+  "updated": "2026-12-06T06:01:42+02:00",
   "log": [
     {
       "pos": 1,
@@ -425,54 +425,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Kakamas United FC",
-      "away": "Postmasburg FC",
-      "match_no": 32,
-      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=32&s=l",
-      "date": "2026-12-05T14:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Osk Eagles FC",
-      "away": "Matjieskloof City FC",
-      "match_no": 31,
-      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=31&s=l",
-      "date": "2026-12-05T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Kakamas Sundowns",
-      "away": "NC Professionals FC",
-      "match_no": 33,
-      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=33&s=l",
-      "date": "2026-12-05T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Kakamas Juventus",
-      "away": "Upington Tornado",
-      "match_no": 34,
-      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=34&s=l",
-      "date": "2026-12-05T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Rasta Far Eagles FC",
-      "away": "Amalawus FC",
-      "match_no": 35,
-      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=35&s=l",
-      "date": "2026-12-05T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Olympics",
-      "away": "Tsantsabane Stars",
-      "match_no": 36,
-      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=36&s=l",
-      "date": "2026-12-05T16:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Upington Tornado",
       "away": "Olympics",

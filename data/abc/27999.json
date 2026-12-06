@@ -5,7 +5,7 @@
   "name": "GP Stream A",
   "slug": "gp-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17711&stream_id=27999",
-  "updated": "2026-12-05T22:01:02+02:00",
+  "updated": "2026-12-06T06:00:58+02:00",
   "log": [
     {
       "pos": 1,
@@ -705,46 +705,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Ssu M-17 FC",
-      "away": "La Masia FC",
-      "match_no": 56,
-      "url": "https://inqaku.com/match/view?stream_id=27999&match_no=56&s=l",
-      "date": "2026-12-05T12:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Lesco FC",
-      "away": "JBM FC",
-      "match_no": 55,
-      "url": "https://inqaku.com/match/view?stream_id=27999&match_no=55&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Boipatong Football Club",
-      "away": "University of Johannesburg FC",
-      "match_no": 57,
-      "url": "https://inqaku.com/match/view?stream_id=27999&match_no=57&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Ben 10 FC",
-      "away": "Free Agents Football Club",
-      "match_no": 58,
-      "url": "https://inqaku.com/match/view?stream_id=27999&match_no=58&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Tembisa Hollywood Thunder",
-      "away": "Tshwane South College FC",
-      "match_no": 60,
-      "url": "https://inqaku.com/match/view?stream_id=27999&match_no=60&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Ben 10 FC",
       "away": "Free Agents Football Club",

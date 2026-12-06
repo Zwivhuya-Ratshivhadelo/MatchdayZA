@@ -5,7 +5,7 @@
   "name": "EC Inland Stream",
   "slug": "ec-inland-stream",
   "source": "https://inqaku.com/leagues/view/?season_id=17741&stream_id=28224",
-  "updated": "2026-12-05T22:00:48+02:00",
+  "updated": "2026-12-06T06:00:44+02:00",
   "log": [
     {
       "pos": 1,
@@ -511,46 +511,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Sinenkani FC",
-      "away": "Bush Bucks FC",
-      "match_no": 42,
-      "url": "https://inqaku.com/match/view?stream_id=28224&match_no=42&s=l",
-      "date": "2026-12-05T13:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "SA Spear of the Nation FC",
-      "away": "University of Fort Hare FC",
-      "match_no": 41,
-      "url": "https://inqaku.com/match/view?stream_id=28224&match_no=41&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Amaxesibe FC",
-      "away": "Bizana Pondo City FC",
-      "match_no": 43,
-      "url": "https://inqaku.com/match/view?stream_id=28224&match_no=43&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "FC Ravens",
-      "away": "Matta Milan",
-      "match_no": 44,
-      "url": "https://inqaku.com/match/view?stream_id=28224&match_no=44&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "United FC",
-      "away": "Komani United FC",
-      "match_no": 45,
-      "url": "https://inqaku.com/match/view?stream_id=28224&match_no=45&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Komani United FC",
       "away": "Amaxesibe FC",

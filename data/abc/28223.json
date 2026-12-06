@@ -5,7 +5,7 @@
   "name": "EC Coastal Stream",
   "slug": "ec-coastal-stream",
   "source": "https://inqaku.com/leagues/view/?season_id=17741&stream_id=28223",
-  "updated": "2026-12-05T22:00:43+02:00",
+  "updated": "2026-12-06T06:00:39+02:00",
   "log": [
     {
       "pos": 1,
@@ -521,46 +521,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Makana Rhini United FC",
-      "away": "Prides AFC",
-      "match_no": 41,
-      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=41&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Seven Stars FC",
-      "away": "Gqeberha United FC",
-      "match_no": 42,
-      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=42&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Old Grey",
-      "away": "Camdeboo Football Academy Development",
-      "match_no": 43,
-      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=43&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Gq Cavaliers FC",
-      "away": "Amavarara",
-      "match_no": 44,
-      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=44&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "FC Buffalo City Relatives",
-      "away": "Sundays River Valley Academy",
-      "match_no": 45,
-      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=45&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Gqeberha United FC",
       "away": "Makana Rhini United FC",

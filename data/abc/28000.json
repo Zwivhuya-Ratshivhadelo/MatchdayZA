@@ -5,7 +5,7 @@
   "name": "GP Stream B",
   "slug": "gp-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17711&stream_id=28000",
-  "updated": "2026-12-05T22:01:06+02:00",
+  "updated": "2026-12-06T06:01:02+02:00",
   "log": [
     {
       "pos": 1,
@@ -705,14 +705,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Jomo Cosmos FC",
-      "away": "Doornkop Students",
-      "match_no": 55,
-      "url": "https://inqaku.com/match/view?stream_id=28000&match_no=55&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Orlando Pirates FC",
       "away": "Spartans FC",

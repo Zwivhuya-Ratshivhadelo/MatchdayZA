@@ -5,7 +5,7 @@
   "name": "WC Stream B",
   "slug": "wc-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17738&stream_id=28003",
-  "updated": "2026-12-05T22:02:01+02:00",
+  "updated": "2026-12-06T06:01:56+02:00",
   "log": [
     {
       "pos": 1,
@@ -725,30 +725,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "FC Kayamandi",
-      "away": "Mbekweni Cosmos FC",
-      "match_no": 74,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=74&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Royal Blues FC",
-      "away": "Barcelona FC",
-      "match_no": 78,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=78&s=l",
-      "date": "2026-12-05T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Ammar Soccer Academy",
-      "away": "One Football Club",
-      "match_no": 75,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=75&s=l",
-      "date": "2026-12-05T17:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Maties FC",
       "away": "One Football Club",
