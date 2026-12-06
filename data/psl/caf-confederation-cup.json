@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-06T17:56:10+02:00",
+  "updated": "2026-12-06T19:00:30+02:00",
   "log": [],
   "groups": [
     {
@@ -509,14 +509,14 @@
         {
           "pos": 1,
           "team": "Al Ahly SC",
-          "p": 1,
+          "p": 2,
           "w": 1,
-          "d": 0,
+          "d": 1,
           "l": 0,
           "gf": 4,
           "ga": 0,
           "gd": 4,
-          "pts": 3
+          "pts": 4
         },
         {
           "pos": 2,
@@ -533,14 +533,14 @@
         {
           "pos": 3,
           "team": "ASKO Kara",
-          "p": 1,
+          "p": 2,
           "w": 0,
-          "d": 1,
+          "d": 2,
           "l": 0,
           "gf": 0,
           "ga": 0,
           "gd": 0,
-          "pts": 1
+          "pts": 2
         },
         {
           "pos": 4,
@@ -680,29 +680,17 @@
         {
           "pos": 2,
           "team": "CS Sfaxien",
-          "p": 1,
-          "w": 1,
+          "p": 2,
+          "w": 2,
           "d": 0,
           "l": 0,
-          "gf": 1,
-          "ga": 0,
-          "gd": 1,
-          "pts": 3
+          "gf": 3,
+          "ga": 1,
+          "gd": 2,
+          "pts": 6
         },
         {
           "pos": 3,
-          "team": "AS Real Bamako",
-          "p": 1,
-          "w": 0,
-          "d": 0,
-          "l": 1,
-          "gf": 0,
-          "ga": 1,
-          "gd": -1,
-          "pts": 0
-        },
-        {
-          "pos": 4,
           "team": "Black Bulls Maputo",
           "p": 2,
           "w": 0,
@@ -710,6 +698,18 @@
           "l": 2,
           "gf": 2,
           "ga": 4,
+          "gd": -2,
+          "pts": 0
+        },
+        {
+          "pos": 4,
+          "team": "AS Real Bamako",
+          "p": 2,
+          "w": 0,
+          "d": 0,
+          "l": 2,
+          "gf": 1,
+          "ga": 3,
           "gd": -2,
           "pts": 0
         }
@@ -1549,15 +1549,16 @@
       "home_score": 2,
       "away_score": 3,
       "venue": "Lalgy Arena 1"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "AS Real Bamako",
       "away": "CS Sfaxien",
       "date": "2026-12-06T18:00:00+02:00",
       "match_id": "c4886722",
-      "status": "NS",
+      "status": "LIVE",
+      "home_score": 1,
+      "away_score": 2,
+      "minute": "HT",
       "venue": "Stade 26 Mars"
     },
     {
@@ -1565,9 +1566,14 @@
       "away": "Al Ahly SC",
       "date": "2026-12-06T18:00:00+02:00",
       "match_id": "c4886728",
-      "status": "NS",
+      "status": "LIVE",
+      "home_score": 0,
+      "away_score": 0,
+      "minute": "HT",
       "venue": "Stade de Kégué"
-    },
+    }
+  ],
+  "fixtures": [
     {
       "home": "CR Belouizdad",
       "away": "Red Arrows",

@@ -1,0 +1,390 @@
+{
+  "home": "AS Real Bamako",
+  "away": "CS Sfaxien",
+  "status": "LIVE",
+  "minute": "HT",
+  "home_score": 1,
+  "away_score": 2,
+  "events": [
+    {
+      "minute": "45'",
+      "type": "penalty_goal",
+      "team": "CS Sfaxien",
+      "player": "Ali Maaloul",
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "minute": "16'",
+      "type": "yellow",
+      "team": "AS Real Bamako",
+      "player": "Bourama Diallo"
+    },
+    {
+      "minute": "14'",
+      "type": "goal",
+      "team": "CS Sfaxien",
+      "player": "Bouara Diarra",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "minute": "6'",
+      "type": "goal",
+      "team": "AS Real Bamako",
+      "player": "Souraka Camara",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "56%",
+      "away": "44%"
+    },
+    {
+      "label": "Attacks",
+      "home": "39",
+      "away": "31"
+    },
+    {
+      "label": "Corners",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "6",
+      "away": "12"
+    },
+    {
+      "label": "Offsides",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "11",
+      "away": "9"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "3",
+      "away": "9"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "3",
+      "away": "6"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "1",
+      "away": "4"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "167",
+      "away": "116"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "2",
+      "away": "2"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "197",
+      "away": "159"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "2/4 (50%)",
+      "away": "5/7 (71%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "7",
+      "away": "11"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "6",
+      "away": "12"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "13",
+      "away": "6"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "AS Real Bamako",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Youssouf Koita",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Émile Koné",
+          "pos": "Defender"
+        },
+        {
+          "no": 17,
+          "name": "Labasse Diallo",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Bourama Diallo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 3,
+          "name": "Oumar Maiga",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 23,
+          "name": "Ali Keita",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Fousseyni Tangara",
+          "pos": "Attacker"
+        },
+        {
+          "no": 14,
+          "name": "Moussa Coulibaly",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Boubacar Junior Traoré",
+          "pos": "Attacker"
+        },
+        {
+          "no": 32,
+          "name": "Abdoulaye Sissoko",
+          "pos": "Defender"
+        },
+        {
+          "no": 21,
+          "name": "Souraka Camara",
+          "pos": "Midfielder"
+        }
+      ],
+      "subs": [
+        {
+          "no": 20,
+          "name": "Andre Kamate",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 22,
+          "name": "Sory Ibourahim Diallo",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 15,
+          "name": "Amadou Traoré",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Yoro Diawara",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Mody Diakite",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Abdoulaye Gueye",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Sidy Diarra",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Souleymane Kaba",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Mohamed Coumbassa",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Baye Bah",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "CS Sfaxien",
+      "starting": [
+        {
+          "no": 30,
+          "name": "Aymen Dahmen",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 25,
+          "name": "Hakim Mutebi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 4,
+          "name": "Youssef Habchia",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Kévin Mondeko",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Hamza Mathlouthi",
+          "pos": "Defender"
+        },
+        {
+          "no": 14,
+          "name": "Jacques Mbé",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 32,
+          "name": "Hasamadou Ouédraogo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "Emmanuel Ogbole",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Ali Maaloul",
+          "pos": "Defender"
+        },
+        {
+          "no": 9,
+          "name": "Josna Epifani Loulendo",
+          "pos": "Attacker"
+        },
+        {
+          "no": 27,
+          "name": "Bouara Diarra",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 22,
+          "name": "Abdessalem Hallaoui",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Abdessalem Akid",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Mohamed Amine Ben Ali",
+          "pos": "Defender"
+        },
+        {
+          "no": 17,
+          "name": "Mohamed Salah Mhadhebi",
+          "pos": "Defender"
+        },
+        {
+          "no": 36,
+          "name": "Mohamed Amine Ben Ncir",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 28,
+          "name": "Rayan Chaabane",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 33,
+          "name": "Mohamed Trabelsi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Travis Mutyaba",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Ghaith Sghaier",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Mohamed Kouki",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade 26 Mars"
+}

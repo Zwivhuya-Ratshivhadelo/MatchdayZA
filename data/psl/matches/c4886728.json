@@ -1,0 +1,392 @@
+{
+  "home": "ASKO Kara",
+  "away": "Al Ahly SC",
+  "status": "LIVE",
+  "minute": "HT",
+  "home_score": 0,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "33'",
+      "type": "yellow",
+      "team": "Al Ahly SC",
+      "player": "Karim Fouad"
+    },
+    {
+      "minute": "30'",
+      "type": "yellow",
+      "team": "ASKO Kara",
+      "player": "Koffitsè Georges Adjessi"
+    },
+    {
+      "minute": "20'",
+      "type": "yellow",
+      "team": "Al Ahly SC",
+      "player": "Ali Mahmoud"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "30%",
+      "away": "70%"
+    },
+    {
+      "label": "Attacks",
+      "home": "32",
+      "away": "40"
+    },
+    {
+      "label": "Corners",
+      "home": "0",
+      "away": "3"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "10",
+      "away": "4"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "5",
+      "away": "5"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "7",
+      "away": "1"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "1",
+      "away": "9"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "0",
+      "away": "2"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "101",
+      "away": "307"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "0",
+      "away": "5"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "150",
+      "away": "344"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "5/6 (83%)",
+      "away": "2/5 (40%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "8",
+      "away": "9"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "10",
+      "away": "4"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "5",
+      "away": "10"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "ASKO Kara",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Manane Ouro-Béré",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 13,
+          "name": "Taoufiki Zoulazi",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Abdoul-Halimou Sama",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Klousseh Agbozo",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Koffitsè Georges Adjessi",
+          "pos": "Defender"
+        },
+        {
+          "no": 14,
+          "name": "Abdoul Fatah Ouattara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Faride Tchadenou",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Moucheri Tchakei",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Soulemane Ouro-Gafo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 2,
+          "name": "Marius Akpaho",
+          "pos": "Attacker"
+        },
+        {
+          "no": 32,
+          "name": "Lamine Ouattara",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 16,
+          "name": "Mahadiou Sama",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Zouminhi Kader Alaba Gueo",
+          "pos": "Defender"
+        },
+        {
+          "no": 12,
+          "name": "Yedoubouame Yabouri",
+          "pos": "Defender"
+        },
+        {
+          "no": 27,
+          "name": "Aude Ahovey",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 24,
+          "name": "Bourgeois Bouraima",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Coco Aziadouvo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 28,
+          "name": "Wend-Panga Bambara",
+          "pos": "Attacker"
+        },
+        {
+          "no": 19,
+          "name": "Souleymane Coulibaly",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Amadou Mbinou",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Kodjo Afiadégnigban",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Al Ahly SC",
+      "starting": [
+        {
+          "no": 31,
+          "name": "Mostafa Shobeir Oufa",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 6,
+          "name": "Yasser Ibrahim",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Achraf Dari",
+          "pos": "Defender"
+        },
+        {
+          "no": 30,
+          "name": "Mohamed Hany",
+          "pos": "Defender"
+        },
+        {
+          "no": 28,
+          "name": "Karim Fouad",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Omar El Saaiy",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 13,
+          "name": "Marwan Ateya",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Achraf Bencharki",
+          "pos": "Attacker"
+        },
+        {
+          "no": 21,
+          "name": "Ali Mahmoud",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 39,
+          "name": "Mahmoud Salah",
+          "pos": "Attacker"
+        },
+        {
+          "no": 25,
+          "name": "Ahmed Sayed Zizo",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 1,
+          "name": "Mohamed El Shenawy",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Hady Reyad",
+          "pos": "Defender"
+        },
+        {
+          "no": 36,
+          "name": "Ahmed Kouka",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Akram Tawfik",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 22,
+          "name": "Emam Ashour",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Hussein El Shahat",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Omar Moawad",
+          "pos": "Attacker"
+        },
+        {
+          "no": 27,
+          "name": "Aqtay Abdallah",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Monsef Bakrar",
+          "pos": "Attacker"
+        },
+        {
+          "no": 19,
+          "name": "Mohamed Magdy Afsha",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Amr El Gazar",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Tawfik Mohamed",
+          "pos": "Defender"
+        },
+        {
+          "no": 20,
+          "name": "Youssef Belammari",
+          "pos": "Defender"
+        },
+        {
+          "no": "",
+          "name": "Samy Komsan",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade de Kégué"
+}

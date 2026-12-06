@@ -1,0 +1,470 @@
+{
+  "home": "Colombe",
+  "away": "Simba SC",
+  "status": "LIVE",
+  "minute": "HT",
+  "home_score": 0,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "36'",
+      "type": "yellow",
+      "team": "Colombe",
+      "player": "Aloys Meyomesse Etoungou"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "41%",
+      "away": "59%"
+    },
+    {
+      "label": "Attacks",
+      "home": "40",
+      "away": "50"
+    },
+    {
+      "label": "Corners",
+      "home": "3",
+      "away": "2"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "4",
+      "away": "12"
+    },
+    {
+      "label": "Offsides",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "15",
+      "away": "18"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "3",
+      "away": "5"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Expected Goals",
+      "home": "0.46",
+      "away": "0.26"
+    },
+    {
+      "label": "Total Shots",
+      "home": "6",
+      "away": "3"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "79",
+      "away": "136"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "3",
+      "away": "1"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Expected Goals On Target",
+      "home": "0.09",
+      "away": "0.31"
+    },
+    {
+      "label": "Shots Inside The Box",
+      "home": "3",
+      "away": "2"
+    },
+    {
+      "label": "Total Passes",
+      "home": "132",
+      "away": "199"
+    },
+    {
+      "label": "Shots Outside The Box",
+      "home": "3",
+      "away": "1"
+    },
+    {
+      "label": "Big Chances Missed",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Expected Assists",
+      "home": "0.21",
+      "away": "0.1"
+    },
+    {
+      "label": "Crosses Completed",
+      "home": "3/10 (30%)",
+      "away": "1/3 (33%)"
+    },
+    {
+      "label": "Passes Own Half",
+      "home": "60",
+      "away": "111"
+    },
+    {
+      "label": "Passes Opposition Half",
+      "home": "82",
+      "away": "91"
+    },
+    {
+      "label": "Long Passes Completed",
+      "home": "12/32 (38%)",
+      "away": "6/36 (17%)"
+    },
+    {
+      "label": "Key Passes",
+      "home": "5",
+      "away": "2"
+    },
+    {
+      "label": "Passes Into Final Third",
+      "home": "19",
+      "away": "18"
+    },
+    {
+      "label": "Backward Passes",
+      "home": "15",
+      "away": "28"
+    },
+    {
+      "label": "Interceptions",
+      "home": "9",
+      "away": "3"
+    },
+    {
+      "label": "Expected Goals Conceded",
+      "home": "0.26",
+      "away": "0.46"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "1/6 (17%)",
+      "away": "6/9 (67%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "4",
+      "away": "9"
+    },
+    {
+      "label": "Duels Won",
+      "home": "24",
+      "away": "30"
+    },
+    {
+      "label": "Aerial Duels Won",
+      "home": "10/16 (62%)",
+      "away": "6/16 (38%)"
+    },
+    {
+      "label": "Ground Duels Won",
+      "home": "14/38 (37%)",
+      "away": "24/38 (63%)"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "4",
+      "away": "12"
+    },
+    {
+      "label": "Successful Dribbles",
+      "home": "4/9 (44%)",
+      "away": "3/6 (50%)"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "5",
+      "away": "3"
+    },
+    {
+      "label": "Final Third Possession Won",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Possession Lost",
+      "home": "82",
+      "away": "88"
+    },
+    {
+      "label": "Fouls",
+      "home": "12",
+      "away": "4"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Colombe",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Edouard Sombang",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 33,
+          "name": "Michel Junior Mbeleck",
+          "pos": "Defender"
+        },
+        {
+          "no": 28,
+          "name": "Robert Atsiga",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Y. Aloukou",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Doyen Bello Zabo",
+          "pos": "Defender"
+        },
+        {
+          "no": 17,
+          "name": "Jean Hughes Enyango",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 19,
+          "name": "Arthur Yene",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 5,
+          "name": "Marc Essono",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Aloys Meyomesse Etoungou",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 29,
+          "name": "Z. Ndzana",
+          "pos": "Attacker"
+        },
+        {
+          "no": 35,
+          "name": "Steve Lima Bayebahe",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 24,
+          "name": "Asaël Nadjibé Adjim",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Casimis Fokou",
+          "pos": "Defender"
+        },
+        {
+          "no": 18,
+          "name": "Randy Ntuwe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 15,
+          "name": "Marius Essapa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Dieudonné Alex Essono",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Ngoumbe Abou Houbed",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Jude Enow Enow",
+          "pos": "Attacker"
+        },
+        {
+          "no": 22,
+          "name": "Akoh Anjeh",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Adam Musah",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Richard Towa",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Simba SC",
+      "starting": [
+        {
+          "no": 39,
+          "name": "Mahamadou Tanja",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 8,
+          "name": "Ibraheem Jabaar",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Olivier Touré",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Rushine De Reuck",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "David Kameta",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Nickson Kibabage",
+          "pos": "Defender"
+        },
+        {
+          "no": 21,
+          "name": "Yusuph Kagoma",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 20,
+          "name": "Anicet Oura",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Keletso Makgalwa",
+          "pos": "Attacker"
+        },
+        {
+          "no": 34,
+          "name": "Elie Mpanzu",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Libasse Guèye",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 28,
+          "name": "Hussein Abel Thomas",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 4,
+          "name": "Vedastus Masinde",
+          "pos": "Defender"
+        },
+        {
+          "no": "",
+          "name": "Hussein Ally Mbegu",
+          "pos": "Defender"
+        },
+        {
+          "no": 12,
+          "name": "Shomari Kapombe",
+          "pos": "Defender"
+        },
+        {
+          "no": 37,
+          "name": "Hussein Semfuko",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "Morice Abraham",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Clatous Chama",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 19,
+          "name": "Bakari Msimu",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Ibrahim Doumbia",
+          "pos": "Attacker"
+        },
+        {
+          "no": 5,
+          "name": "Anthony Richard Mligo",
+          "pos": "Defender"
+        },
+        {
+          "no": -1,
+          "name": "Steve Robert Barker",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade Omnisport Ahmadou Ahidjo"
+}

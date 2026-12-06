@@ -1,0 +1,470 @@
+{
+  "home": "Wiliete SC",
+  "away": "Petro Luanda",
+  "status": "LIVE",
+  "minute": "HT",
+  "home_score": 0,
+  "away_score": 1,
+  "events": [
+    {
+      "minute": "14'",
+      "type": "goal",
+      "team": "Petro Luanda",
+      "player": "Tiago Azulão",
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "minute": "9'",
+      "type": "yellow",
+      "team": "Petro Luanda",
+      "player": "Eddie Afonso"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "30%",
+      "away": "70%"
+    },
+    {
+      "label": "Attacks",
+      "home": "56",
+      "away": "72"
+    },
+    {
+      "label": "Corners",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "7",
+      "away": "7"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "20",
+      "away": "5"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "8",
+      "away": "1"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Expected Goals",
+      "home": "0.1",
+      "away": "0.62"
+    },
+    {
+      "label": "Total Shots",
+      "home": "2",
+      "away": "8"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "0",
+      "away": "3"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "96",
+      "away": "286"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "2",
+      "away": "3"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "0",
+      "away": "2"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Expected Goals On Target",
+      "home": "0",
+      "away": "0.64"
+    },
+    {
+      "label": "Shots Inside The Box",
+      "home": "1",
+      "away": "5"
+    },
+    {
+      "label": "Total Passes",
+      "home": "139",
+      "away": "328"
+    },
+    {
+      "label": "Shots Outside The Box",
+      "home": "1",
+      "away": "3"
+    },
+    {
+      "label": "Big Chances Missed",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Expected Assists",
+      "home": "0.04",
+      "away": "0.34"
+    },
+    {
+      "label": "Crosses Completed",
+      "home": "1/2 (50%)",
+      "away": "1/6 (17%)"
+    },
+    {
+      "label": "Passes Own Half",
+      "home": "81",
+      "away": "160"
+    },
+    {
+      "label": "Passes Opposition Half",
+      "home": "60",
+      "away": "174"
+    },
+    {
+      "label": "Long Passes Completed",
+      "home": "9/27 (33%)",
+      "away": "20/37 (54%)"
+    },
+    {
+      "label": "Key Passes",
+      "home": "2",
+      "away": "5"
+    },
+    {
+      "label": "Passes Into Final Third",
+      "home": "9",
+      "away": "52"
+    },
+    {
+      "label": "Backward Passes",
+      "home": "25",
+      "away": "44"
+    },
+    {
+      "label": "Interceptions",
+      "home": "8",
+      "away": "10"
+    },
+    {
+      "label": "Expected Goals Conceded",
+      "home": "0.62",
+      "away": "0.1"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "3/5 (60%)",
+      "away": "3/5 (60%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "10",
+      "away": "13"
+    },
+    {
+      "label": "Duels Won",
+      "home": "26",
+      "away": "31"
+    },
+    {
+      "label": "Aerial Duels Won",
+      "home": "12/27 (44%)",
+      "away": "15/27 (56%)"
+    },
+    {
+      "label": "Ground Duels Won",
+      "home": "14/30 (47%)",
+      "away": "16/30 (53%)"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "7",
+      "away": "7"
+    },
+    {
+      "label": "Successful Dribbles",
+      "home": "2/3 (67%)",
+      "away": "4/8 (50%)"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "1",
+      "away": "4"
+    },
+    {
+      "label": "Possession Lost",
+      "home": "70",
+      "away": "61"
+    },
+    {
+      "label": "Fouls",
+      "home": "7",
+      "away": "7"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Wiliete SC",
+      "starting": [
+        {
+          "no": 31,
+          "name": "Élber Binha",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 17,
+          "name": "Giovani Chipopolo",
+          "pos": "Defender"
+        },
+        {
+          "no": 27,
+          "name": "Júnior Goiano",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Wiwí",
+          "pos": "Defender"
+        },
+        {
+          "no": 26,
+          "name": "Nelo",
+          "pos": "Defender"
+        },
+        {
+          "no": 30,
+          "name": "Boucar Sidibé",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Mule Chitongo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Buba Jammeh",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Mindinho",
+          "pos": "Defender"
+        },
+        {
+          "no": 28,
+          "name": "Bito",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "João Julinho",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 1,
+          "name": "Nayan",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 15,
+          "name": "Carlos Balsa",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Janderson",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 32,
+          "name": "Célio",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Karanga",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 35,
+          "name": "Valter Monteiro",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Gilberto",
+          "pos": "Attacker"
+        },
+        {
+          "no": 34,
+          "name": "César Cangué",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Mabululu",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Roberto Luiz Bianchi Pelliser",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Petro Luanda",
+      "starting": [
+        {
+          "no": 22,
+          "name": "Neblú",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 25,
+          "name": "Eddie Afonso",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Kinito",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Léo Bolgado",
+          "pos": "Defender"
+        },
+        {
+          "no": 27,
+          "name": "Antonio Hossi",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Jonathan Rubio Toro",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 20,
+          "name": "Jorge Pereira",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Pedro Aparício",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 33,
+          "name": "Ilídio",
+          "pos": "Attacker"
+        },
+        {
+          "no": 23,
+          "name": "Tiago Reis",
+          "pos": "Attacker"
+        },
+        {
+          "no": 26,
+          "name": "Tiago Azulão",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 30,
+          "name": "Agostinho Calunga",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 4,
+          "name": "Ruben Aderito",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Mário Balbúrdia",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 34,
+          "name": "Jairo Muanha",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Deybi Flores",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Vanilson",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Hélder Costa",
+          "pos": "Attacker"
+        },
+        {
+          "no": 13,
+          "name": "Berna",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Lucas João",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Alexandre Santos",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Estádio 11 de Novembro"
+}
