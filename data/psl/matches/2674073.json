@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Richards Bay",
-  "updated": "2026-12-06T16:51:48+02:00",
+  "updated": "2026-12-06T16:54:06+02:00",
   "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "53'",
+  "minute": "64'",
   "events": [
+    {
+      "minute": "64'",
+      "type": "sub",
+      "team": "TS Galaxy",
+      "player_in": "MacBeth Mahlangu",
+      "player_out": "Patrick Fisher"
+    },
     {
       "minute": "45'",
       "type": "second_half"
@@ -53,12 +60,12 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "13",
+      "home": "14",
       "away": "3"
     },
     {
       "label": "Shots on target",
-      "home": "2",
+      "home": "3",
       "away": "0"
     },
     {
@@ -74,7 +81,7 @@
     {
       "label": "Fouls",
       "home": "13",
-      "away": "7"
+      "away": "8"
     },
     {
       "label": "Yellow Cards",
