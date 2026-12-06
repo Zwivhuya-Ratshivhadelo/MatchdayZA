@@ -3,12 +3,32 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Richards Bay",
-  "updated": "2026-12-06T17:15:00+02:00",
+  "updated": "2026-12-06T17:17:16+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "82'",
+  "minute": "88'",
   "events": [
+    {
+      "minute": "88'",
+      "type": "yellow",
+      "player": "Nhlakanipho Ngcobo",
+      "team": "Richards Bay"
+    },
+    {
+      "minute": "87'",
+      "type": "sub",
+      "team": "Richards Bay",
+      "player_in": "Wandile Ngema",
+      "player_out": "Thulani Gumede"
+    },
+    {
+      "minute": "87'",
+      "type": "sub",
+      "team": "Richards Bay",
+      "player_in": "Lundi Mahala",
+      "player_out": "Nqaba Xulu"
+    },
     {
       "minute": "82'",
       "type": "sub",
@@ -131,13 +151,13 @@
     },
     {
       "label": "Fouls",
-      "home": "17",
+      "home": "18",
       "away": "9"
     },
     {
       "label": "Yellow Cards",
       "home": "2",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Red Cards",

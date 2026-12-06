@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-06T17:15:00+02:00",
+  "updated": "2026-12-06T17:17:16+02:00",
   "log": [
     {
       "pos": 1,
@@ -1216,11 +1216,11 @@
       "venue": "Mbombela Stadium, Nelspruit",
       "match_id": "2674073",
       "url": "https://www.psl.co.za/matchcentre/detail/2674073-ts-galaxy-vs-richards-bay",
-      "latest": "82' Sub, TS Galaxy: Sedwyn George on for Junior Zindoga",
+      "latest": "88' Yellow card, Nhlakanipho Ngcobo (Richards Bay)",
       "home_score": 1,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "82'"
+      "minute": "88'"
     }
   ],
   "fixtures": [
