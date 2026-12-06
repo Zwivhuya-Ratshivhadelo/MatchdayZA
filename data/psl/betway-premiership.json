@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-06T23:00:23+02:00",
+  "updated": "2026-12-07T00:00:24+02:00",
   "log": [
     {
       "pos": 1,
@@ -1224,15 +1224,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Siwelele",
-      "away": "Durban City",
-      "date": "2026-12-06T15:30:00+02:00",
-      "venue": "Dr Molemela Stadium, Bloemfontein",
-      "status": "NS",
-      "match_id": "2674072",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674072"
-    },
     {
       "home": "Orlando Pirates",
       "away": "Stellenbosch FC",
