@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-06T14:00:25+02:00",
+  "updated": "2026-12-06T14:20:09+02:00",
   "log": [
     {
       "pos": 1,
@@ -1216,14 +1216,18 @@
       "away": "Durban City",
       "date": "2026-12-06T15:30:00+02:00",
       "venue": "Dr Molemela Stadium, Bloemfontein",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "2674072",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674072"
     },
     {
       "home": "TS Galaxy",
       "away": "Richards Bay",
       "date": "2026-12-06T15:30:00+02:00",
       "venue": "Mbombela Stadium, Nelspruit",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "2674073",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674073"
     },
     {
       "home": "Orlando Pirates",
