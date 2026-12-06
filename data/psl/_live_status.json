@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-06T17:23:56+02:00",
-  "links_found": 7,
+  "time": "2026-12-06T17:26:13+02:00",
+  "links_found": 6,
   "games": [
     {
       "game": "Siwelele v Durban City",
@@ -11,9 +11,7 @@
     },
     {
       "game": "TS Galaxy v Richards Bay",
-      "kickoff": "2026-12-06T15:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674073-ts-galaxy-vs-richards-bay",
-      "page": "LIVE 1-1, line-ups 2"
+      "kickoff": "2026-12-06T15:30:00+02:00"
     }
   ]
 }

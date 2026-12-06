@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-06T17:24:03+02:00",
+  "updated": "2026-12-06T17:26:18+02:00",
   "log": [
     {
       "pos": 1,
@@ -1216,10 +1216,10 @@
       "venue": "Mbombela Stadium, Nelspruit",
       "match_id": "2674073",
       "url": "https://www.psl.co.za/matchcentre/detail/2674073-ts-galaxy-vs-richards-bay",
-      "latest": "88' Sub, Richards Bay: Sphamandla Makhalala on for Sbani Mntungwa",
+      "latest": "90+6' Full time",
       "home_score": 1,
       "away_score": 1,
-      "status": "LIVE",
+      "status": "FT",
       "minute": "90+5'"
     }
   ],
