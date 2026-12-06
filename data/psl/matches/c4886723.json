@@ -1,0 +1,416 @@
+{
+  "home": "Black Bulls Maputo",
+  "away": "USM Alger",
+  "status": "FT",
+  "minute": null,
+  "home_score": 2,
+  "away_score": 3,
+  "events": [
+    {
+      "minute": "68'",
+      "type": "goal",
+      "team": "USM Alger",
+      "player": "Ahmed Khaldi",
+      "score": [
+        2,
+        3
+      ]
+    },
+    {
+      "minute": "62'",
+      "type": "yellow",
+      "team": "USM Alger",
+      "player": "S. Bouziani"
+    },
+    {
+      "minute": "45'",
+      "type": "goal",
+      "team": "USM Alger",
+      "player": "Farid Boulaya",
+      "score": [
+        2,
+        2
+      ]
+    },
+    {
+      "minute": "39'",
+      "type": "goal",
+      "team": "USM Alger",
+      "player": "Ahmed Khaldi",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "minute": "34'",
+      "type": "yellow",
+      "team": "USM Alger",
+      "player": "Mohamed El Amine Ramdaoui"
+    },
+    {
+      "minute": "31'",
+      "type": "goal",
+      "team": "Black Bulls Maputo",
+      "player": "Khadre Guèye",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "minute": "8'",
+      "type": "goal",
+      "team": "Black Bulls Maputo",
+      "player": "Wisdom Mpinganjira",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "59%",
+      "away": "41%"
+    },
+    {
+      "label": "Attacks",
+      "home": "123",
+      "away": "101"
+    },
+    {
+      "label": "Corners",
+      "home": "5",
+      "away": "3"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "19",
+      "away": "13"
+    },
+    {
+      "label": "Offsides",
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "21",
+      "away": "13"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "5",
+      "away": "16"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "2"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "24",
+      "away": "9"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "4",
+      "away": "5"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "363",
+      "away": "229"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "15",
+      "away": "4"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "5",
+      "away": "0"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "454",
+      "away": "330"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "2",
+      "away": "2"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "8/9 (89%)",
+      "away": "15/18 (83%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "12",
+      "away": "39"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "19",
+      "away": "13"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "13",
+      "away": "19"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Black Bulls Maputo",
+      "starting": [
+        {
+          "no": 16,
+          "name": "José Paulino Guirrugo",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Danilo Muzé",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Martinho",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Celton",
+          "pos": "Defender"
+        },
+        {
+          "no": 34,
+          "name": "Guebuza",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Rume",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Wisdom Mpinganjira",
+          "pos": "Attacker"
+        },
+        {
+          "no": 21,
+          "name": "Khadre Guèye",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 30,
+          "name": "Candinho",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Cremildo Anuário",
+          "pos": "Defender"
+        },
+        {
+          "no": 31,
+          "name": "Bright Babatunde",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 26,
+          "name": "Mouctar Ndiaye",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Stephen Seameh",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 40,
+          "name": "Alírio Júnior",
+          "pos": "Attacker"
+        },
+        {
+          "no": 38,
+          "name": "Mangal",
+          "pos": "Attacker"
+        },
+        {
+          "no": 32,
+          "name": "Dénio Munhave",
+          "pos": "Attacker"
+        },
+        {
+          "no": 1,
+          "name": "Teixeira",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 25,
+          "name": "Armando Mandevo",
+          "pos": "Defender"
+        },
+        {
+          "no": 37,
+          "name": "Fanuel Lucrécia Macuàcua",
+          "pos": "Defender"
+        },
+        {
+          "no": 18,
+          "name": "Mouhamed Mané",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Nélson Santos",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "USM Alger",
+      "starting": [
+        {
+          "no": 16,
+          "name": "Mohamed Hadid",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 12,
+          "name": "Haithem Loucif",
+          "pos": "Defender"
+        },
+        {
+          "no": 28,
+          "name": "Achref Abada",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Che Malone Junior",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Saâdi Radouani",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Abdelraouf Benguit",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Dhirar Bensaadallah",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "Farid Boulaya",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Aimé Tendeng",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Ahmed Khaldi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 15,
+          "name": "Mohamed El Amine Ramdaoui",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 20,
+          "name": "Rayane Abdelmadjid Mahrouz",
+          "pos": "Defender"
+        },
+        {
+          "no": 14,
+          "name": "S. Bouziani",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Zakaria Draoui",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 24,
+          "name": "Mohamed Bouderbala",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Dramane Kamagaté",
+          "pos": "Attacker"
+        },
+        {
+          "no": 1,
+          "name": "Abdelmoumen Sifour",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 23,
+          "name": "Ilyes Chetti",
+          "pos": "Defender"
+        },
+        {
+          "no": 11,
+          "name": "Glody Likonza",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Ghiles Guenaoui",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Lamine N'Diaye",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Lalgy Arena 1"
+}

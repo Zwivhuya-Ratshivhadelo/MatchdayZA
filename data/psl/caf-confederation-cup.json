@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-06T14:00:31+02:00",
+  "updated": "2026-12-06T17:56:10+02:00",
   "log": [],
   "groups": [
     {
@@ -667,19 +667,19 @@
       "log": [
         {
           "pos": 1,
-          "team": "CS Sfaxien",
-          "p": 1,
-          "w": 1,
+          "team": "USM Alger",
+          "p": 2,
+          "w": 2,
           "d": 0,
           "l": 0,
-          "gf": 1,
-          "ga": 0,
-          "gd": 1,
-          "pts": 3
+          "gf": 4,
+          "ga": 2,
+          "gd": 2,
+          "pts": 6
         },
         {
           "pos": 2,
-          "team": "USM Alger",
+          "team": "CS Sfaxien",
           "p": 1,
           "w": 1,
           "d": 0,
@@ -704,13 +704,13 @@
         {
           "pos": 4,
           "team": "Black Bulls Maputo",
-          "p": 1,
+          "p": 2,
           "w": 0,
           "d": 0,
-          "l": 1,
-          "gf": 0,
-          "ga": 1,
-          "gd": -1,
+          "l": 2,
+          "gf": 2,
+          "ga": 4,
+          "gd": -2,
           "pts": 0
         }
       ]
@@ -1414,8 +1414,7 @@
       "match_id": "c4886732",
       "status": "FT",
       "home_score": 1,
-      "away_score": 2,
-      "venue": "Amaan Stadium"
+      "away_score": 2
     },
     {
       "home": "CR Belouizdad",
@@ -1434,8 +1433,7 @@
       "status": "FT",
       "home_score": 3,
       "away_score": 1,
-      "sa": true,
-      "venue": "Stade Prince Moulay Abdallah"
+      "sa": true
     },
     {
       "home": "Raja Casablanca",
@@ -1444,8 +1442,7 @@
       "match_id": "c4886734",
       "status": "FT",
       "home_score": 0,
-      "away_score": 0,
-      "venue": "Stade Mohamed V (Casablanca)"
+      "away_score": 0
     },
     {
       "home": "AS Maniema Union",
@@ -1454,8 +1451,7 @@
       "match_id": "c4886731",
       "status": "FT",
       "home_score": 2,
-      "away_score": 0,
-      "venue": "Stade des Martyrs de la Pentecôte"
+      "away_score": 0
     },
     {
       "home": "CS Sfaxien",
@@ -1464,8 +1460,7 @@
       "match_id": "c4886729",
       "status": "FT",
       "home_score": 1,
-      "away_score": 0,
-      "venue": "Stade Taïeb Mhiri (Sfax)"
+      "away_score": 0
     },
     {
       "home": "Al Ahly SC",
@@ -1474,8 +1469,7 @@
       "match_id": "c4886735",
       "status": "FT",
       "home_score": 4,
-      "away_score": 0,
-      "venue": "Cairo International Stadium"
+      "away_score": 0
     },
     {
       "home": "USM Alger",
@@ -1484,8 +1478,7 @@
       "match_id": "c4886730",
       "status": "FT",
       "home_score": 1,
-      "away_score": 0,
-      "venue": "Stade du 5 Juillet 1962"
+      "away_score": 0
     },
     {
       "home": "CR Belouizdad",
@@ -1546,17 +1539,19 @@
       "home_score": 2,
       "away_score": 0,
       "venue": "11 June Stadium"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "Black Bulls Maputo",
       "away": "USM Alger",
       "date": "2026-12-06T15:00:00+02:00",
       "match_id": "c4886723",
-      "status": "NS",
+      "status": "FT",
+      "home_score": 2,
+      "away_score": 3,
       "venue": "Lalgy Arena 1"
-    },
+    }
+  ],
+  "fixtures": [
     {
       "home": "AS Real Bamako",
       "away": "CS Sfaxien",

@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-06T17:55:39+02:00",
+  "updated": "2026-12-06T17:55:59+02:00",
   "log": [
     {
       "pos": 1,
@@ -118,6 +118,16 @@
     },
     {
       "pos": 12,
+      "team": "TS Galaxy",
+      "club": "TS_Galaxy",
+      "p": 11,
+      "w": 1,
+      "d": 5,
+      "l": 5,
+      "pts": 8
+    },
+    {
+      "pos": 13,
       "team": "Marumo Gallants",
       "club": "Marumo_Gallants",
       "p": 11,
@@ -127,7 +137,7 @@
       "pts": 8
     },
     {
-      "pos": 13,
+      "pos": 14,
       "team": "Polokwane City",
       "club": "Polokwane_City",
       "p": 11,
@@ -135,16 +145,6 @@
       "d": 5,
       "l": 5,
       "pts": 8
-    },
-    {
-      "pos": 14,
-      "team": "TS Galaxy",
-      "club": "TS_Galaxy",
-      "p": 10,
-      "w": 1,
-      "d": 4,
-      "l": 5,
-      "pts": 7
     },
     {
       "pos": 15,
@@ -160,11 +160,11 @@
       "pos": 16,
       "team": "Richards Bay",
       "club": "Richards_Bay",
-      "p": 10,
+      "p": 11,
       "w": 1,
-      "d": 3,
+      "d": 4,
       "l": 6,
-      "pts": 6
+      "pts": 7
     }
   ],
   "results": [
@@ -1212,7 +1212,7 @@
     {
       "home": "TS Galaxy",
       "away": "Richards Bay",
-      "date": "2026-12-06T15:30:00+02:00",
+      "date": "2026-12-06",
       "venue": "Mbombela Stadium, Nelspruit",
       "match_id": "2674073",
       "url": "https://www.psl.co.za/matchcentre/detail/2674073-ts-galaxy-vs-richards-bay",
