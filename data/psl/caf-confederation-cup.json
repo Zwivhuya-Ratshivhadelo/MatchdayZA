@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-06T19:00:30+02:00",
+  "updated": "2026-12-06T20:00:35+02:00",
   "log": [],
   "groups": [
     {
@@ -510,13 +510,13 @@
           "pos": 1,
           "team": "Al Ahly SC",
           "p": 2,
-          "w": 1,
-          "d": 1,
+          "w": 2,
+          "d": 0,
           "l": 0,
-          "gf": 4,
+          "gf": 6,
           "ga": 0,
-          "gd": 4,
-          "pts": 4
+          "gd": 6,
+          "pts": 6
         },
         {
           "pos": 2,
@@ -532,18 +532,6 @@
         },
         {
           "pos": 3,
-          "team": "ASKO Kara",
-          "p": 2,
-          "w": 0,
-          "d": 2,
-          "l": 0,
-          "gf": 0,
-          "ga": 0,
-          "gd": 0,
-          "pts": 2
-        },
-        {
-          "pos": 4,
           "team": "Raja Casablanca",
           "p": 2,
           "w": 0,
@@ -552,6 +540,18 @@
           "gf": 1,
           "ga": 2,
           "gd": -1,
+          "pts": 1
+        },
+        {
+          "pos": 4,
+          "team": "ASKO Kara",
+          "p": 2,
+          "w": 0,
+          "d": 1,
+          "l": 1,
+          "gf": 0,
+          "ga": 2,
+          "gd": -2,
           "pts": 1
         }
       ]
@@ -667,6 +667,18 @@
       "log": [
         {
           "pos": 1,
+          "team": "CS Sfaxien",
+          "p": 2,
+          "w": 2,
+          "d": 0,
+          "l": 0,
+          "gf": 5,
+          "ga": 1,
+          "gd": 4,
+          "pts": 6
+        },
+        {
+          "pos": 2,
           "team": "USM Alger",
           "p": 2,
           "w": 2,
@@ -674,18 +686,6 @@
           "l": 0,
           "gf": 4,
           "ga": 2,
-          "gd": 2,
-          "pts": 6
-        },
-        {
-          "pos": 2,
-          "team": "CS Sfaxien",
-          "p": 2,
-          "w": 2,
-          "d": 0,
-          "l": 0,
-          "gf": 3,
-          "ga": 1,
           "gd": 2,
           "pts": 6
         },
@@ -709,8 +709,8 @@
           "d": 0,
           "l": 2,
           "gf": 1,
-          "ga": 3,
-          "gd": -2,
+          "ga": 5,
+          "gd": -4,
           "pts": 0
         }
       ]
@@ -1555,10 +1555,9 @@
       "away": "CS Sfaxien",
       "date": "2026-12-06T18:00:00+02:00",
       "match_id": "c4886722",
-      "status": "LIVE",
+      "status": "FT",
       "home_score": 1,
-      "away_score": 2,
-      "minute": "HT",
+      "away_score": 4,
       "venue": "Stade 26 Mars"
     },
     {
@@ -1566,10 +1565,9 @@
       "away": "Al Ahly SC",
       "date": "2026-12-06T18:00:00+02:00",
       "match_id": "c4886728",
-      "status": "LIVE",
+      "status": "FT",
       "home_score": 0,
-      "away_score": 0,
-      "minute": "HT",
+      "away_score": 2,
       "venue": "Stade de Kégué"
     }
   ],
@@ -1646,6 +1644,63 @@
       "match_id": "c4886715",
       "status": "NS",
       "venue": "Stade du 5 Juillet 1962"
+    },
+    {
+      "home": "Black Bulls Maputo",
+      "away": "AS Real Bamako",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886708",
+      "status": "NS"
+    },
+    {
+      "home": "CS Sfaxien",
+      "away": "USM Alger",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886709",
+      "status": "NS"
+    },
+    {
+      "home": "Singida Black Stars SC",
+      "away": "Red Arrows",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886710",
+      "status": "NS"
+    },
+    {
+      "home": "Azam FC",
+      "away": "AS FAR Rabat",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886711",
+      "status": "NS"
+    },
+    {
+      "home": "Al Ahli Tripoli",
+      "away": "Durban City",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886712",
+      "status": "NS",
+      "sa": true
+    },
+    {
+      "home": "Raja Casablanca",
+      "away": "Al Ahly SC",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886713",
+      "status": "NS"
+    },
+    {
+      "home": "ASKO Kara",
+      "away": "Primeiro de Agosto",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886714",
+      "status": "NS"
+    },
+    {
+      "home": "AS Maniema Union",
+      "away": "CR Belouizdad",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4904315",
+      "status": "NS"
     }
   ]
 }
