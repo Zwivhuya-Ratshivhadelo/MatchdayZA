@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-06T15:21:26+02:00",
+  "updated": "2026-12-06T15:31:46+02:00",
   "log": [
     {
       "pos": 1,
@@ -1208,6 +1208,19 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE"
+    },
+    {
+      "home": "TS Galaxy",
+      "away": "Richards Bay",
+      "date": "2026-12-06T15:30:00+02:00",
+      "venue": "Mbombela Stadium, Nelspruit",
+      "match_id": "2674073",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674073-ts-galaxy-vs-richards-bay",
+      "latest": "0' Kick-off",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "0'"
     }
   ],
   "fixtures": [
@@ -1219,15 +1232,6 @@
       "status": "NS",
       "match_id": "2674072",
       "url": "https://www.psl.co.za/matchcentre/detail/2674072"
-    },
-    {
-      "home": "TS Galaxy",
-      "away": "Richards Bay",
-      "date": "2026-12-06T15:30:00+02:00",
-      "venue": "Mbombela Stadium, Nelspruit",
-      "status": "NS",
-      "match_id": "2674073",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674073"
     },
     {
       "home": "Orlando Pirates",
