@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-06T17:19:32+02:00",
+  "updated": "2026-12-06T17:21:46+02:00",
   "log": [
     {
       "pos": 1,
@@ -1220,7 +1220,7 @@
       "home_score": 1,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "88'"
+      "minute": "90+2'"
     }
   ],
   "fixtures": [
