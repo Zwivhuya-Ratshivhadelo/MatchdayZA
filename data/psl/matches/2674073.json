@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Richards Bay",
-  "updated": "2026-12-06T15:47:13+02:00",
+  "updated": "2026-12-06T15:49:31+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "12'",
+  "minute": "18'",
   "events": [
     {
       "minute": "0'",
@@ -17,7 +17,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "3",
+      "home": "4",
       "away": "0"
     },
     {
@@ -188,6 +188,11 @@
           "pos": "Defender"
         },
         {
+          "no": "30",
+          "name": "Sanele Barns",
+          "pos": "Midfielder"
+        },
+        {
           "no": "20",
           "name": "M Mthembu",
           "pos": "Midfielder"
@@ -201,11 +206,6 @@
           "no": "8",
           "name": "L Zikhali",
           "pos": "Midfielder"
-        },
-        {
-          "no": "30",
-          "name": "Sanele Barns",
-          "pos": "Striker"
         },
         {
           "no": "17",
