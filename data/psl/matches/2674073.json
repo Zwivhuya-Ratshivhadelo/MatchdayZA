@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Richards Bay",
-  "updated": "2026-12-06T17:05:48+02:00",
+  "updated": "2026-12-06T17:08:14+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "76'",
+  "minute": "78'",
   "events": [
     {
       "minute": "76'",
@@ -15,6 +15,13 @@
       "team": "TS Galaxy",
       "player_in": "Thulani Zandamela",
       "player_out": "Tshepo Kakora"
+    },
+    {
+      "minute": "76'",
+      "type": "sub",
+      "team": "TS Galaxy",
+      "player_in": "Ntandoyenkosi Nkosi",
+      "player_out": "Seluleko Mahlambi"
     },
     {
       "minute": "70'",
@@ -98,7 +105,7 @@
     {
       "label": "Shots",
       "home": "18",
-      "away": "5"
+      "away": "6"
     },
     {
       "label": "Shots on target",
@@ -117,7 +124,7 @@
     },
     {
       "label": "Fouls",
-      "home": "16",
+      "home": "17",
       "away": "8"
     },
     {
