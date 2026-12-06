@@ -3,14 +3,14 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Richards Bay",
-  "updated": "2026-12-06T17:00:59+02:00",
+  "updated": "2026-12-06T17:03:28+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
   "minute": "72'",
   "events": [
     {
-      "minute": "72'",
+      "minute": "70'",
       "type": "sub",
       "team": "Richards Bay",
       "player_in": "Siyabonga Nzama",
