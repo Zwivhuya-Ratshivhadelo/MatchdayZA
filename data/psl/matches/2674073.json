@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Richards Bay",
-  "updated": "2026-12-06T17:17:16+02:00",
+  "updated": "2026-12-06T17:19:32+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
   "minute": "88'",
   "events": [
+    {
+      "minute": "88'",
+      "type": "sub",
+      "team": "Richards Bay",
+      "player_in": "Sphamandla Makhalala",
+      "player_out": "Sbani Mntungwa"
+    },
     {
       "minute": "88'",
       "type": "yellow",
