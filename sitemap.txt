@@ -58,6 +58,7 @@ https://www.matchdayza.co.za/match/al-ahly-sc-vs-raja-casablanca-2026-12-20/
 https://www.matchdayza.co.za/match/al-ghazal-vs-singida-black-stars-sc-2026-09-06/
 https://www.matchdayza.co.za/match/al-hilal-omdurman-vs-aigle-noir-2026-09-12/
 https://www.matchdayza.co.za/match/al-hilal-omdurman-vs-horoya-ac-2026-11-29/
+https://www.matchdayza.co.za/match/al-hilal-omdurman-vs-pyramids-2027-01-08/
 https://www.matchdayza.co.za/match/al-hilal-omdurman-vs-sidama-bunna-2026-10-25/
 https://www.matchdayza.co.za/match/al-swehly-sc-vs-esperance-st-2026-10-18/
 https://www.matchdayza.co.za/match/al-swehly-sc-vs-kvz-2026-09-04/
@@ -197,6 +198,7 @@ https://www.matchdayza.co.za/match/fc-canchungo-vs-teungueth-2026-09-05/
 https://www.matchdayza.co.za/match/fc-nouadhibou-vs-esperance-st-2026-12-06/
 https://www.matchdayza.co.za/match/fc-nouadhibou-vs-san-pedro-2026-10-25/
 https://www.matchdayza.co.za/match/fc-nouadhibou-vs-vipers-2026-09-13/
+https://www.matchdayza.co.za/match/fc-nouadhibou-vs-wiliete-sc-2027-01-08/
 https://www.matchdayza.co.za/match/fc-rouge-vs-red-arrows-2026-09-13/
 https://www.matchdayza.co.za/match/fomboni-vs-15-de-agosto-2026-10-03/
 https://www.matchdayza.co.za/match/foresters-vs-wiliete-sc-2026-09-10/
@@ -245,6 +247,7 @@ https://www.matchdayza.co.za/match/hope-vs-hungry-lions-2026-11-07/
 https://www.matchdayza.co.za/match/hope-vs-orbit-college-fc-2026-09-19/
 https://www.matchdayza.co.za/match/hope-vs-pretoria-university-fc-2026-08-22/
 https://www.matchdayza.co.za/match/horoya-ac-vs-js-saoura-2026-09-13/
+https://www.matchdayza.co.za/match/horoya-ac-vs-maghreb-fes-2027-01-08/
 https://www.matchdayza.co.za/match/horoya-ac-vs-merreikh-al-sudan-2026-10-18/
 https://www.matchdayza.co.za/match/horoya-ac-vs-pyramids-2026-12-06/
 https://www.matchdayza.co.za/match/hungry-lions-fc-vs-gomora-united-2026-08-22/
@@ -361,6 +364,7 @@ https://www.matchdayza.co.za/match/marumo-gallants-vs-stellenbosch-fc-2025-10-29
 https://www.matchdayza.co.za/match/marumo-gallants-vs-stellenbosch-fc-2027-04-11/
 https://www.matchdayza.co.za/match/marumo-gallants-vs-ts-galaxy-2026-08-25/
 https://www.matchdayza.co.za/match/mc-alger-vs-as-nigelec-2026-09-12/
+https://www.matchdayza.co.za/match/mc-alger-vs-club-africain-tunis-2027-01-08/
 https://www.matchdayza.co.za/match/mc-alger-vs-enugu-rangers-2026-10-23/
 https://www.matchdayza.co.za/match/mc-alger-vs-zamalek-sc-2026-12-04/
 https://www.matchdayza.co.za/match/medeama-sc-vs-tp-mazembe-2026-09-06/
@@ -412,6 +416,7 @@ https://www.matchdayza.co.za/match/orlando-pirates-vs-african-stars-2026-10-23/
 https://www.matchdayza.co.za/match/orlando-pirates-vs-amazulu-fc-2027-01-16/
 https://www.matchdayza.co.za/match/orlando-pirates-vs-amazulu-fc-2027-01-26/
 https://www.matchdayza.co.za/match/orlando-pirates-vs-chippa-united-2027-03-06/
+https://www.matchdayza.co.za/match/orlando-pirates-vs-colombe-2027-01-08/
 https://www.matchdayza.co.za/match/orlando-pirates-vs-durban-city-2026-09-17/
 https://www.matchdayza.co.za/match/orlando-pirates-vs-golden-arrows-2026-11-24/
 https://www.matchdayza.co.za/match/orlando-pirates-vs-golden-arrows-2026-11-28/
@@ -442,6 +447,7 @@ https://www.matchdayza.co.za/match/orlando-pirates-vs-stellenbosch-fc-2026-12-15
 https://www.matchdayza.co.za/match/orlando-pirates-vs-ts-galaxy-2026-10-13/
 https://www.matchdayza.co.za/match/p-bazar-brothers-vs-dc-virunga-2026-09-13/
 https://www.matchdayza.co.za/match/panthere-vs-rayon-sports-2026-09-04/
+https://www.matchdayza.co.za/match/petro-luanda-vs-esperance-st-2027-01-08/
 https://www.matchdayza.co.za/match/petro-luanda-vs-fc-nouadhibou-2026-11-29/
 https://www.matchdayza.co.za/match/petro-luanda-vs-hcb-songo-2026-09-12/
 https://www.matchdayza.co.za/match/petro-luanda-vs-scottland-fc-2026-10-23/
@@ -536,6 +542,7 @@ https://www.matchdayza.co.za/match/sidama-bunna-vs-al-hilal-omdurman-2026-10-18/
 https://www.matchdayza.co.za/match/simba-sc-vs-15-de-agosto-2026-10-25/
 https://www.matchdayza.co.za/match/simba-sc-vs-mighty-wanderers-be-forward-fc-2026-09-13/
 https://www.matchdayza.co.za/match/simba-sc-vs-orlando-pirates-2026-11-29/
+https://www.matchdayza.co.za/match/simba-sc-vs-rsb-berkane-2027-01-08/
 https://www.matchdayza.co.za/match/singida-black-stars-sc-vs-al-ghazal-2026-09-13/
 https://www.matchdayza.co.za/match/singida-black-stars-sc-vs-cr-belouizdad-2026-12-05/
 https://www.matchdayza.co.za/match/singida-black-stars-sc-vs-red-arrows-2027-01-08/
@@ -636,6 +643,7 @@ https://www.matchdayza.co.za/match/wiliete-sc-vs-petro-luanda-2026-12-06/
 https://www.matchdayza.co.za/match/young-africans-vs-cffa-2026-10-21/
 https://www.matchdayza.co.za/match/young-africans-vs-gaborone-united-2026-09-12/
 https://www.matchdayza.co.za/match/young-africans-vs-mc-alger-2026-11-28/
+https://www.matchdayza.co.za/match/young-africans-vs-zamalek-sc-2027-01-08/
 https://www.matchdayza.co.za/match/zamalek-sc-vs-armee-patriotique-rwandaise-fc-2026-10-24/
 https://www.matchdayza.co.za/match/zamalek-sc-vs-as-port-2026-09-12/
 https://www.matchdayza.co.za/match/zamalek-sc-vs-club-africain-tunis-2026-11-28/

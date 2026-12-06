@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-12-06T22:00:31+02:00",
+  "updated": "2026-12-06T23:00:28+02:00",
   "log": [],
   "groups": [
     {
@@ -621,8 +621,8 @@
           "w": 2,
           "d": 0,
           "l": 0,
-          "gf": 5,
-          "ga": 0,
+          "gf": 6,
+          "ga": 1,
           "gd": 5,
           "pts": 6
         },
@@ -645,8 +645,8 @@
           "w": 0,
           "d": 1,
           "l": 1,
-          "gf": 0,
-          "ga": 2,
+          "gf": 1,
+          "ga": 3,
           "gd": -2,
           "pts": 1
         },
@@ -1790,10 +1790,9 @@
       "away": "Esperance ST",
       "date": "2026-12-06T21:00:00+02:00",
       "match_id": "c4886685",
-      "status": "LIVE",
-      "home_score": 0,
-      "away_score": 2,
-      "minute": "HT",
+      "status": "FT",
+      "home_score": 1,
+      "away_score": 3,
       "venue": "Stade Olympique de Nouakchott"
     }
   ],
@@ -1862,6 +1861,63 @@
       "match_id": "c4886677",
       "status": "NS",
       "venue": "Estádio 11 de Novembro"
+    },
+    {
+      "home": "Horoya AC",
+      "away": "Maghreb Fès",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886662",
+      "status": "NS"
+    },
+    {
+      "home": "Simba SC",
+      "away": "RSB Berkane",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886663",
+      "status": "NS"
+    },
+    {
+      "home": "Al Hilal Omdurman",
+      "away": "Pyramids",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886664",
+      "status": "NS"
+    },
+    {
+      "home": "Orlando Pirates",
+      "away": "Colombe",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886665",
+      "status": "NS",
+      "sa": true
+    },
+    {
+      "home": "Young Africans",
+      "away": "Zamalek SC",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886666",
+      "status": "NS"
+    },
+    {
+      "home": "MC Alger",
+      "away": "Club Africain Tunis",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886667",
+      "status": "NS"
+    },
+    {
+      "home": "Petro Luanda",
+      "away": "Esperance ST",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886668",
+      "status": "NS"
+    },
+    {
+      "home": "FC Nouadhibou",
+      "away": "Wiliete SC",
+      "date": "2027-01-08T19:00:00+02:00",
+      "match_id": "c4886670",
+      "status": "NS"
     }
   ]
 }
