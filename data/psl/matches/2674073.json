@@ -3,12 +3,227 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Richards Bay",
-  "updated": "2026-12-06T14:40:39+02:00",
+  "updated": "2026-12-06T14:50:48+02:00",
   "home_score": null,
   "away_score": null,
   "status": "NS",
   "minute": null,
   "events": [],
   "stats": [],
-  "lineups": []
+  "lineups": [
+    {
+      "team": "TS Galaxy",
+      "starting": [
+        {
+          "no": "1",
+          "name": "S Maseti",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "24",
+          "name": "L Mathebula",
+          "pos": "Defender"
+        },
+        {
+          "no": "33",
+          "name": "Sifiso Ngobeni",
+          "pos": "Defender"
+        },
+        {
+          "no": "25",
+          "name": "K Mhlongo",
+          "pos": "Defender"
+        },
+        {
+          "no": "23",
+          "name": "P Fisher",
+          "pos": "Defender"
+        },
+        {
+          "no": "8",
+          "name": "Mlungisi Mbunjana",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "7",
+          "name": "S Mahlambi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "21",
+          "name": "Junior Zindoga",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "11",
+          "name": "A Williams",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "14",
+          "name": "T Kakora",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "17",
+          "name": "Victor Letsoalo",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "36",
+          "name": "C Mdevulana",
+          "pos": "Substitute"
+        },
+        {
+          "no": "29",
+          "name": "T Zandamela",
+          "pos": "Substitute"
+        },
+        {
+          "no": "10",
+          "name": "S Tati",
+          "pos": "Substitute"
+        },
+        {
+          "no": "4",
+          "name": "MacBeth Mahlangu",
+          "pos": "Substitute"
+        },
+        {
+          "no": "45",
+          "name": "Veluyeke Zulu",
+          "pos": "Substitute"
+        },
+        {
+          "no": "6",
+          "name": "N Nkosi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "19",
+          "name": "Sedwyn George",
+          "pos": "Substitute"
+        },
+        {
+          "no": "32",
+          "name": "M Mathebula",
+          "pos": "Substitute"
+        },
+        {
+          "no": "13",
+          "name": "S Xulu",
+          "pos": "Substitute"
+        }
+      ]
+    },
+    {
+      "team": "Richards Bay",
+      "starting": [
+        {
+          "no": "16",
+          "name": "N Ngcobo",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "5",
+          "name": "Thembela Sikhakhane",
+          "pos": "Defender"
+        },
+        {
+          "no": "3",
+          "name": "S Khumalo",
+          "pos": "Defender"
+        },
+        {
+          "no": "22",
+          "name": "L Mabuya",
+          "pos": "Defender"
+        },
+        {
+          "no": "25",
+          "name": "Simphiwe Mcineka",
+          "pos": "Defender"
+        },
+        {
+          "no": "20",
+          "name": "M Mthembu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "45",
+          "name": "B Nashixwa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "8",
+          "name": "L Zikhali",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "30",
+          "name": "Sanele Barns",
+          "pos": "Striker"
+        },
+        {
+          "no": "17",
+          "name": "T Gumede",
+          "pos": "Striker"
+        },
+        {
+          "no": "27",
+          "name": "N Xulu",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "24",
+          "name": "S Gumede",
+          "pos": "Substitute"
+        },
+        {
+          "no": "12",
+          "name": "S Gumbi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "19",
+          "name": "S Nzama",
+          "pos": "Substitute"
+        },
+        {
+          "no": "37",
+          "name": "S Gwele",
+          "pos": "Substitute"
+        },
+        {
+          "no": "1",
+          "name": "I Otieno",
+          "pos": "Substitute"
+        },
+        {
+          "no": "33",
+          "name": "W Ngema",
+          "pos": "Substitute"
+        },
+        {
+          "no": "14",
+          "name": "L Mahala",
+          "pos": "Substitute"
+        },
+        {
+          "no": "77",
+          "name": "L Khumalo",
+          "pos": "Substitute"
+        },
+        {
+          "no": "15",
+          "name": "M Ndelu",
+          "pos": "Substitute"
+        }
+      ]
+    }
+  ]
 }
