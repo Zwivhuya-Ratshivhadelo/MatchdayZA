@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-06T17:03:28+02:00",
+  "updated": "2026-12-06T17:05:48+02:00",
   "log": [
     {
       "pos": 1,
@@ -1216,11 +1216,11 @@
       "venue": "Mbombela Stadium, Nelspruit",
       "match_id": "2674073",
       "url": "https://www.psl.co.za/matchcentre/detail/2674073-ts-galaxy-vs-richards-bay",
-      "latest": "70' Sub, Richards Bay: Siyabonga Nzama on for Sanele Barns",
+      "latest": "76' Sub, TS Galaxy: Thulani Zandamela on for Tshepo Kakora",
       "home_score": 1,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "72'"
+      "minute": "76'"
     }
   ],
   "fixtures": [
