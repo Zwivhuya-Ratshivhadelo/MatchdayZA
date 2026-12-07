@@ -5,7 +5,7 @@
   "name": "EC Coastal Stream",
   "slug": "ec-coastal-stream",
   "source": "https://inqaku.com/leagues/view/?season_id=17741&stream_id=28223",
-  "updated": "2026-12-07T06:00:39+02:00",
+  "updated": "2026-12-07T12:00:39+02:00",
   "log": [
     {
       "pos": 1,
@@ -616,6 +616,14 @@
       "away": "Prides AFC",
       "match_no": 8,
       "url": "https://inqaku.com/match/view?stream_id=28223&match_no=8&s=l",
+      "date": "2026-12-12T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Sundays River Valley Academy",
+      "away": "Prides AFC",
+      "match_no": 8,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=8&s=l",
       "date": "2026-12-15T15:00:00+02:00",
       "status": "NS"
     },
@@ -656,6 +664,46 @@
       "away": "Gq Cavaliers FC",
       "match_no": 55,
       "url": "https://inqaku.com/match/view?stream_id=28223&match_no=55&s=l",
+      "date": "2027-01-16T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Gqeberha United FC",
+      "away": "Makana Rhini United FC",
+      "match_no": 46,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=46&s=l",
+      "date": "2027-01-16T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Camdeboo Football Academy Development",
+      "away": "Prides AFC",
+      "match_no": 47,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=47&s=l",
+      "date": "2027-01-16T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Amavarara",
+      "away": "Seven Stars FC",
+      "match_no": 48,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=48&s=l",
+      "date": "2027-01-16T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Sundays River Valley Academy",
+      "away": "Old Grey",
+      "match_no": 49,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=49&s=l",
+      "date": "2027-01-16T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "FC Buffalo City Relatives",
+      "away": "Gq Cavaliers FC",
+      "match_no": 50,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=50&s=l",
       "date": "2027-01-16T15:00:00+02:00",
       "status": "NS"
     },
@@ -701,6 +749,54 @@
     },
     {
       "home": "Makana Rhini United FC",
+      "away": "Camdeboo Football Academy Development",
+      "match_no": 51,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=51&s=l",
+      "date": "2027-01-23T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Gqeberha United FC",
+      "away": "Amavarara",
+      "match_no": 52,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=52&s=l",
+      "date": "2027-01-23T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Prides AFC",
+      "away": "Sundays River Valley Academy",
+      "match_no": 53,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=53&s=l",
+      "date": "2027-01-23T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Seven Stars FC",
+      "away": "FC Buffalo City Relatives",
+      "match_no": 54,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=54&s=l",
+      "date": "2027-01-23T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Old Grey",
+      "away": "Gq Cavaliers FC",
+      "match_no": 55,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=55&s=l",
+      "date": "2027-01-23T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Amavarara",
+      "away": "Makana Rhini United FC",
+      "match_no": 56,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=56&s=l",
+      "date": "2027-01-30T13:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Makana Rhini United FC",
       "away": "Sundays River Valley Academy",
       "match_no": 61,
       "url": "https://inqaku.com/match/view?stream_id=28223&match_no=61&s=l",
@@ -736,6 +832,38 @@
       "away": "Seven Stars FC",
       "match_no": 65,
       "url": "https://inqaku.com/match/view?stream_id=28223&match_no=65&s=l",
+      "date": "2027-01-30T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Sundays River Valley Academy",
+      "away": "Camdeboo Football Academy Development",
+      "match_no": 57,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=57&s=l",
+      "date": "2027-01-30T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "FC Buffalo City Relatives",
+      "away": "Gqeberha United FC",
+      "match_no": 58,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=58&s=l",
+      "date": "2027-01-30T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Gq Cavaliers FC",
+      "away": "Prides AFC",
+      "match_no": 59,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=59&s=l",
+      "date": "2027-01-30T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Old Grey",
+      "away": "Seven Stars FC",
+      "match_no": 60,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=60&s=l",
       "date": "2027-01-30T15:00:00+02:00",
       "status": "NS"
     },
@@ -781,6 +909,46 @@
     },
     {
       "home": "Makana Rhini United FC",
+      "away": "Sundays River Valley Academy",
+      "match_no": 61,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=61&s=l",
+      "date": "2027-02-06T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Amavarara",
+      "away": "FC Buffalo City Relatives",
+      "match_no": 62,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=62&s=l",
+      "date": "2027-02-06T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Camdeboo Football Academy Development",
+      "away": "Gq Cavaliers FC",
+      "match_no": 63,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=63&s=l",
+      "date": "2027-02-06T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Gqeberha United FC",
+      "away": "Old Grey",
+      "match_no": 64,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=64&s=l",
+      "date": "2027-02-06T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Prides AFC",
+      "away": "Seven Stars FC",
+      "match_no": 65,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=65&s=l",
+      "date": "2027-02-06T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Makana Rhini United FC",
       "away": "Gq Cavaliers FC",
       "match_no": 71,
       "url": "https://inqaku.com/match/view?stream_id=28223&match_no=71&s=l",
@@ -816,6 +984,46 @@
       "away": "Gqeberha United FC",
       "match_no": 75,
       "url": "https://inqaku.com/match/view?stream_id=28223&match_no=75&s=l",
+      "date": "2027-02-13T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "FC Buffalo City Relatives",
+      "away": "Makana Rhini United FC",
+      "match_no": 66,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=66&s=l",
+      "date": "2027-02-13T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Gq Cavaliers FC",
+      "away": "Sundays River Valley Academy",
+      "match_no": 67,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=67&s=l",
+      "date": "2027-02-13T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Old Grey",
+      "away": "Amavarara",
+      "match_no": 68,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=68&s=l",
+      "date": "2027-02-13T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Seven Stars FC",
+      "away": "Camdeboo Football Academy Development",
+      "match_no": 69,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=69&s=l",
+      "date": "2027-02-13T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Prides AFC",
+      "away": "Gqeberha United FC",
+      "match_no": 70,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=70&s=l",
       "date": "2027-02-13T15:00:00+02:00",
       "status": "NS"
     },
@@ -861,6 +1069,46 @@
     },
     {
       "home": "Makana Rhini United FC",
+      "away": "Gq Cavaliers FC",
+      "match_no": 71,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=71&s=l",
+      "date": "2027-02-20T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "FC Buffalo City Relatives",
+      "away": "Old Grey",
+      "match_no": 72,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=72&s=l",
+      "date": "2027-02-20T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Sundays River Valley Academy",
+      "away": "Seven Stars FC",
+      "match_no": 73,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=73&s=l",
+      "date": "2027-02-20T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Amavarara",
+      "away": "Prides AFC",
+      "match_no": 74,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=74&s=l",
+      "date": "2027-02-20T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Camdeboo Football Academy Development",
+      "away": "Gqeberha United FC",
+      "match_no": 75,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=75&s=l",
+      "date": "2027-02-20T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Makana Rhini United FC",
       "away": "Seven Stars FC",
       "match_no": 81,
       "url": "https://inqaku.com/match/view?stream_id=28223&match_no=81&s=l",
@@ -896,6 +1144,46 @@
       "away": "Amavarara",
       "match_no": 85,
       "url": "https://inqaku.com/match/view?stream_id=28223&match_no=85&s=l",
+      "date": "2027-02-27T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Old Grey",
+      "away": "Makana Rhini United FC",
+      "match_no": 76,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=76&s=l",
+      "date": "2027-02-27T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Seven Stars FC",
+      "away": "Gq Cavaliers FC",
+      "match_no": 77,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=77&s=l",
+      "date": "2027-02-27T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Prides AFC",
+      "away": "FC Buffalo City Relatives",
+      "match_no": 78,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=78&s=l",
+      "date": "2027-02-27T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Gqeberha United FC",
+      "away": "Sundays River Valley Academy",
+      "match_no": 79,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=79&s=l",
+      "date": "2027-02-27T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Camdeboo Football Academy Development",
+      "away": "Amavarara",
+      "match_no": 80,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=80&s=l",
       "date": "2027-02-27T15:00:00+02:00",
       "status": "NS"
     },
@@ -937,6 +1225,86 @@
       "match_no": 90,
       "url": "https://inqaku.com/match/view?stream_id=28223&match_no=90&s=l",
       "date": "2027-03-06T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Makana Rhini United FC",
+      "away": "Seven Stars FC",
+      "match_no": 81,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=81&s=l",
+      "date": "2027-03-06T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Old Grey",
+      "away": "Prides AFC",
+      "match_no": 82,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=82&s=l",
+      "date": "2027-03-06T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Gq Cavaliers FC",
+      "away": "Gqeberha United FC",
+      "match_no": 83,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=83&s=l",
+      "date": "2027-03-06T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "FC Buffalo City Relatives",
+      "away": "Camdeboo Football Academy Development",
+      "match_no": 84,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=84&s=l",
+      "date": "2027-03-06T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Sundays River Valley Academy",
+      "away": "Amavarara",
+      "match_no": 85,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=85&s=l",
+      "date": "2027-03-06T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Amavarara",
+      "away": "Gq Cavaliers FC",
+      "match_no": 89,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=89&s=l",
+      "date": "2027-03-13T13:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Prides AFC",
+      "away": "Makana Rhini United FC",
+      "match_no": 86,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=86&s=l",
+      "date": "2027-03-13T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Gqeberha United FC",
+      "away": "Seven Stars FC",
+      "match_no": 87,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=87&s=l",
+      "date": "2027-03-13T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Camdeboo Football Academy Development",
+      "away": "Old Grey",
+      "match_no": 88,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=88&s=l",
+      "date": "2027-03-13T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Sundays River Valley Academy",
+      "away": "FC Buffalo City Relatives",
+      "match_no": 90,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=90&s=l",
+      "date": "2027-03-13T15:00:00+02:00",
       "status": "NS"
     }
   ]

@@ -5,55 +5,55 @@
   "name": "FS Group 1B",
   "slug": "fs-group-1b",
   "source": "https://inqaku.com/leagues/view/?season_id=17713&stream_id=28595",
-  "updated": "2026-12-07T06:00:53+02:00",
+  "updated": "2026-12-07T12:00:55+02:00",
   "log": [
     {
       "pos": 1,
       "team": "Free State United FC",
-      "p": 6,
+      "p": 7,
       "w": 4,
       "d": 1,
-      "l": 1,
+      "l": 2,
       "gf": 8,
-      "ga": 2,
-      "gd": 6,
+      "ga": 3,
+      "gd": 5,
       "pts": 13
     },
     {
       "pos": 2,
-      "team": "FC Spartans Cfx pty Ltd",
-      "p": 5,
+      "team": "Mangaung Unite",
+      "p": 6,
       "w": 3,
-      "d": 1,
+      "d": 3,
+      "l": 0,
+      "gf": 5,
+      "ga": 2,
+      "gd": 3,
+      "pts": 12
+    },
+    {
+      "pos": 3,
+      "team": "FC Spartans Cfx pty Ltd",
+      "p": 6,
+      "w": 3,
+      "d": 2,
       "l": 1,
       "gf": 4,
       "ga": 2,
       "gd": 2,
-      "pts": 10
-    },
-    {
-      "pos": 3,
-      "team": "Mangaung Unite",
-      "p": 5,
-      "w": 2,
-      "d": 3,
-      "l": 0,
-      "gf": 4,
-      "ga": 2,
-      "gd": 2,
-      "pts": 9
+      "pts": 11
     },
     {
       "pos": 4,
       "team": "Welkom Real Stars FC",
-      "p": 6,
-      "w": 2,
+      "p": 7,
+      "w": 3,
       "d": 2,
       "l": 2,
-      "gf": 5,
-      "ga": 5,
-      "gd": 0,
-      "pts": 8
+      "gf": 7,
+      "ga": 6,
+      "gd": 1,
+      "pts": 11
     },
     {
       "pos": 5,
@@ -82,14 +82,14 @@
     {
       "pos": 7,
       "team": "Sasolburg United FC",
-      "p": 5,
+      "p": 6,
       "w": 2,
-      "d": 0,
+      "d": 1,
       "l": 3,
       "gf": 4,
       "ga": 7,
       "gd": -3,
-      "pts": 6
+      "pts": 7
     },
     {
       "pos": 8,
@@ -106,13 +106,13 @@
     {
       "pos": 9,
       "team": "Sibanye Stillwater FC",
-      "p": 5,
+      "p": 6,
       "w": 0,
       "d": 0,
-      "l": 5,
-      "gf": 3,
-      "ga": 11,
-      "gd": -8,
+      "l": 6,
+      "gf": 4,
+      "ga": 13,
+      "gd": -9,
       "pts": 0
     }
   ],
@@ -355,6 +355,36 @@
       "date": "2026-11-28",
       "home_score": 0,
       "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Mangaung Unite",
+      "away": "Free State United FC",
+      "match_no": 35,
+      "url": "https://inqaku.com/match/view?stream_id=28595&match_no=35&s=l",
+      "date": "2026-12-04",
+      "home_score": 1,
+      "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Sibanye Stillwater FC",
+      "away": "Welkom Real Stars FC",
+      "match_no": 33,
+      "url": "https://inqaku.com/match/view?stream_id=28595&match_no=33&s=l",
+      "date": "2026-12-04",
+      "home_score": 1,
+      "away_score": 2,
+      "status": "FT"
+    },
+    {
+      "home": "FC Spartans Cfx pty Ltd",
+      "away": "Sasolburg United FC",
+      "match_no": 34,
+      "url": "https://inqaku.com/match/view?stream_id=28595&match_no=34&s=l",
+      "date": "2026-12-06",
+      "home_score": 0,
+      "away_score": 0,
       "status": "FT"
     }
   ],
