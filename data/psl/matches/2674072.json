@@ -3,12 +3,240 @@
   "comp": "betway-premiership",
   "home": "Siwelele",
   "away": "Durban City",
-  "updated": "2026-12-06T17:55:39+02:00",
-  "home_score": null,
-  "away_score": null,
-  "status": "NS",
+  "updated": "2026-12-09T01:38:07+02:00",
+  "home_score": 2,
+  "away_score": 0,
+  "status": "FT",
   "minute": null,
-  "events": [],
-  "stats": [],
-  "lineups": []
+  "events": [
+    {
+      "minute": "38'",
+      "type": "goal",
+      "team": "Siwelele",
+      "player": "M. Pule",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "minute": "12'",
+      "type": "goal",
+      "team": "Siwelele",
+      "player": "Tebogo Potsane",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "39%",
+      "away": "61%"
+    },
+    {
+      "label": "Attacks",
+      "home": "73",
+      "away": "91"
+    },
+    {
+      "label": "Corners",
+      "home": "2",
+      "away": "9"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "10",
+      "away": "13"
+    },
+    {
+      "label": "Offsides",
+      "home": "7",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "20",
+      "away": "25"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "21",
+      "away": "9"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "11",
+      "away": "15"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "3",
+      "away": "4"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "189",
+      "away": "339"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "5",
+      "away": "8"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "3",
+      "away": "3"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Shots Inside The Box",
+      "home": "7",
+      "away": "8"
+    },
+    {
+      "label": "Total Passes",
+      "home": "282",
+      "away": "416"
+    },
+    {
+      "label": "Shots Outside The Box",
+      "home": "4",
+      "away": "7"
+    },
+    {
+      "label": "Big Chances Missed",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Crosses Completed",
+      "home": "4/10 (40%)",
+      "away": "7/34 (21%)"
+    },
+    {
+      "label": "Passes Own Half",
+      "home": "119",
+      "away": "199"
+    },
+    {
+      "label": "Passes Opposition Half",
+      "home": "173",
+      "away": "251"
+    },
+    {
+      "label": "Long Passes Completed",
+      "home": "17/75 (23%)",
+      "away": "33/64 (52%)"
+    },
+    {
+      "label": "Key Passes",
+      "home": "11",
+      "away": "11"
+    },
+    {
+      "label": "Passes Into Final Third",
+      "home": "52",
+      "away": "80"
+    },
+    {
+      "label": "Backward Passes",
+      "home": "50",
+      "away": "55"
+    },
+    {
+      "label": "Interceptions",
+      "home": "5",
+      "away": "5"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "4",
+      "away": "1"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "8/9 (89%)",
+      "away": "4/5 (80%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "33",
+      "away": "13"
+    },
+    {
+      "label": "Duels Won",
+      "home": "37",
+      "away": "45"
+    },
+    {
+      "label": "Aerial Duels Won",
+      "home": "13/30 (43%)",
+      "away": "17/30 (57%)"
+    },
+    {
+      "label": "Ground Duels Won",
+      "home": "24/52 (46%)",
+      "away": "28/52 (54%)"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "10",
+      "away": "13"
+    },
+    {
+      "label": "Successful Dribbles",
+      "home": "5/6 (83%)",
+      "away": "10/15 (67%)"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "1",
+      "away": "5"
+    },
+    {
+      "label": "Final Third Possession Won",
+      "home": "4",
+      "away": "3"
+    },
+    {
+      "label": "Possession Lost",
+      "home": "132",
+      "away": "143"
+    },
+    {
+      "label": "Fouls",
+      "home": "13",
+      "away": "12"
+    },
+    {
+      "label": "Substitutions",
+      "home": "4",
+      "away": "5"
+    }
+  ],
+  "lineups": [],
+  "tried365": true
 }

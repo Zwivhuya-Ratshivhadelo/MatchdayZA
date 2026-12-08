@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-08T04:42:56+02:00",
+  "updated": "2026-12-09T01:38:07+02:00",
   "log": [
     {
       "pos": 1,
@@ -98,16 +98,26 @@
     },
     {
       "pos": 10,
-      "team": "Durban City",
-      "club": "Durban_City",
-      "p": 10,
+      "team": "Siwelele",
+      "club": "Siwelele",
+      "p": 11,
       "w": 2,
       "d": 4,
-      "l": 4,
+      "l": 5,
       "pts": 10
     },
     {
       "pos": 11,
+      "team": "Durban City",
+      "club": "Durban_City",
+      "p": 11,
+      "w": 2,
+      "d": 4,
+      "l": 5,
+      "pts": 10
+    },
+    {
+      "pos": 12,
       "team": "Kruger United",
       "club": "Kruger_United",
       "p": 11,
@@ -117,7 +127,7 @@
       "pts": 10
     },
     {
-      "pos": 12,
+      "pos": 13,
       "team": "TS Galaxy",
       "club": "TS_Galaxy",
       "p": 11,
@@ -127,7 +137,7 @@
       "pts": 8
     },
     {
-      "pos": 13,
+      "pos": 14,
       "team": "Marumo Gallants",
       "club": "Marumo_Gallants",
       "p": 11,
@@ -137,7 +147,7 @@
       "pts": 8
     },
     {
-      "pos": 14,
+      "pos": 15,
       "team": "Polokwane City",
       "club": "Polokwane_City",
       "p": 11,
@@ -145,16 +155,6 @@
       "d": 5,
       "l": 5,
       "pts": 8
-    },
-    {
-      "pos": 15,
-      "team": "Siwelele",
-      "club": "Siwelele",
-      "p": 10,
-      "w": 1,
-      "d": 4,
-      "l": 5,
-      "pts": 7
     },
     {
       "pos": 16,
@@ -1223,6 +1223,17 @@
       "minute": "90+5'"
     },
     {
+      "home": "Siwelele",
+      "away": "Durban City",
+      "date": "2026-12-08",
+      "venue": "Free State Stadium, Bloemfontein",
+      "match_id": "2674072",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674072-siwelele-vs-durban-city",
+      "home_score": 2,
+      "away_score": 0,
+      "status": "FT"
+    },
+    {
       "home": "Orlando Pirates",
       "away": "Stellenbosch FC",
       "date": "2026-12-08T19:30:00+02:00",
@@ -1231,13 +1242,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Siwelele",
-      "away": "Durban City",
-      "date": "2026-12-08T19:30:00+02:00",
-      "venue": "Free State Stadium, Bloemfontein",
-      "status": "NS"
-    },
     {
       "home": "Orlando Pirates",
       "away": "Stellenbosch FC",
