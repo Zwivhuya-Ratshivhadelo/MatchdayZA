@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-07T22:00:26+02:00",
+  "updated": "2026-12-08T00:30:54+02:00",
   "log": [
     {
       "pos": 1,
@@ -1221,16 +1221,16 @@
       "away_score": 1,
       "status": "FT",
       "minute": "90+5'"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "Orlando Pirates",
       "away": "Stellenbosch FC",
       "date": "2026-12-08T19:30:00+02:00",
       "venue": "Orlando Amstel Arena, Soweto",
-      "status": "NS"
-    },
+      "status": "FT"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Siwelele",
       "away": "Durban City",
