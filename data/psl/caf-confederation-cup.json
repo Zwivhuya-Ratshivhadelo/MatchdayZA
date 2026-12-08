@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-08T17:09:31+02:00",
+  "updated": "2026-12-08T21:22:06+02:00",
   "log": [],
   "groups": [
     {
@@ -1415,6 +1415,15 @@
       "status": "FT",
       "home_score": 1,
       "away_score": 2
+    },
+    {
+      "home": "CR Belouizdad",
+      "away": "AS Douanes",
+      "date": "2026-11-27T21:00:00+02:00",
+      "match_id": "c4895937",
+      "status": "FT",
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "home": "AS FAR Rabat",
