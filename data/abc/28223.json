@@ -5,7 +5,7 @@
   "name": "EC Coastal Stream",
   "slug": "ec-coastal-stream",
   "source": "https://inqaku.com/leagues/view/?season_id=17741&stream_id=28223",
-  "updated": "2026-12-07T22:00:44+02:00",
+  "updated": "2026-12-08T17:09:36+02:00",
   "log": [
     {
       "pos": 1,
@@ -59,13 +59,13 @@
       "pos": 5,
       "team": "Gqeberha United FC",
       "p": 9,
-      "w": 3,
+      "w": 4,
       "d": 3,
       "l": 2,
-      "gf": 15,
+      "gf": 17,
       "ga": 10,
-      "gd": 5,
-      "pts": 12
+      "gd": 7,
+      "pts": 15
     },
     {
       "pos": 6,
@@ -73,10 +73,10 @@
       "p": 9,
       "w": 3,
       "d": 0,
-      "l": 5,
+      "l": 6,
       "gf": 9,
-      "ga": 20,
-      "gd": -11,
+      "ga": 22,
+      "gd": -13,
       "pts": 9
     },
     {
@@ -106,7 +106,7 @@
     {
       "pos": 9,
       "team": "Sundays River Valley Academy",
-      "p": 8,
+      "p": 6,
       "w": 1,
       "d": 1,
       "l": 5,
@@ -118,7 +118,7 @@
     {
       "pos": 10,
       "team": "Makana Rhini United FC",
-      "p": 9,
+      "p": 7,
       "w": 1,
       "d": 1,
       "l": 6,
@@ -556,7 +556,7 @@
       "url": "https://inqaku.com/match/view?stream_id=28223&match_no=42&s=l",
       "date": "2026-12-05",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 2,
       "status": "FT"
     },
     {
@@ -624,6 +624,14 @@
       "away": "Prides AFC",
       "match_no": 8,
       "url": "https://inqaku.com/match/view?stream_id=28223&match_no=8&s=l",
+      "date": "2026-12-15T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Sundays River Valley Academy",
+      "away": "Makana Rhini United FC",
+      "match_no": 16,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=16&s=l",
       "date": "2026-12-15T15:00:00+02:00",
       "status": "NS"
     },
