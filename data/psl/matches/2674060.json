@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "AmaZulu FC",
   "away": "Milford FC",
-  "updated": "2026-12-09T20:51:26+02:00",
+  "updated": "2026-12-09T20:53:32+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "63'",
+  "minute": "65'",
   "events": [
+    {
+      "minute": "65'",
+      "type": "sub",
+      "team": "AmaZulu",
+      "player_in": "Langelihle Mhlongo",
+      "player_out": "Sphamandla Zikhali"
+    },
+    {
+      "minute": "65'",
+      "type": "sub",
+      "team": "AmaZulu",
+      "player_in": "Keenan Phillips",
+      "player_out": "Nkosikhona Radebe"
+    },
     {
       "minute": "60'",
       "type": "sub",
@@ -52,7 +66,7 @@
     },
     {
       "label": "Fouls",
-      "home": "7",
+      "home": "8",
       "away": "4"
     },
     {
