@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-09T21:24:17+02:00",
+  "updated": "2026-12-09T21:30:29+02:00",
   "log": [
     {
       "pos": 1,
@@ -30,20 +30,20 @@
       "pos": 3,
       "team": "AmaZulu FC",
       "club": "AmaZulu_FC",
-      "p": 10,
-      "w": 7,
+      "p": 11,
+      "w": 8,
       "d": 2,
       "l": 1,
-      "pts": 23
+      "pts": 26
     },
     {
       "pos": 4,
       "team": "Milford FC",
       "club": "Milford_FC",
-      "p": 11,
+      "p": 12,
       "w": 5,
       "d": 3,
-      "l": 3,
+      "l": 4,
       "pts": 18
     },
     {
