@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "AmaZulu FC",
   "away": "Milford FC",
-  "updated": "2026-12-09T21:08:14+02:00",
+  "updated": "2026-12-09T21:10:19+02:00",
   "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "81'",
+  "minute": "83'",
   "events": [
+    {
+      "minute": "81'",
+      "type": "yellow",
+      "player": "Athini Maqokola",
+      "team": "AmaZulu"
+    },
     {
       "minute": "75'",
       "type": "sub",
@@ -99,7 +105,7 @@
     },
     {
       "label": "Offsides",
-      "home": "6",
+      "home": "7",
       "away": "0"
     },
     {
@@ -109,7 +115,7 @@
     },
     {
       "label": "Yellow Cards",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {

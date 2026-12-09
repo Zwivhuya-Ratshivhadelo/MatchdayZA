@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-09T21:08:14+02:00",
+  "updated": "2026-12-09T21:10:19+02:00",
   "log": [
     {
       "pos": 1,
@@ -1247,11 +1247,11 @@
       "venue": "Chatsworth Stadium, Chatsworth",
       "match_id": "2674060",
       "url": "https://www.psl.co.za/matchcentre/detail/2674060-amazulu-fc-vs-milford-fc",
-      "latest": "75' Sub, Milford: Vusumuzi Mthabela on for Konke Khwanya",
+      "latest": "81' Yellow card, Athini Maqokola (AmaZulu)",
       "home_score": 1,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "81'"
+      "minute": "83'"
     }
   ],
   "fixtures": [
