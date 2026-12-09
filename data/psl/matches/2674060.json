@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "AmaZulu FC",
   "away": "Milford FC",
-  "updated": "2026-12-09T20:00:53+02:00",
+  "updated": "2026-12-09T20:02:59+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "27'",
+  "minute": "30'",
   "events": [
     {
       "minute": "0'",
@@ -17,7 +17,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "1",
+      "home": "2",
       "away": "5"
     },
     {
