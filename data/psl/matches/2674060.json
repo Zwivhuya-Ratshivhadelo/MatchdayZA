@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "AmaZulu FC",
   "away": "Milford FC",
-  "updated": "2026-12-09T20:07:11+02:00",
+  "updated": "2026-12-09T20:09:17+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "34'",
+  "minute": "38'",
   "events": [
     {
       "minute": "0'",
@@ -37,7 +37,7 @@
     },
     {
       "label": "Fouls",
-      "home": "2",
+      "home": "3",
       "away": "4"
     },
     {
@@ -183,8 +183,8 @@
           "pos": "Defender"
         },
         {
-          "no": "23",
-          "name": "T Bhengu",
+          "no": "18",
+          "name": "K Khwanya",
           "pos": "Defender"
         },
         {
@@ -203,13 +203,13 @@
           "pos": "Midfielder"
         },
         {
-          "no": "38",
-          "name": "Y Nomandela",
+          "no": "23",
+          "name": "T Bhengu",
           "pos": "Midfielder"
         },
         {
-          "no": "18",
-          "name": "K Khwanya",
+          "no": "38",
+          "name": "Y Nomandela",
           "pos": "Midfielder"
         },
         {
