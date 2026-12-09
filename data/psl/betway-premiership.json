@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-09T21:30:29+02:00",
+  "updated": "2026-12-09T22:30:23+02:00",
   "log": [
     {
       "pos": 1,
@@ -1243,10 +1243,10 @@
     {
       "home": "AmaZulu FC",
       "away": "Milford FC",
-      "date": "2026-12-09T19:30:00+02:00",
+      "date": "2026-12-09",
       "venue": "Chatsworth Stadium, Chatsworth",
       "match_id": "2674060",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674060",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674060-amazulu-fc-vs-milford-fc",
       "latest": "90+6' Full time",
       "home_score": 1,
       "away_score": 0,

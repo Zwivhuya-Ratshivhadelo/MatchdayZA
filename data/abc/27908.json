@@ -5,7 +5,7 @@
   "name": "MP Stream A",
   "slug": "mp-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17712&stream_id=27908",
-  "updated": "2026-12-09T12:51:23+02:00",
+  "updated": "2026-12-09T22:31:29+02:00",
   "log": [
     {
       "pos": 1,
@@ -58,14 +58,14 @@
     {
       "pos": 5,
       "team": "Phaphama Football Club",
-      "p": 11,
+      "p": 12,
       "w": 6,
-      "d": 3,
+      "d": 4,
       "l": 2,
-      "gf": 17,
-      "ga": 12,
+      "gf": 18,
+      "ga": 13,
       "gd": 5,
-      "pts": 21
+      "pts": 22
     },
     {
       "pos": 6,
@@ -142,14 +142,14 @@
     {
       "pos": 12,
       "team": "Carolina Young Boys FC",
-      "p": 11,
+      "p": 12,
       "w": 2,
-      "d": 1,
+      "d": 2,
       "l": 8,
-      "gf": 10,
-      "ga": 24,
+      "gf": 11,
+      "ga": 25,
       "gd": -14,
-      "pts": 7
+      "pts": 8
     },
     {
       "pos": 13,
@@ -934,17 +934,19 @@
       "home_score": 1,
       "away_score": 1,
       "status": "FT"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "Carolina Young Boys FC",
       "away": "Phaphama Football Club",
       "match_no": 58,
       "url": "https://inqaku.com/match/view?stream_id=27908&match_no=58&s=l",
-      "date": "2026-12-09T15:00:00+02:00",
-      "status": "NS"
-    },
+      "date": "2026-12-09",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "FT"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Shimadel Football Club",
       "away": "Home Defenders",
