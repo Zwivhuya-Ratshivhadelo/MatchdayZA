@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-09T17:50:33+02:00",
+  "updated": "2026-12-09T19:00:43+02:00",
   "log": [
     {
       "pos": 1,
@@ -1254,7 +1254,9 @@
       "away": "Milford FC",
       "date": "2026-12-09T19:30:00+02:00",
       "venue": "Chatsworth Stadium, Chatsworth",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "2674060",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674060"
     },
     {
       "home": "Orlando Pirates",
