@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-09T20:57:43+02:00",
+  "updated": "2026-12-09T20:59:49+02:00",
   "log": [
     {
       "pos": 1,
@@ -1247,11 +1247,11 @@
       "venue": "Chatsworth Stadium, Chatsworth",
       "match_id": "2674060",
       "url": "https://www.psl.co.za/matchcentre/detail/2674060-amazulu-fc-vs-milford-fc",
-      "latest": "68' Sub, AmaZulu: Khomotjo Lekoloane on for Mondli Mbanjwa",
+      "latest": "69' Sub, Milford: Sicelo Masilela on for Mvelo Zikakayo",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "68'"
+      "minute": "71'"
     }
   ],
   "fixtures": [
