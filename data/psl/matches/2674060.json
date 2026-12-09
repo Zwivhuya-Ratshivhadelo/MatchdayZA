@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "AmaZulu FC",
   "away": "Milford FC",
-  "updated": "2026-12-09T21:12:26+02:00",
+  "updated": "2026-12-09T21:14:32+02:00",
   "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "84'",
+  "minute": "86'",
   "events": [
+    {
+      "minute": "84'",
+      "type": "sub",
+      "team": "AmaZulu",
+      "player_in": "Moses Shumah",
+      "player_out": "Athini Maqokola"
+    },
+    {
+      "minute": "84'",
+      "type": "sub",
+      "team": "AmaZulu",
+      "player_in": "Thapelo Matlhoko",
+      "player_out": "Thando Ngwenya"
+    },
     {
       "minute": "81'",
       "type": "yellow",
