@@ -3,7 +3,7 @@
   "comp": "betway-premiership",
   "home": "AmaZulu FC",
   "away": "Milford FC",
-  "updated": "2026-12-09T19:00:43+02:00",
+  "updated": "2026-12-09T19:10:50+02:00",
   "home_score": null,
   "away_score": null,
   "status": "NS",
@@ -30,8 +30,8 @@
           "pos": "Defender"
         },
         {
-          "no": "5",
-          "name": "K Allan",
+          "no": "42",
+          "name": "Sandile Mthethwa",
           "pos": "Defender"
         },
         {
@@ -45,6 +45,11 @@
           "pos": "Midfielder"
         },
         {
+          "no": "19",
+          "name": "S Zikhali",
+          "pos": "Midfielder"
+        },
+        {
           "no": "14",
           "name": "N Radebe",
           "pos": "Midfielder"
@@ -52,11 +57,6 @@
         {
           "no": "6",
           "name": "S Hlangabeza",
-          "pos": "Midfielder"
-        },
-        {
-          "no": "19",
-          "name": "S Zikhali",
           "pos": "Midfielder"
         },
         {
@@ -72,33 +72,13 @@
       ],
       "subs": [
         {
-          "no": "34",
-          "name": "A Zouzou",
-          "pos": "Substitute"
-        },
-        {
-          "no": "42",
-          "name": "Sandile Mthethwa",
-          "pos": "Substitute"
-        },
-        {
-          "no": "24",
-          "name": "W Kouassi",
-          "pos": "Substitute"
-        },
-        {
-          "no": "21",
-          "name": "T Matlhoko",
+          "no": "44",
+          "name": "L Slatsha",
           "pos": "Substitute"
         },
         {
           "no": "45",
           "name": "M Shummah Shumah",
-          "pos": "Substitute"
-        },
-        {
-          "no": "44",
-          "name": "L Slatsha",
           "pos": "Substitute"
         },
         {
@@ -109,6 +89,26 @@
         {
           "no": "50",
           "name": "L Mhlongo",
+          "pos": "Substitute"
+        },
+        {
+          "no": "5",
+          "name": "K Allan",
+          "pos": "Substitute"
+        },
+        {
+          "no": "8",
+          "name": "K Lekoloane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "21",
+          "name": "T Matlhoko",
+          "pos": "Substitute"
+        },
+        {
+          "no": "24",
+          "name": "W Kouassi",
           "pos": "Substitute"
         },
         {
@@ -137,14 +137,19 @@
           "pos": "Defender"
         },
         {
+          "no": "22",
+          "name": "O Cele",
+          "pos": "Defender"
+        },
+        {
           "no": "23",
           "name": "T Bhengu",
           "pos": "Defender"
         },
         {
-          "no": "22",
-          "name": "O Cele",
-          "pos": "Defender"
+          "no": "10",
+          "name": "M Chili",
+          "pos": "Midfielder"
         },
         {
           "no": "55",
@@ -162,13 +167,8 @@
           "pos": "Midfielder"
         },
         {
-          "no": "75",
-          "name": "T Mbunga",
-          "pos": "Midfielder"
-        },
-        {
-          "no": "10",
-          "name": "M Chili",
+          "no": "18",
+          "name": "K Khwanya",
           "pos": "Midfielder"
         },
         {
@@ -179,13 +179,38 @@
       ],
       "subs": [
         {
-          "no": "17",
-          "name": "J Gxakoshe",
+          "no": "25",
+          "name": "K Sigadi",
           "pos": "Substitute"
         },
         {
-          "no": "8",
-          "name": "M Mkhize",
+          "no": "12",
+          "name": "P Jwara",
+          "pos": "Substitute"
+        },
+        {
+          "no": "16",
+          "name": "L Nkosi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "19",
+          "name": "L Dyonasi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "90",
+          "name": "S Masilela",
+          "pos": "Substitute"
+        },
+        {
+          "no": "20",
+          "name": "S Siyaya",
+          "pos": "Substitute"
+        },
+        {
+          "no": "13",
+          "name": "P Ngxongo",
           "pos": "Substitute"
         },
         {
@@ -196,31 +221,6 @@
         {
           "no": "5",
           "name": "Vusumuzi Mthabela",
-          "pos": "Substitute"
-        },
-        {
-          "no": "90",
-          "name": "S Masilela",
-          "pos": "Substitute"
-        },
-        {
-          "no": "18",
-          "name": "K Khwanya",
-          "pos": "Substitute"
-        },
-        {
-          "no": "19",
-          "name": "L Dyonasi",
-          "pos": "Substitute"
-        },
-        {
-          "no": "16",
-          "name": "L Nkosi",
-          "pos": "Substitute"
-        },
-        {
-          "no": "6",
-          "name": "S Joyi",
           "pos": "Substitute"
         }
       ]
