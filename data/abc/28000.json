@@ -5,19 +5,19 @@
   "name": "GP Stream B",
   "slug": "gp-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17711&stream_id=28000",
-  "updated": "2026-12-10T12:31:06+02:00",
+  "updated": "2026-12-10T18:31:09+02:00",
   "log": [
     {
       "pos": 1,
       "team": "Doornkop Students",
-      "p": 9,
+      "p": 10,
       "w": 6,
-      "d": 1,
+      "d": 2,
       "l": 2,
       "gf": 22,
       "ga": 11,
       "gd": 11,
-      "pts": 19
+      "pts": 20
     },
     {
       "pos": 2,
@@ -82,13 +82,13 @@
     {
       "pos": 7,
       "team": "Orlando Pirates FC",
-      "p": 9,
+      "p": 10,
       "w": 4,
       "d": 2,
-      "l": 3,
-      "gf": 21,
-      "ga": 16,
-      "gd": 5,
+      "l": 4,
+      "gf": 22,
+      "ga": 18,
+      "gd": 4,
       "pts": 14
     },
     {
@@ -105,6 +105,18 @@
     },
     {
       "pos": 9,
+      "team": "Jomo Cosmos FC",
+      "p": 10,
+      "w": 3,
+      "d": 2,
+      "l": 5,
+      "gf": 8,
+      "ga": 11,
+      "gd": -3,
+      "pts": 11
+    },
+    {
+      "pos": 10,
       "team": "TUT FC",
       "p": 8,
       "w": 3,
@@ -116,28 +128,16 @@
       "pts": 10
     },
     {
-      "pos": 10,
-      "team": "Jomo Cosmos FC",
-      "p": 9,
-      "w": 3,
-      "d": 1,
-      "l": 5,
-      "gf": 8,
-      "ga": 11,
-      "gd": -3,
-      "pts": 10
-    },
-    {
       "pos": 11,
       "team": "Spartans FC",
-      "p": 9,
-      "w": 1,
+      "p": 10,
+      "w": 2,
       "d": 1,
       "l": 7,
-      "gf": 5,
-      "ga": 13,
-      "gd": -8,
-      "pts": 4
+      "gf": 7,
+      "ga": 14,
+      "gd": -7,
+      "pts": 7
     },
     {
       "pos": 12,
@@ -701,6 +701,26 @@
       "date": "2026-12-05",
       "home_score": 3,
       "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Jomo Cosmos FC",
+      "away": "Doornkop Students",
+      "match_no": 55,
+      "url": "https://inqaku.com/match/view?stream_id=28000&match_no=55&s=l",
+      "date": "2026-12-05",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Orlando Pirates FC",
+      "away": "Spartans FC",
+      "match_no": 21,
+      "url": "https://inqaku.com/match/view?stream_id=28000&match_no=21&s=l",
+      "date": "2026-12-09",
+      "home_score": 1,
+      "away_score": 2,
       "status": "FT"
     }
   ],
