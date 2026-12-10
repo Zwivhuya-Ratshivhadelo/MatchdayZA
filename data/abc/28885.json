@@ -5,7 +5,7 @@
   "name": "NC Stream B",
   "slug": "nc-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17734&stream_id=28885",
-  "updated": "2026-12-10T06:31:49+02:00",
+  "updated": "2026-12-10T12:31:51+02:00",
   "log": [
     {
       "pos": 1,
@@ -540,7 +540,7 @@
       "away": "Destiny United FC",
       "match_no": 42,
       "url": "https://inqaku.com/match/view?stream_id=28885&match_no=42&s=l",
-      "date": "2026-12-12T16:00:00+02:00",
+      "date": "2026-12-12T17:00:00+02:00",
       "status": "NS"
     },
     {

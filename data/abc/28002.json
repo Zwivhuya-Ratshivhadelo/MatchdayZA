@@ -5,7 +5,7 @@
   "name": "WC Stream A",
   "slug": "wc-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17738&stream_id=28002",
-  "updated": "2026-12-10T06:31:53+02:00",
+  "updated": "2026-12-10T12:31:56+02:00",
   "log": [
     {
       "pos": 1,
@@ -967,6 +967,14 @@
       "match_no": 84,
       "url": "https://inqaku.com/match/view?stream_id=28002&match_no=84&s=l",
       "date": "2027-01-16T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Saxon Rovers FC",
+      "away": "Santos FC",
+      "match_no": 6,
+      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=6&s=l",
+      "date": "2027-01-20T19:30:00+02:00",
       "status": "NS"
     },
     {
