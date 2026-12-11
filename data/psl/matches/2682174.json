@@ -1,0 +1,66 @@
+{
+  "match_id": "2682174",
+  "comp": "national-first-division",
+  "home": "Hungry Lions",
+  "away": "Leicesterford City FC",
+  "updated": "2026-12-11T22:30:29+02:00",
+  "home_score": 2,
+  "away_score": 0,
+  "status": "FT",
+  "minute": null,
+  "events": [],
+  "stats": [
+    {
+      "label": "Attacks",
+      "home": "97",
+      "away": "79"
+    },
+    {
+      "label": "Corners",
+      "home": "3",
+      "away": "6"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Offsides",
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "16",
+      "away": "16"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "9",
+      "away": "8"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "2",
+      "away": "2"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [],
+  "tried365": true
+}

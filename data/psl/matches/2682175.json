@@ -1,0 +1,102 @@
+{
+  "match_id": "2682175",
+  "comp": "national-first-division",
+  "home": "Orbit College FC",
+  "away": "Midlands Wanderers",
+  "updated": "2026-12-11T22:30:29+02:00",
+  "home_score": 3,
+  "away_score": 0,
+  "status": "FT",
+  "minute": null,
+  "events": [
+    {
+      "minute": "90'",
+      "type": "goal",
+      "team": "Orbit College FC",
+      "player": "",
+      "score": [
+        3,
+        0
+      ]
+    },
+    {
+      "minute": "63'",
+      "type": "goal",
+      "team": "Orbit College FC",
+      "player": "",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "minute": "2'",
+      "type": "goal",
+      "team": "Orbit College FC",
+      "player": "",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "38%",
+      "away": "62%"
+    },
+    {
+      "label": "Attacks",
+      "home": "76",
+      "away": "94"
+    },
+    {
+      "label": "Corners",
+      "home": "3",
+      "away": "9"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "16",
+      "away": "21"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "10",
+      "away": "7"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "4",
+      "away": "2"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [],
+  "tried365": true
+}

@@ -1,0 +1,82 @@
+{
+  "match_id": "2682176",
+  "comp": "national-first-division",
+  "home": "Cape Town City FC",
+  "away": "Highbury",
+  "updated": "2026-12-11T22:30:29+02:00",
+  "home_score": 1,
+  "away_score": 0,
+  "status": "FT",
+  "minute": null,
+  "events": [
+    {
+      "minute": "71'",
+      "type": "goal",
+      "team": "Cape Town City FC",
+      "player": "",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "54%",
+      "away": "46%"
+    },
+    {
+      "label": "Attacks",
+      "home": "86",
+      "away": "69"
+    },
+    {
+      "label": "Corners",
+      "home": "8",
+      "away": "3"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "19",
+      "away": "8"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "2",
+      "away": "5"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [],
+  "tried365": true
+}
