@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-11T13:30:17+02:00",
+  "updated": "2026-12-11T14:20:08+02:00",
   "log": [
     {
       "pos": 1,
@@ -1214,14 +1214,18 @@
       "away": "Leicesterford City FC",
       "date": "2026-12-11T15:30:00+02:00",
       "venue": "Mxolisi Dicky Jacobs Stadium, Upington",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "3019648",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019648"
     },
     {
       "home": "Orbit College FC",
       "away": "Midlands Wanderers",
       "date": "2026-12-11T15:30:00+02:00",
       "venue": "Olympia Park, Rustenburg",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "3019587",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019587"
     },
     {
       "home": "Cape Town City FC",
