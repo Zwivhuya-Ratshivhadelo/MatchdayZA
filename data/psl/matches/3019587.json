@@ -3,21 +3,21 @@
   "comp": "national-first-division",
   "home": "Orbit College FC",
   "away": "Midlands Wanderers",
-  "updated": "2026-12-11T16:38:49+02:00",
+  "updated": "2026-12-11T16:41:05+02:00",
   "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "48'",
+  "minute": "50'",
   "stats": [
     {
       "label": "Possession",
-      "home": "38%",
-      "away": "62%"
+      "home": "40%",
+      "away": "60%"
     },
     {
       "label": "Attacks",
-      "home": "34",
-      "away": "44"
+      "home": "36",
+      "away": "48"
     },
     {
       "label": "Corners",
@@ -37,7 +37,7 @@
     {
       "label": "Throw-Ins",
       "home": "8",
-      "away": "8"
+      "away": "9"
     },
     {
       "label": "Goal Kicks",
