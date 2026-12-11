@@ -5,7 +5,7 @@
   "name": "LP Limpopo Stream B",
   "slug": "lp-limpopo-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17737&stream_id=28323",
-  "updated": "2026-12-11T06:31:25+02:00",
+  "updated": "2026-12-11T12:31:19+02:00",
   "log": [
     {
       "pos": 1,
@@ -21,6 +21,18 @@
     },
     {
       "pos": 2,
+      "team": "Mohlabile United FC",
+      "p": 11,
+      "w": 5,
+      "d": 3,
+      "l": 3,
+      "gf": 16,
+      "ga": 12,
+      "gd": 4,
+      "pts": 18
+    },
+    {
+      "pos": 3,
       "team": "The Dolphins FC",
       "p": 10,
       "w": 5,
@@ -32,7 +44,7 @@
       "pts": 17
     },
     {
-      "pos": 3,
+      "pos": 4,
       "team": "Makotopong Bahumi FC",
       "p": 10,
       "w": 5,
@@ -44,19 +56,19 @@
       "pts": 17
     },
     {
-      "pos": 4,
-      "team": "Mohlabile United FC",
-      "p": 10,
+      "pos": 5,
+      "team": "Gosebo United FC",
+      "p": 11,
       "w": 4,
       "d": 3,
-      "l": 3,
-      "gf": 14,
-      "ga": 12,
+      "l": 4,
+      "gf": 11,
+      "ga": 9,
       "gd": 2,
       "pts": 15
     },
     {
-      "pos": 5,
+      "pos": 6,
       "team": "Baroka FC",
       "p": 9,
       "w": 4,
@@ -68,7 +80,7 @@
       "pts": 14
     },
     {
-      "pos": 6,
+      "pos": 7,
       "team": "Ditlou FC",
       "p": 10,
       "w": 3,
@@ -78,18 +90,6 @@
       "ga": 12,
       "gd": -3,
       "pts": 13
-    },
-    {
-      "pos": 7,
-      "team": "Gosebo United FC",
-      "p": 10,
-      "w": 3,
-      "d": 3,
-      "l": 4,
-      "gf": 9,
-      "ga": 8,
-      "gd": 1,
-      "pts": 12
     },
     {
       "pos": 8,
@@ -130,25 +130,25 @@
     {
       "pos": 11,
       "team": "Royal Pirates",
-      "p": 10,
+      "p": 11,
       "w": 2,
       "d": 2,
-      "l": 6,
-      "gf": 7,
-      "ga": 12,
-      "gd": -5,
+      "l": 7,
+      "gf": 8,
+      "ga": 14,
+      "gd": -6,
       "pts": 8
     },
     {
       "pos": 12,
       "team": "Mokopane Pj Stars FC",
-      "p": 10,
+      "p": 11,
       "w": 2,
       "d": 2,
-      "l": 6,
+      "l": 7,
       "gf": 5,
-      "ga": 14,
-      "gd": -9,
+      "ga": 16,
+      "gd": -11,
       "pts": 8
     }
   ],
@@ -760,6 +760,26 @@
       "url": "https://inqaku.com/match/view?stream_id=28323&match_no=65&s=l",
       "date": "2026-12-09",
       "home_score": 0,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Mohlabile United FC",
+      "away": "Mokopane Pj Stars FC",
+      "match_no": 66,
+      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=66&s=l",
+      "date": "2026-12-10",
+      "home_score": 2,
+      "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Gosebo United FC",
+      "away": "Royal Pirates",
+      "match_no": 63,
+      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=63&s=l",
+      "date": "2026-12-10",
+      "home_score": 2,
       "away_score": 1,
       "status": "FT"
     }
