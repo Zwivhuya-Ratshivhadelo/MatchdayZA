@@ -3,11 +3,11 @@
   "comp": "national-first-division",
   "home": "Cape Town City FC",
   "away": "Highbury",
-  "updated": "2026-12-11T19:36:35+02:00",
+  "updated": "2026-12-11T19:38:51+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "6'",
+  "minute": "9'",
   "stats": [
     {
       "label": "Possession",
@@ -16,8 +16,8 @@
     },
     {
       "label": "Attacks",
-      "home": "6",
-      "away": "5"
+      "home": "8",
+      "away": "8"
     },
     {
       "label": "Corners",
@@ -36,8 +36,8 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "4",
-      "away": "0"
+      "home": "7",
+      "away": "1"
     },
     {
       "label": "Goal Kicks",
