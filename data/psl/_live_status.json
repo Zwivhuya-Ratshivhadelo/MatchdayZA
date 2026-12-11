@@ -1,17 +1,20 @@
 {
-  "time": "2026-12-11T17:27:41+02:00",
+  "time": "2026-12-11T17:28:02+02:00",
   "links_found": 6,
   "games": [
-    {
-      "game": "Hungry Lions v Leicesterford City FC",
-      "kickoff": "2026-12-11T15:30:00+02:00"
-    },
     {
       "game": "Orbit College FC v Midlands Wanderers",
       "kickoff": "2026-12-11T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019587",
       "page": "NS None-None, line-ups 0",
       "365scores": "FT 3-0 "
+    },
+    {
+      "game": "Hungry Lions v Leicesterford City FC",
+      "kickoff": "2026-12-11T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/3019648",
+      "page": "NS None-None, line-ups 0",
+      "365scores": "FT 2-0 "
     }
   ]
 }
