@@ -3,21 +3,21 @@
   "comp": "national-first-division",
   "home": "Hungry Lions",
   "away": "Leicesterford City FC",
-  "updated": "2026-12-11T16:15:39+02:00",
+  "updated": "2026-12-11T16:17:57+02:00",
   "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "44'",
+  "minute": "45'",
   "stats": [
     {
       "label": "Attacks",
-      "home": "42",
-      "away": "33"
+      "home": "43",
+      "away": "35"
     },
     {
       "label": "Corners",
       "home": "2",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Free Kicks",
@@ -36,7 +36,7 @@
     },
     {
       "label": "Goal Kicks",
-      "home": "1",
+      "home": "2",
       "away": "6"
     },
     {
