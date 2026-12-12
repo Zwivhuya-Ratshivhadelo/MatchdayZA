@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-12T17:30:33+02:00",
-  "links_found": 13,
+  "time": "2026-12-12T17:33:05+02:00",
+  "links_found": 12,
   "games": [
     {
       "game": "Gomora United v Real Native FC",
@@ -15,10 +15,7 @@
     },
     {
       "game": "The Bees v University of Pretoria",
-      "kickoff": "2026-12-12T15:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/3019650",
-      "page": "NS None-None, line-ups 0",
-      "365scores": "FT 3-0 "
+      "kickoff": "2026-12-12T15:30:00+02:00"
     },
     {
       "game": "Upington City v Lerumo Lions",
