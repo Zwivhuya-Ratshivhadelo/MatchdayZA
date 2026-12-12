@@ -5,7 +5,7 @@
   "name": "WC Stream B",
   "slug": "wc-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17738&stream_id=28003",
-  "updated": "2026-12-11T22:31:58+02:00",
+  "updated": "2026-12-12T06:31:58+02:00",
   "log": [
     {
       "pos": 1,
@@ -785,30 +785,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Maties FC",
-      "away": "One Football Club",
-      "match_no": 4,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=4&s=l",
-      "date": "2026-12-11T19:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Grassy Park United",
-      "away": "Mbekweni Cosmos FC",
-      "match_no": 3,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=3&s=l",
-      "date": "2026-12-11T19:30:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Diadora FC",
-      "away": "FC Kayamandi",
-      "match_no": 1,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=1&s=l",
-      "date": "2026-12-11T20:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Royal Blues FC",
       "away": "Batalions FC",

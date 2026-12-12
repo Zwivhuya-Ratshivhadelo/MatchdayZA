@@ -5,7 +5,7 @@
   "name": "LP Limpopo Stream B",
   "slug": "lp-limpopo-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17737&stream_id=28323",
-  "updated": "2026-12-11T22:31:22+02:00",
+  "updated": "2026-12-12T06:31:22+02:00",
   "log": [
     {
       "pos": 1,
@@ -785,30 +785,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Mighty",
-      "away": "Phinnet City FC",
-      "match_no": 65,
-      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=65&s=l",
-      "date": "2026-12-11T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Eleven Fast Tigers",
-      "away": "The Dolphins FC",
-      "match_no": 62,
-      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=62&s=l",
-      "date": "2026-12-11T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Makotopong Bahumi FC",
-      "away": "Ramatlaohle Mogalakwena United FC",
-      "match_no": 64,
-      "url": "https://inqaku.com/match/view?stream_id=28323&match_no=64&s=l",
-      "date": "2026-12-11T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Eleven Fast Tigers",
       "away": "The Dolphins FC",
