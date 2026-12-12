@@ -3,7 +3,7 @@
   "comp": "national-first-division",
   "home": "Magesi FC",
   "away": "Hope FC",
-  "updated": "2026-12-12T16:25:26+02:00",
+  "updated": "2026-12-12T16:27:56+02:00",
   "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
@@ -26,8 +26,8 @@
     },
     {
       "label": "Free Kicks",
-      "home": "4",
-      "away": "6"
+      "home": "8",
+      "away": "11"
     },
     {
       "label": "Offsides",
