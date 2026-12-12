@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-12T13:30:18+02:00",
+  "updated": "2026-12-12T14:20:36+02:00",
   "log": [
     {
       "pos": 1,
@@ -1247,35 +1247,45 @@
       "away": "Real Native FC",
       "date": "2026-12-12T15:30:00+02:00",
       "venue": "Old Peter Mokaba Stadium, Polokwane",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "3019721",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019721"
     },
     {
       "home": "Magesi FC",
       "away": "Hope FC",
       "date": "2026-12-12T15:30:00+02:00",
       "venue": "Seshego Stadium, Polokwane",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "3019667",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019667"
     },
     {
       "home": "The Bees",
       "away": "University of Pretoria",
       "date": "2026-12-12T15:30:00+02:00",
       "venue": "KaNyamazane Stadium, Nelspruit",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "3019650",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019650"
     },
     {
       "home": "Upington City",
       "away": "Lerumo Lions",
       "date": "2026-12-12T15:30:00+02:00",
       "venue": "Mxolisi Dicky Jacobs Stadium, Upington",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "3019791",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019791"
     },
     {
       "home": "Venda Football Club",
       "away": "NWU FC",
       "date": "2026-12-12T15:30:00+02:00",
       "venue": "Thohoyandou Stadium, Thohoyandou",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "2682181",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682181"
     },
     {
       "home": "Upington City",

@@ -1,9 +1,9 @@
 {
   "match_id": "2674044",
-  "comp": "betway-premiership",
+  "comp": "carling-knockout",
   "home": "Orlando Pirates",
   "away": "Kaizer Chiefs",
-  "updated": "2026-10-31T17:28:36+02:00",
+  "updated": "2026-12-12T14:15:26+02:00",
   "home_score": 2,
   "away_score": 1,
   "status": "FT",
@@ -147,7 +147,7 @@
     {
       "label": "Shots",
       "home": "12",
-      "away": "13"
+      "away": "14"
     },
     {
       "label": "Shots on target",
@@ -166,7 +166,7 @@
     },
     {
       "label": "Fouls",
-      "home": "20",
+      "home": "19",
       "away": "7"
     },
     {
