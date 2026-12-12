@@ -3,7 +3,7 @@
   "comp": "national-first-division",
   "home": "Magesi FC",
   "away": "Hope FC",
-  "updated": "2026-12-12T16:15:14+02:00",
+  "updated": "2026-12-12T16:17:49+02:00",
   "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
@@ -11,13 +11,13 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "55%",
-      "away": "45%"
+      "home": "56%",
+      "away": "44%"
     },
     {
       "label": "Attacks",
-      "home": "42",
-      "away": "33"
+      "home": "44",
+      "away": "36"
     },
     {
       "label": "Corners",
@@ -36,13 +36,13 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "7",
-      "away": "4"
+      "home": "8",
+      "away": "10"
     },
     {
       "label": "Goal Kicks",
-      "home": "3",
-      "away": "0"
+      "home": "4",
+      "away": "3"
     },
     {
       "label": "Yellow Cards",
@@ -57,12 +57,12 @@
     {
       "label": "Total Shots",
       "home": "3",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Shots On Target",
       "home": "3",
-      "away": "2"
+      "away": "3"
     }
   ],
   "lineups": [],
