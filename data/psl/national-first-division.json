@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-12T16:07:19+02:00",
+  "updated": "2026-12-12T16:09:56+02:00",
   "log": [
     {
       "pos": 1,
@@ -1247,10 +1247,10 @@
       "venue": "Seshego Stadium, Polokwane",
       "match_id": "3019667",
       "url": "https://www.psl.co.za/matchcentre/detail/3019667",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "37'"
+      "minute": "39'"
     },
     {
       "home": "Gomora United",
@@ -1262,7 +1262,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "34'"
+      "minute": "36'"
     },
     {
       "home": "The Bees",
@@ -1274,7 +1274,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "27'"
+      "minute": "30'"
     }
   ],
   "fixtures": [
