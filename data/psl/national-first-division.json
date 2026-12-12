@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-12T16:35:35+02:00",
+  "updated": "2026-12-12T16:38:03+02:00",
   "log": [
     {
       "pos": 1,
@@ -1250,7 +1250,7 @@
       "home_score": 1,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "48'"
+      "minute": "51'"
     },
     {
       "home": "Gomora United",
@@ -1262,7 +1262,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "45'"
+      "minute": "47'"
     },
     {
       "home": "The Bees",
@@ -1286,7 +1286,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "45'"
+      "minute": "47'"
     }
   ],
   "fixtures": [
