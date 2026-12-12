@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-12T16:12:43+02:00",
+  "updated": "2026-12-12T16:15:23+02:00",
   "log": [
     {
       "pos": 1,
@@ -1250,7 +1250,7 @@
       "home_score": 1,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "42'"
+      "minute": "45'"
     },
     {
       "home": "Gomora United",
@@ -1262,7 +1262,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "39'"
+      "minute": "42'"
     },
     {
       "home": "The Bees",
@@ -1274,19 +1274,22 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "32'"
-    }
-  ],
-  "fixtures": [
+      "minute": "35'"
+    },
     {
       "home": "Upington City",
       "away": "Lerumo Lions",
       "date": "2026-12-12T15:30:00+02:00",
       "venue": "Mxolisi Dicky Jacobs Stadium, Upington",
-      "status": "NS",
       "match_id": "3019791",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019791"
-    },
+      "url": "https://www.psl.co.za/matchcentre/detail/3019791",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "35'"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Venda Football Club",
       "away": "NWU FC",
