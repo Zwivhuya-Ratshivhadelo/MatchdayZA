@@ -4,7 +4,7 @@
   "short": "Carling Knockout",
   "league": false,
   "source": "https://www.psl.co.za/tournament/carling-knockout",
-  "updated": "2026-12-12T14:15:26+02:00",
+  "updated": "2026-12-12T17:56:13+02:00",
   "log": [],
   "results": [
     {
@@ -251,12 +251,12 @@
     {
       "home": "Orlando Pirates",
       "away": "Kaizer Chiefs",
-      "date": "2026-12-12T15:30:00+02:00",
+      "date": "2026-12-12",
       "venue": "Moses Mabhida Stadium, Durban",
-      "match_id": "2674044",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674044",
+      "match_id": "2700394",
+      "url": "https://www.psl.co.za/matchcentre/detail/2700394-orlando-pirates-vs-kaizer-chiefs",
       "latest": "90+6' Full time",
-      "home_score": 2,
+      "home_score": 3,
       "away_score": 1,
       "status": "FT"
     }

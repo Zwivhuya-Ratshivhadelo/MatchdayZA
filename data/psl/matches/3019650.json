@@ -3,12 +3,13 @@
   "comp": "national-first-division",
   "home": "The Bees",
   "away": "University of Pretoria",
-  "updated": "2026-12-12T17:30:46+02:00",
+  "updated": "2026-12-12T17:56:19+02:00",
   "home_score": 3,
   "away_score": 0,
   "status": "FT",
   "minute": null,
+  "events": [],
   "stats": [],
   "lineups": [],
-  "events": []
+  "tried365": true
 }

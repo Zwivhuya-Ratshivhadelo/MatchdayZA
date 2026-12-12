@@ -4,36 +4,36 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-12T17:55:53+02:00",
+  "updated": "2026-12-12T17:56:19+02:00",
   "log": [
     {
       "pos": 1,
       "team": "Real Native FC",
       "club": "Real_Native_FC",
-      "p": 13,
-      "w": 9,
+      "p": 14,
+      "w": 10,
       "d": 2,
       "l": 2,
-      "pts": 29
+      "pts": 32
     },
     {
       "pos": 2,
       "team": "Lerumo Lions",
       "club": "Lerumo_Lions",
-      "p": 13,
+      "p": 14,
       "w": 8,
-      "d": 3,
+      "d": 4,
       "l": 2,
-      "pts": 27
+      "pts": 28
     },
     {
       "pos": 3,
       "team": "Hope FC",
       "club": "Hope_FC",
-      "p": 13,
+      "p": 14,
       "w": 8,
       "d": 2,
-      "l": 3,
+      "l": 4,
       "pts": 26
     },
     {
@@ -50,11 +50,11 @@
       "pos": 5,
       "team": "Magesi FC",
       "club": "Magesi_FC",
-      "p": 13,
-      "w": 6,
+      "p": 14,
+      "w": 7,
       "d": 4,
       "l": 3,
-      "pts": 22
+      "pts": 25
     },
     {
       "pos": 6,
@@ -80,44 +80,54 @@
       "pos": 8,
       "team": "Upington City",
       "club": "Upington_City",
-      "p": 13,
+      "p": 14,
       "w": 5,
-      "d": 4,
+      "d": 5,
       "l": 4,
-      "pts": 19
+      "pts": 20
     },
     {
       "pos": 9,
       "team": "NWU FC",
       "club": "NWU_FC",
-      "p": 13,
+      "p": 14,
       "w": 4,
       "d": 6,
-      "l": 3,
+      "l": 4,
       "pts": 18
     },
     {
       "pos": 10,
-      "team": "Gomora United",
-      "club": "Gomora_United",
-      "p": 13,
+      "team": "Venda Football Club",
+      "club": "Venda_Football_Club",
+      "p": 14,
       "w": 3,
       "d": 5,
-      "l": 5,
+      "l": 6,
       "pts": 14
     },
     {
       "pos": 11,
       "team": "The Bees",
       "club": "The_Bees",
-      "p": 13,
+      "p": 14,
       "w": 4,
-      "d": 1,
+      "d": 2,
       "l": 8,
-      "pts": 13
+      "pts": 14
     },
     {
       "pos": 12,
+      "team": "Gomora United",
+      "club": "Gomora_United",
+      "p": 14,
+      "w": 3,
+      "d": 5,
+      "l": 6,
+      "pts": 14
+    },
+    {
+      "pos": 13,
       "team": "Midlands Wanderers",
       "club": "Midlands_Wanderers",
       "p": 14,
@@ -127,7 +137,7 @@
       "pts": 13
     },
     {
-      "pos": 13,
+      "pos": 14,
       "team": "Orbit College FC",
       "club": "Orbit_College_FC",
       "p": 14,
@@ -137,24 +147,14 @@
       "pts": 11
     },
     {
-      "pos": 14,
-      "team": "Venda Football Club",
-      "club": "Venda_Football_Club",
-      "p": 13,
-      "w": 2,
-      "d": 5,
-      "l": 6,
-      "pts": 11
-    },
-    {
       "pos": 15,
       "team": "University of Pretoria",
       "club": "University_of_Pretoria",
-      "p": 13,
+      "p": 14,
       "w": 2,
-      "d": 4,
+      "d": 5,
       "l": 7,
-      "pts": 10
+      "pts": 11
     },
     {
       "pos": 16,
@@ -1261,8 +1261,7 @@
       "url": "https://www.psl.co.za/matchcentre/detail/3019721",
       "home_score": 0,
       "away_score": 2,
-      "status": "FT",
-      "minute": "90'"
+      "status": "FT"
     },
     {
       "home": "The Bees",
@@ -1273,8 +1272,7 @@
       "url": "https://www.psl.co.za/matchcentre/detail/3019650",
       "home_score": 3,
       "away_score": 0,
-      "status": "FT",
-      "minute": "90'"
+      "status": "FT"
     },
     {
       "home": "Upington City",
@@ -1285,8 +1283,7 @@
       "url": "https://www.psl.co.za/matchcentre/detail/3019791",
       "home_score": 0,
       "away_score": 1,
-      "status": "FT",
-      "minute": "90'"
+      "status": "FT"
     }
   ],
   "fixtures": [
