@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-12-13T23:00:33+02:00",
+  "updated": "2026-12-14T00:04:08+02:00",
   "log": [],
   "groups": [
     {
@@ -1811,7 +1811,7 @@
       "date": "2026-12-18T21:00:00+02:00",
       "match_id": "c4886676",
       "status": "NS",
-      "venue": "Stade olympique Hammadi-Agrebi"
+      "venue": "Stade Olympique Hammadi Agrebi"
     },
     {
       "home": "Zamalek SC",
@@ -1827,7 +1827,7 @@
       "date": "2026-12-19T18:00:00+02:00",
       "match_id": "c4886675",
       "status": "NS",
-      "venue": "Stade olympique Hammadi-Agrebi"
+      "venue": "Stade Olympique Hammadi Agrebi"
     },
     {
       "home": "Maghreb Fès",
