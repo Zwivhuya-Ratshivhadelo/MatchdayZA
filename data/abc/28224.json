@@ -5,7 +5,7 @@
   "name": "EC Inland Stream",
   "slug": "ec-inland-stream",
   "source": "https://inqaku.com/leagues/view/?season_id=17741&stream_id=28224",
-  "updated": "2026-12-13T06:00:40+02:00",
+  "updated": "2026-12-13T12:00:42+02:00",
   "log": [
     {
       "pos": 1,
@@ -58,14 +58,14 @@
     {
       "pos": 5,
       "team": "Bush Bucks FC",
-      "p": 8,
+      "p": 9,
       "w": 3,
-      "d": 3,
+      "d": 4,
       "l": 2,
-      "gf": 10,
-      "ga": 11,
+      "gf": 12,
+      "ga": 13,
       "gd": -1,
-      "pts": 12
+      "pts": 13
     },
     {
       "pos": 6,
@@ -94,38 +94,38 @@
     {
       "pos": 8,
       "team": "SA Spear of the Nation FC",
-      "p": 8,
+      "p": 9,
       "w": 1,
-      "d": 2,
+      "d": 3,
       "l": 5,
-      "gf": 3,
-      "ga": 15,
+      "gf": 5,
+      "ga": 17,
       "gd": -12,
-      "pts": 5
+      "pts": 6
     },
     {
       "pos": 9,
       "team": "University of Fort Hare FC",
-      "p": 8,
+      "p": 9,
       "w": 0,
-      "d": 3,
+      "d": 4,
       "l": 5,
-      "gf": 8,
-      "ga": 14,
+      "gf": 9,
+      "ga": 15,
       "gd": -6,
-      "pts": 3
+      "pts": 4
     },
     {
       "pos": 10,
       "team": "Amaxesibe FC",
-      "p": 8,
+      "p": 9,
       "w": 0,
-      "d": 1,
+      "d": 2,
       "l": 7,
-      "gf": 1,
-      "ga": 11,
+      "gf": 2,
+      "ga": 12,
       "gd": -10,
-      "pts": 1
+      "pts": 2
     }
   ],
   "results": [
@@ -555,6 +555,26 @@
       "match_no": 42,
       "url": "https://inqaku.com/match/view?stream_id=28224&match_no=42&s=l",
       "date": "2026-12-05",
+      "home_score": 2,
+      "away_score": 2,
+      "status": "FT"
+    },
+    {
+      "home": "University of Fort Hare FC",
+      "away": "Amaxesibe FC",
+      "match_no": 37,
+      "url": "https://inqaku.com/match/view?stream_id=28224&match_no=37&s=l",
+      "date": "2026-12-11",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "SA Spear of the Nation FC",
+      "away": "Bush Bucks FC",
+      "match_no": 1,
+      "url": "https://inqaku.com/match/view?stream_id=28224&match_no=1&s=l",
+      "date": "2026-12-12",
       "home_score": 2,
       "away_score": 2,
       "status": "FT"

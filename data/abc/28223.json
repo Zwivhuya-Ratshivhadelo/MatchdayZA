@@ -5,7 +5,7 @@
   "name": "EC Coastal Stream",
   "slug": "ec-coastal-stream",
   "source": "https://inqaku.com/leagues/view/?season_id=17741&stream_id=28223",
-  "updated": "2026-12-13T06:00:36+02:00",
+  "updated": "2026-12-13T12:00:38+02:00",
   "log": [
     {
       "pos": 1,
@@ -93,26 +93,26 @@
     },
     {
       "pos": 8,
-      "team": "Prides AFC",
+      "team": "Sundays River Valley Academy",
       "p": 8,
-      "w": 1,
+      "w": 2,
       "d": 1,
-      "l": 6,
-      "gf": 9,
-      "ga": 18,
-      "gd": -9,
-      "pts": 4
+      "l": 5,
+      "gf": 4,
+      "ga": 15,
+      "gd": -11,
+      "pts": 7
     },
     {
       "pos": 9,
-      "team": "Sundays River Valley Academy",
-      "p": 7,
+      "team": "Prides AFC",
+      "p": 9,
       "w": 1,
       "d": 1,
-      "l": 5,
-      "gf": 2,
-      "ga": 14,
-      "gd": -12,
+      "l": 7,
+      "gf": 10,
+      "ga": 20,
+      "gd": -10,
       "pts": 4
     },
     {
@@ -565,6 +565,16 @@
       "match_no": 41,
       "url": "https://inqaku.com/match/view?stream_id=28223&match_no=41&s=l",
       "date": "2026-12-05",
+      "home_score": 2,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Sundays River Valley Academy",
+      "away": "Prides AFC",
+      "match_no": 8,
+      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=8&s=l",
+      "date": "2026-12-12",
       "home_score": 2,
       "away_score": 1,
       "status": "FT"
