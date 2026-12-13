@@ -5,7 +5,7 @@
   "name": "NW Stream A",
   "slug": "nw-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17733&stream_id=28492",
-  "updated": "2026-12-12T22:01:35+02:00",
+  "updated": "2026-12-13T06:01:31+02:00",
   "log": [
     {
       "pos": 1,
@@ -815,54 +815,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Mogopela Wonderous",
-      "away": "Mphehli United",
-      "match_no": 67,
-      "url": "https://inqaku.com/match/view?stream_id=28492&match_no=67&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Nkamodira",
-      "away": "Mafikeng Rocks",
-      "match_no": 68,
-      "url": "https://inqaku.com/match/view?stream_id=28492&match_no=68&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Indomitable Lions FC",
-      "away": "Orkney Young Zebras Academy",
-      "match_no": 69,
-      "url": "https://inqaku.com/match/view?stream_id=28492&match_no=69&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Montshioa Swallows FC",
-      "away": "The B Boys Academy",
-      "match_no": 70,
-      "url": "https://inqaku.com/match/view?stream_id=28492&match_no=70&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "FC Milan",
-      "away": "Gm5 United",
-      "match_no": 71,
-      "url": "https://inqaku.com/match/view?stream_id=28492&match_no=71&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Stilfontein Real Hearts FC",
-      "away": "Golden Palace FC",
-      "match_no": 72,
-      "url": "https://inqaku.com/match/view?stream_id=28492&match_no=72&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Mphehli United",
       "away": "Nkamodira",

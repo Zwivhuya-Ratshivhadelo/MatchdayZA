@@ -5,7 +5,7 @@
   "name": "MP Stream B",
   "slug": "mp-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17712&stream_id=27909",
-  "updated": "2026-12-12T22:01:30+02:00",
+  "updated": "2026-12-13T06:01:26+02:00",
   "log": [
     {
       "pos": 1,
@@ -743,70 +743,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Sibange Young Bucks FC",
-      "away": "Acornhoek United FC",
-      "match_no": 66,
-      "url": "https://inqaku.com/match/view?stream_id=27909&match_no=66&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Oriental Spurs FC",
-      "away": "Zebras FC",
-      "match_no": 67,
-      "url": "https://inqaku.com/match/view?stream_id=27909&match_no=67&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Luthuli Brigades FC",
-      "away": "Dankie Son FC",
-      "match_no": 68,
-      "url": "https://inqaku.com/match/view?stream_id=27909&match_no=68&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Liver Brothers FC",
-      "away": "Fernie Battalion FC",
-      "match_no": 69,
-      "url": "https://inqaku.com/match/view?stream_id=27909&match_no=69&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "KaMhlushwa Real Madrid",
-      "away": "Junior Callies FC",
-      "match_no": 70,
-      "url": "https://inqaku.com/match/view?stream_id=27909&match_no=70&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Liver Brothers FC",
-      "away": "Luthuli Brigades FC",
-      "match_no": 5,
-      "url": "https://inqaku.com/match/view?stream_id=27909&match_no=5&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "KaMhlushwa Real Madrid",
-      "away": "Dankie Son FC",
-      "match_no": 19,
-      "url": "https://inqaku.com/match/view?stream_id=27909&match_no=19&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Fernie Battalion FC",
-      "away": "Acornhoek United FC",
-      "match_no": 46,
-      "url": "https://inqaku.com/match/view?stream_id=27909&match_no=46&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Dankie Son FC",
       "away": "Matsulu Chelsea FC",

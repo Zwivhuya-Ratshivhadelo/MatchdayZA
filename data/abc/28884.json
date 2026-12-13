@@ -5,91 +5,91 @@
   "name": "NC Stream A",
   "slug": "nc-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17734&stream_id=28884",
-  "updated": "2026-12-12T22:01:44+02:00",
+  "updated": "2026-12-13T06:01:40+02:00",
   "log": [
     {
       "pos": 1,
-      "team": "Kakamas Juventus",
-      "p": 5,
-      "w": 5,
+      "team": "NC Professionals FC",
+      "p": 7,
+      "w": 6,
       "d": 0,
-      "l": 0,
-      "gf": 19,
+      "l": 1,
+      "gf": 21,
       "ga": 3,
-      "gd": 16,
-      "pts": 15
+      "gd": 18,
+      "pts": 18
     },
     {
       "pos": 2,
-      "team": "NC Professionals FC",
+      "team": "Kakamas Juventus",
       "p": 6,
       "w": 5,
-      "d": 0,
-      "l": 1,
-      "gf": 18,
-      "ga": 3,
-      "gd": 15,
-      "pts": 15
+      "d": 1,
+      "l": 0,
+      "gf": 20,
+      "ga": 4,
+      "gd": 16,
+      "pts": 16
     },
     {
       "pos": 3,
       "team": "Postmasburg FC",
-      "p": 6,
+      "p": 7,
       "w": 4,
-      "d": 2,
+      "d": 3,
       "l": 0,
-      "gf": 10,
-      "ga": 2,
+      "gf": 11,
+      "ga": 3,
       "gd": 8,
-      "pts": 14
+      "pts": 15
     },
     {
       "pos": 4,
       "team": "Amalawus FC",
-      "p": 5,
-      "w": 3,
+      "p": 6,
+      "w": 4,
       "d": 0,
       "l": 2,
-      "gf": 9,
+      "gf": 11,
       "ga": 9,
-      "gd": 0,
-      "pts": 9
+      "gd": 2,
+      "pts": 12
     },
     {
       "pos": 5,
       "team": "Osk Eagles FC",
-      "p": 6,
+      "p": 7,
       "w": 3,
-      "d": 0,
+      "d": 1,
       "l": 3,
-      "gf": 10,
-      "ga": 20,
+      "gf": 11,
+      "ga": 21,
       "gd": -10,
-      "pts": 9
+      "pts": 10
     },
     {
       "pos": 6,
-      "team": "Tsantsabane Stars",
-      "p": 6,
+      "team": "Matjieskloof City FC",
+      "p": 7,
       "w": 2,
       "d": 1,
-      "l": 3,
-      "gf": 5,
+      "l": 4,
+      "gf": 9,
       "ga": 8,
-      "gd": -3,
+      "gd": 1,
       "pts": 7
     },
     {
       "pos": 7,
-      "team": "Kakamas United FC",
-      "p": 5,
-      "w": 1,
-      "d": 3,
-      "l": 1,
-      "gf": 8,
-      "ga": 6,
-      "gd": 2,
-      "pts": 6
+      "team": "Tsantsabane Stars",
+      "p": 7,
+      "w": 2,
+      "d": 1,
+      "l": 4,
+      "gf": 5,
+      "ga": 10,
+      "gd": -5,
+      "pts": 7
     },
     {
       "pos": 8,
@@ -105,27 +105,27 @@
     },
     {
       "pos": 9,
-      "team": "Matjieskloof City FC",
+      "team": "Kakamas United FC",
       "p": 6,
       "w": 1,
-      "d": 1,
-      "l": 4,
-      "gf": 4,
-      "ga": 8,
-      "gd": -4,
-      "pts": 4
+      "d": 3,
+      "l": 2,
+      "gf": 8,
+      "ga": 11,
+      "gd": -3,
+      "pts": 6
     },
     {
       "pos": 10,
       "team": "Kakamas Sundowns",
-      "p": 6,
+      "p": 7,
       "w": 1,
-      "d": 1,
+      "d": 2,
       "l": 4,
-      "gf": 6,
-      "ga": 14,
+      "gf": 7,
+      "ga": 15,
       "gd": -8,
-      "pts": 4
+      "pts": 5
     },
     {
       "pos": 11,
@@ -142,13 +142,13 @@
     {
       "pos": 12,
       "team": "Rasta Far Eagles FC",
-      "p": 2,
+      "p": 3,
       "w": 0,
       "d": 0,
-      "l": 2,
+      "l": 3,
       "gf": 0,
-      "ga": 3,
-      "gd": -3,
+      "ga": 6,
+      "gd": -6,
       "pts": 0
     }
   ],
@@ -472,57 +472,59 @@
       "home_score": 1,
       "away_score": 1,
       "status": "FT"
-    }
-  ],
-  "fixtures": [
-    {
-      "home": "Upington Tornado",
-      "away": "Olympics",
-      "match_no": 41,
-      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=41&s=l",
-      "date": "2026-12-12T14:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Matjieskloof City FC",
-      "away": "Kakamas United FC",
-      "match_no": 37,
-      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=37&s=l",
-      "date": "2026-12-12T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Osk Eagles FC",
-      "away": "Kakamas Sundowns",
-      "match_no": 38,
-      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=38&s=l",
-      "date": "2026-12-12T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Postmasburg FC",
-      "away": "Kakamas Juventus",
-      "match_no": 39,
-      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=39&s=l",
-      "date": "2026-12-12T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "NC Professionals FC",
-      "away": "Rasta Far Eagles FC",
-      "match_no": 40,
-      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=40&s=l",
-      "date": "2026-12-12T16:00:00+02:00",
-      "status": "NS"
     },
     {
       "home": "Amalawus FC",
       "away": "Tsantsabane Stars",
       "match_no": 42,
       "url": "https://inqaku.com/match/view?stream_id=28884&match_no=42&s=l",
-      "date": "2026-12-12T16:00:00+02:00",
-      "status": "NS"
+      "date": "2026-12-12",
+      "home_score": 2,
+      "away_score": 0,
+      "status": "FT"
     },
+    {
+      "home": "NC Professionals FC",
+      "away": "Rasta Far Eagles FC",
+      "match_no": 40,
+      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=40&s=l",
+      "date": "2026-12-12",
+      "home_score": 3,
+      "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Postmasburg FC",
+      "away": "Kakamas Juventus",
+      "match_no": 39,
+      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=39&s=l",
+      "date": "2026-12-12",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Osk Eagles FC",
+      "away": "Kakamas Sundowns",
+      "match_no": 38,
+      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=38&s=l",
+      "date": "2026-12-12",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Matjieskloof City FC",
+      "away": "Kakamas United FC",
+      "match_no": 37,
+      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=37&s=l",
+      "date": "2026-12-12",
+      "home_score": 5,
+      "away_score": 0,
+      "status": "FT"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Rasta Far Eagles FC",
       "away": "Amalawus FC",

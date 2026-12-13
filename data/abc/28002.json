@@ -5,7 +5,7 @@
   "name": "WC Stream A",
   "slug": "wc-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17738&stream_id=28002",
-  "updated": "2026-12-12T22:01:53+02:00",
+  "updated": "2026-12-13T06:01:49+02:00",
   "log": [
     {
       "pos": 1,
@@ -865,38 +865,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Cape Town Spurs",
-      "away": "Young Bafana",
-      "match_no": 3,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=3&s=l",
-      "date": "2026-12-12T14:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Harambee FC",
-      "away": "Inter City FFC",
-      "match_no": 1,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=1&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "HBU FC",
-      "away": "Ikapa Sporting FC",
-      "match_no": 4,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=4&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "FN Rangers",
-      "away": "Seaside Spurs FC",
-      "match_no": 5,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=5&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Saxon Rovers FC",
       "away": "Santos FC",

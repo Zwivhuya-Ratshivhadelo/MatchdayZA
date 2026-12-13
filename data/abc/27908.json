@@ -5,7 +5,7 @@
   "name": "MP Stream A",
   "slug": "mp-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17712&stream_id=27908",
-  "updated": "2026-12-12T22:01:26+02:00",
+  "updated": "2026-12-13T06:01:22+02:00",
   "log": [
     {
       "pos": 1,
@@ -947,54 +947,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Shimadel Football Club",
-      "away": "Home Defenders",
-      "match_no": 81,
-      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=81&s=l",
-      "date": "2026-12-12T13:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Witbank City Lads FC",
-      "away": "Carolina Young Boys FC",
-      "match_no": 79,
-      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=79&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Mjali All Stars",
-      "away": "Home Culture Express FC",
-      "match_no": 80,
-      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=80&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Secunda M Stars FC",
-      "away": "Kwandebele United FC",
-      "match_no": 82,
-      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=82&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Phezulu FC",
-      "away": "Armory Football Club",
-      "match_no": 83,
-      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=83&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Phaphama Football Club",
-      "away": "Middelburg United",
-      "match_no": 84,
-      "url": "https://inqaku.com/match/view?stream_id=27908&match_no=84&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Kwandebele United FC",
       "away": "Phaphama Football Club",

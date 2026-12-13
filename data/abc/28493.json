@@ -5,7 +5,7 @@
   "name": "NW Stream B",
   "slug": "nw-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17733&stream_id=28493",
-  "updated": "2026-12-12T22:01:40+02:00",
+  "updated": "2026-12-13T06:01:35+02:00",
   "log": [
     {
       "pos": 1,
@@ -805,54 +805,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Army Rockets FC",
-      "away": "NWU Tawana FC",
-      "match_no": 67,
-      "url": "https://inqaku.com/match/view?stream_id=28493&match_no=67&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Kgositlile FC",
-      "away": "Spain FC",
-      "match_no": 68,
-      "url": "https://inqaku.com/match/view?stream_id=28493&match_no=68&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Cheeky Boys FC",
-      "away": "Debunkers FC",
-      "match_no": 69,
-      "url": "https://inqaku.com/match/view?stream_id=28493&match_no=69&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Queenkay Stars FC",
-      "away": "Real Movers FC",
-      "match_no": 70,
-      "url": "https://inqaku.com/match/view?stream_id=28493&match_no=70&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Thames FC",
-      "away": "Bokone NW FC",
-      "match_no": 71,
-      "url": "https://inqaku.com/match/view?stream_id=28493&match_no=71&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Mavabaza United Football Club",
-      "away": "NW Signal FC",
-      "match_no": 72,
-      "url": "https://inqaku.com/match/view?stream_id=28493&match_no=72&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "NWU Tawana FC",
       "away": "Kgositlile FC",

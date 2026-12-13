@@ -5,7 +5,7 @@
   "name": "FS Group 1A",
   "slug": "fs-group-1a",
   "source": "https://inqaku.com/leagues/view/?season_id=17713&stream_id=28594",
-  "updated": "2026-12-12T22:00:49+02:00",
+  "updated": "2026-12-13T06:00:45+02:00",
   "log": [
     {
       "pos": 1,
@@ -429,38 +429,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Remember Elite Soccer Academy",
-      "away": "Young Boys FC",
-      "match_no": 37,
-      "url": "https://inqaku.com/match/view?stream_id=28594&match_no=37&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Tower United",
-      "away": "Motsomotle FC",
-      "match_no": 38,
-      "url": "https://inqaku.com/match/view?stream_id=28594&match_no=38&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Elite Athletics FC",
-      "away": "Central University of FS",
-      "match_no": 39,
-      "url": "https://inqaku.com/match/view?stream_id=28594&match_no=39&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Mkabadeli Heroes FC",
-      "away": "Harmony FC",
-      "match_no": 40,
-      "url": "https://inqaku.com/match/view?stream_id=28594&match_no=40&s=l",
-      "date": "2026-12-12T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Young Boys FC",
       "away": "Elite Athletics FC",

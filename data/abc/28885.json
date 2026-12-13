@@ -5,19 +5,19 @@
   "name": "NC Stream B",
   "slug": "nc-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17734&stream_id=28885",
-  "updated": "2026-12-12T22:01:49+02:00",
+  "updated": "2026-12-13T06:01:44+02:00",
   "log": [
     {
       "pos": 1,
       "team": "Gaza United FC",
-      "p": 6,
-      "w": 5,
+      "p": 7,
+      "w": 6,
       "d": 0,
       "l": 1,
-      "gf": 15,
+      "gf": 17,
       "ga": 3,
-      "gd": 12,
-      "pts": 15
+      "gd": 14,
+      "pts": 18
     },
     {
       "pos": 2,
@@ -33,78 +33,90 @@
     },
     {
       "pos": 3,
-      "team": "Skema Unite FC",
-      "p": 6,
+      "team": "Bovua FC",
+      "p": 7,
       "w": 4,
-      "d": 0,
+      "d": 1,
       "l": 2,
-      "gf": 12,
-      "ga": 13,
-      "gd": -1,
-      "pts": 12
+      "gf": 13,
+      "ga": 8,
+      "gd": 5,
+      "pts": 13
     },
     {
       "pos": 4,
-      "team": "Bovua FC",
-      "p": 6,
-      "w": 3,
-      "d": 1,
-      "l": 2,
-      "gf": 12,
-      "ga": 8,
-      "gd": 4,
-      "pts": 10
+      "team": "Skema Unite FC",
+      "p": 7,
+      "w": 4,
+      "d": 0,
+      "l": 3,
+      "gf": 13,
+      "ga": 15,
+      "gd": -2,
+      "pts": 12
     },
     {
       "pos": 5,
       "team": "Pampierstad Express FC",
-      "p": 6,
+      "p": 7,
       "w": 3,
       "d": 1,
-      "l": 2,
+      "l": 3,
       "gf": 9,
-      "ga": 6,
-      "gd": 3,
+      "ga": 8,
+      "gd": 1,
       "pts": 10
     },
     {
       "pos": 6,
       "team": "United Rovers",
-      "p": 6,
+      "p": 7,
       "w": 3,
       "d": 1,
-      "l": 2,
-      "gf": 9,
-      "ga": 10,
-      "gd": -1,
+      "l": 3,
+      "gf": 11,
+      "ga": 13,
+      "gd": -2,
       "pts": 10
     },
     {
       "pos": 7,
       "team": "Ocean Swallows",
-      "p": 6,
-      "w": 2,
+      "p": 7,
+      "w": 3,
       "d": 0,
       "l": 4,
-      "gf": 16,
+      "gf": 18,
       "ga": 13,
-      "gd": 3,
-      "pts": 6
+      "gd": 5,
+      "pts": 9
     },
     {
       "pos": 8,
       "team": "Destiny United FC",
-      "p": 3,
-      "w": 1,
+      "p": 4,
+      "w": 2,
       "d": 1,
       "l": 1,
-      "gf": 5,
-      "ga": 5,
-      "gd": 0,
-      "pts": 4
+      "gf": 7,
+      "ga": 6,
+      "gd": 1,
+      "pts": 7
     },
     {
       "pos": 9,
+      "team": "Saints FC",
+      "p": 7,
+      "w": 2,
+      "d": 0,
+      "l": 5,
+      "gf": 8,
+      "ga": 19,
+      "gd": -11,
+      "pts": 6
+    },
+    {
+      "pos": 10,
       "team": "SPU FC",
       "p": 5,
       "w": 1,
@@ -116,38 +128,26 @@
       "pts": 4
     },
     {
-      "pos": 10,
+      "pos": 11,
       "team": "G Stasie FC",
-      "p": 6,
+      "p": 7,
       "w": 1,
       "d": 1,
-      "l": 4,
+      "l": 5,
       "gf": 4,
-      "ga": 9,
-      "gd": -5,
+      "ga": 11,
+      "gd": -7,
       "pts": 4
     },
     {
-      "pos": 11,
-      "team": "Psd FC",
-      "p": 5,
-      "w": 1,
-      "d": 0,
-      "l": 4,
-      "gf": 1,
-      "ga": 12,
-      "gd": -11,
-      "pts": 3
-    },
-    {
       "pos": 12,
-      "team": "Saints FC",
+      "team": "Psd FC",
       "p": 6,
       "w": 1,
       "d": 0,
       "l": 5,
-      "gf": 5,
-      "ga": 17,
+      "gf": 1,
+      "ga": 13,
       "gd": -12,
       "pts": 3
     }
@@ -492,57 +492,59 @@
       "home_score": 9,
       "away_score": 0,
       "status": "FT"
-    }
-  ],
-  "fixtures": [
-    {
-      "home": "Saints FC",
-      "away": "United Rovers",
-      "match_no": 37,
-      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=37&s=l",
-      "date": "2026-12-12T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Ocean Swallows",
-      "away": "G Stasie FC",
-      "match_no": 38,
-      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=38&s=l",
-      "date": "2026-12-12T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Psd FC",
-      "away": "Bovua FC",
-      "match_no": 39,
-      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=39&s=l",
-      "date": "2026-12-12T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Pampierstad Express FC",
-      "away": "Gaza United FC",
-      "match_no": 40,
-      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=40&s=l",
-      "date": "2026-12-12T16:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Jacksa Spears FC",
-      "away": "SPU FC",
-      "match_no": 41,
-      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=41&s=l",
-      "date": "2026-12-12T16:00:00+02:00",
-      "status": "NS"
     },
     {
       "home": "Skema Unite FC",
       "away": "Destiny United FC",
       "match_no": 42,
       "url": "https://inqaku.com/match/view?stream_id=28885&match_no=42&s=l",
-      "date": "2026-12-12T17:00:00+02:00",
-      "status": "NS"
+      "date": "2026-12-12",
+      "home_score": 1,
+      "away_score": 2,
+      "status": "FT"
     },
+    {
+      "home": "Pampierstad Express FC",
+      "away": "Gaza United FC",
+      "match_no": 40,
+      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=40&s=l",
+      "date": "2026-12-12",
+      "home_score": 0,
+      "away_score": 2,
+      "status": "FT"
+    },
+    {
+      "home": "Psd FC",
+      "away": "Bovua FC",
+      "match_no": 39,
+      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=39&s=l",
+      "date": "2026-12-12",
+      "home_score": 0,
+      "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Ocean Swallows",
+      "away": "G Stasie FC",
+      "match_no": 38,
+      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=38&s=l",
+      "date": "2026-12-12",
+      "home_score": 2,
+      "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Saints FC",
+      "away": "United Rovers",
+      "match_no": 37,
+      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=37&s=l",
+      "date": "2026-12-12",
+      "home_score": 3,
+      "away_score": 2,
+      "status": "FT"
+    }
+  ],
+  "fixtures": [
     {
       "home": "G Stasie FC",
       "away": "Saints FC",
