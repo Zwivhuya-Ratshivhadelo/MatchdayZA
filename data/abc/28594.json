@@ -5,19 +5,19 @@
   "name": "FS Group 1A",
   "slug": "fs-group-1a",
   "source": "https://inqaku.com/leagues/view/?season_id=17713&stream_id=28594",
-  "updated": "2026-12-14T12:00:52+02:00",
+  "updated": "2026-12-14T18:00:50+02:00",
   "log": [
     {
       "pos": 1,
       "team": "Tower United",
-      "p": 7,
-      "w": 6,
+      "p": 8,
+      "w": 7,
       "d": 1,
       "l": 0,
-      "gf": 19,
-      "ga": 3,
-      "gd": 16,
-      "pts": 19
+      "gf": 21,
+      "ga": 4,
+      "gd": 17,
+      "pts": 22
     },
     {
       "pos": 2,
@@ -34,14 +34,14 @@
     {
       "pos": 3,
       "team": "Mkabadeli Heroes FC",
-      "p": 7,
+      "p": 8,
       "w": 3,
-      "d": 2,
+      "d": 3,
       "l": 2,
       "gf": 14,
       "ga": 9,
       "gd": 5,
-      "pts": 11
+      "pts": 12
     },
     {
       "pos": 4,
@@ -57,6 +57,18 @@
     },
     {
       "pos": 5,
+      "team": "Harmony FC",
+      "p": 8,
+      "w": 2,
+      "d": 4,
+      "l": 2,
+      "gf": 9,
+      "ga": 11,
+      "gd": -2,
+      "pts": 10
+    },
+    {
+      "pos": 6,
       "team": "Central University of FS",
       "p": 6,
       "w": 2,
@@ -68,51 +80,39 @@
       "pts": 9
     },
     {
-      "pos": 6,
-      "team": "Motsomotle FC",
-      "p": 7,
-      "w": 2,
-      "d": 3,
-      "l": 2,
-      "gf": 9,
-      "ga": 9,
-      "gd": 0,
-      "pts": 9
-    },
-    {
       "pos": 7,
-      "team": "Harmony FC",
-      "p": 7,
+      "team": "Motsomotle FC",
+      "p": 8,
       "w": 2,
       "d": 3,
-      "l": 2,
-      "gf": 9,
+      "l": 3,
+      "gf": 10,
       "ga": 11,
-      "gd": -2,
+      "gd": -1,
       "pts": 9
     },
     {
       "pos": 8,
       "team": "Remember Elite Soccer Academy",
-      "p": 6,
-      "w": 1,
+      "p": 7,
+      "w": 2,
       "d": 0,
       "l": 5,
-      "gf": 5,
+      "gf": 8,
       "ga": 15,
-      "gd": -10,
-      "pts": 3
+      "gd": -7,
+      "pts": 6
     },
     {
       "pos": 9,
       "team": "Young Boys FC",
-      "p": 6,
+      "p": 7,
       "w": 0,
       "d": 1,
-      "l": 5,
+      "l": 6,
       "gf": 3,
-      "ga": 16,
-      "gd": -13,
+      "ga": 19,
+      "gd": -16,
       "pts": 1
     }
   ],
@@ -425,6 +425,36 @@
       "date": "2026-12-05",
       "home_score": 2,
       "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Remember Elite Soccer Academy",
+      "away": "Young Boys FC",
+      "match_no": 37,
+      "url": "https://inqaku.com/match/view?stream_id=28594&match_no=37&s=l",
+      "date": "2026-12-11",
+      "home_score": 3,
+      "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Mkabadeli Heroes FC",
+      "away": "Harmony FC",
+      "match_no": 40,
+      "url": "https://inqaku.com/match/view?stream_id=28594&match_no=40&s=l",
+      "date": "2026-12-12",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Tower United",
+      "away": "Motsomotle FC",
+      "match_no": 38,
+      "url": "https://inqaku.com/match/view?stream_id=28594&match_no=38&s=l",
+      "date": "2026-12-12",
+      "home_score": 2,
+      "away_score": 1,
       "status": "FT"
     }
   ],
