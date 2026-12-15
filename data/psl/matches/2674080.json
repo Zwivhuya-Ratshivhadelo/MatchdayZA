@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Kaizer Chiefs",
   "away": "TS Galaxy",
-  "updated": "2026-12-15T20:49:21+02:00",
+  "updated": "2026-12-15T20:51:40+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
   "minute": "61'",
   "events": [
+    {
+      "minute": "61'",
+      "type": "yellow",
+      "player": "Mlungisi Mbunjana",
+      "team": "TS Galaxy"
+    },
     {
       "minute": "61'",
       "type": "yellow",
@@ -61,7 +67,7 @@
     },
     {
       "label": "Corners",
-      "home": "3",
+      "home": "4",
       "away": "3"
     },
     {
@@ -72,7 +78,7 @@
     {
       "label": "Fouls",
       "home": "10",
-      "away": "9"
+      "away": "10"
     },
     {
       "label": "Yellow Cards",

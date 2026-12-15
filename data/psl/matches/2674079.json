@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Durban City",
   "away": "Marumo Gallants",
-  "updated": "2026-12-15T20:49:20+02:00",
+  "updated": "2026-12-15T20:51:39+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "59'",
+  "minute": "60'",
   "events": [
     {
       "minute": "59'",
@@ -66,12 +66,12 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "6",
+      "home": "7",
       "away": "5"
     },
     {
       "label": "Shots on target",
-      "home": "1",
+      "home": "2",
       "away": "2"
     },
     {
