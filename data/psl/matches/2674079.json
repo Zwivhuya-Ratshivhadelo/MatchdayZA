@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Durban City",
   "away": "Marumo Gallants",
-  "updated": "2026-12-15T20:30:43+02:00",
+  "updated": "2026-12-15T20:33:02+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "45+3'",
+  "minute": "45'",
   "events": [
+    {
+      "minute": "45'",
+      "type": "sub",
+      "team": "Durban City",
+      "player_in": "Thabo Nodada",
+      "player_out": "Kyle Jurgens"
+    },
     {
       "minute": "45+3'",
       "type": "half_time"
