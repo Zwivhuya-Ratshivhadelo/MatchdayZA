@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-15T19:22:21+02:00",
+  "updated": "2026-12-15T19:32:40+02:00",
   "log": [
     {
       "pos": 1,
@@ -1259,6 +1259,71 @@
       "date": "2026-12-15T19:30:00+02:00",
       "venue": "Loftus Versfeld Stadium, Pretoria",
       "status": "FT"
+    },
+    {
+      "home": "Chippa United",
+      "away": "AmaZulu FC",
+      "date": "2026-12-15T19:30:00+02:00",
+      "venue": "Buffalo City Stadium, East London, South Africa",
+      "match_id": "2674074",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674074",
+      "latest": "0' Kick-off",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "0'"
+    },
+    {
+      "home": "Durban City",
+      "away": "Marumo Gallants",
+      "date": "2026-12-15T19:30:00+02:00",
+      "venue": "Chatsworth Stadium, Chatsworth",
+      "match_id": "2674079",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674079",
+      "latest": "0' Kick-off",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "1'"
+    },
+    {
+      "home": "Kaizer Chiefs",
+      "away": "TS Galaxy",
+      "date": "2026-12-15T19:30:00+02:00",
+      "venue": "Moses Mabhida Stadium, Durban",
+      "match_id": "2674080",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674080-kaizer-chiefs-vs-ts-galaxy",
+      "latest": "0' Kick-off",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "0'"
+    },
+    {
+      "home": "Kruger United",
+      "away": "Siwelele",
+      "date": "2026-12-15T19:30:00+02:00",
+      "venue": "Mbombela Stadium, Nelspruit",
+      "match_id": "2674075",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674075-kruger-united-vs-siwelele",
+      "latest": "0' Kick-off",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "0'"
+    },
+    {
+      "home": "Stellenbosch FC",
+      "away": "Milford FC",
+      "date": "2026-12-15T19:30:00+02:00",
+      "venue": "Danie Craven Stadium, Stellenbosch",
+      "match_id": "2674078",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674078",
+      "latest": "0' Kick-off",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "1'"
     }
   ],
   "fixtures": [
@@ -1268,51 +1333,6 @@
       "date": "2026-12-15",
       "venue": "Chippa United",
       "status": "NS"
-    },
-    {
-      "home": "Chippa United",
-      "away": "AmaZulu FC",
-      "date": "2026-12-15T19:30:00+02:00",
-      "venue": "Buffalo City Stadium, East London, South Africa",
-      "status": "NS",
-      "match_id": "2674074",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674074"
-    },
-    {
-      "home": "Durban City",
-      "away": "Marumo Gallants",
-      "date": "2026-12-15T19:30:00+02:00",
-      "venue": "Chatsworth Stadium, Chatsworth",
-      "status": "NS",
-      "match_id": "2674079",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674079"
-    },
-    {
-      "home": "Kaizer Chiefs",
-      "away": "TS Galaxy",
-      "date": "2026-12-15T19:30:00+02:00",
-      "venue": "Moses Mabhida Stadium, Durban",
-      "status": "NS",
-      "match_id": "2674080",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674080"
-    },
-    {
-      "home": "Kruger United",
-      "away": "Siwelele",
-      "date": "2026-12-15T19:30:00+02:00",
-      "venue": "Mbombela Stadium, Nelspruit",
-      "status": "NS",
-      "match_id": "2674075",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674075"
-    },
-    {
-      "home": "Stellenbosch FC",
-      "away": "Milford FC",
-      "date": "2026-12-15T19:30:00+02:00",
-      "venue": "Danie Craven Stadium, Stellenbosch",
-      "status": "NS",
-      "match_id": "2674078",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674078"
     },
     {
       "home": "Richards Bay",
