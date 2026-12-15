@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-15T21:03:15+02:00",
+  "updated": "2026-12-15T21:05:32+02:00",
   "log": [
     {
       "pos": 1,
@@ -1280,11 +1280,11 @@
       "venue": "Chatsworth Stadium, Chatsworth",
       "match_id": "2674079",
       "url": "https://www.psl.co.za/matchcentre/detail/2674079-durban-city-vs-marumo-gallants",
-      "latest": "72' Yellow card, Haashim Domingo (Durban City)",
+      "latest": "78' Sub, Durban City: Kabelo Mofokeng on for Mfanafuthi Mkhize",
       "home_score": 0,
-      "away_score": 1,
+      "away_score": 2,
       "status": "LIVE",
-      "minute": "74'"
+      "minute": "78'"
     },
     {
       "home": "Kaizer Chiefs",
@@ -1306,11 +1306,11 @@
       "venue": "Mbombela Stadium, Nelspruit",
       "match_id": "2674075",
       "url": "https://www.psl.co.za/matchcentre/detail/2674075-kruger-united-vs-siwelele",
-      "latest": "70' Goal, Maliele Pule (Siwelele)",
+      "latest": "76' Yellow card, Katlego Mohamme (Kruger United)",
       "home_score": 1,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "73'"
+      "minute": "76'"
     },
     {
       "home": "Stellenbosch FC",
@@ -1319,11 +1319,11 @@
       "venue": "Danie Craven Stadium, Stellenbosch",
       "match_id": "2674078",
       "url": "https://www.psl.co.za/matchcentre/detail/2674078-stellenbosch-fc-vs-milford-fc",
-      "latest": "66' Sub, Stellenbosch: Ashley Du Preez on for Adeyanju Lateef",
+      "latest": "73' Yellow card, Olwethu Cele (Milford)",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "72'"
+      "minute": "73'"
     }
   ],
   "fixtures": [

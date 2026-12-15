@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Siwelele",
-  "updated": "2026-12-15T21:03:13+02:00",
+  "updated": "2026-12-15T21:05:31+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "73'",
+  "minute": "76'",
   "events": [
+    {
+      "minute": "76'",
+      "type": "yellow",
+      "player": "Katlego Mohamme",
+      "team": "Kruger United"
+    },
     {
       "minute": "70'",
       "type": "goal",
@@ -113,12 +119,12 @@
     },
     {
       "label": "Fouls",
-      "home": "12",
+      "home": "13",
       "away": "8"
     },
     {
       "label": "Yellow Cards",
-      "home": "0",
+      "home": "1",
       "away": "1"
     },
     {
