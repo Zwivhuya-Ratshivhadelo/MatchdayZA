@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-15T21:26:13+02:00",
+  "updated": "2026-12-15T21:28:19+02:00",
   "log": [
     {
       "pos": 1,
@@ -1319,10 +1319,10 @@
       "venue": "Danie Craven Stadium, Stellenbosch",
       "match_id": "2674078",
       "url": "https://www.psl.co.za/matchcentre/detail/2674078-stellenbosch-fc-vs-milford-fc",
-      "latest": "81' Yellow card, Yanelisa Nomandela (Milford)",
+      "latest": "90+6' Full time",
       "home_score": 0,
       "away_score": 0,
-      "status": "LIVE",
+      "status": "FT",
       "minute": "90+4'"
     }
   ],

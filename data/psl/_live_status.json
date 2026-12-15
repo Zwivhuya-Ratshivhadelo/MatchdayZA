@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-15T21:26:09+02:00",
-  "links_found": 8,
+  "time": "2026-12-15T21:28:17+02:00",
+  "links_found": 7,
   "games": [
     {
       "game": "Chippa United v AmaZulu FC",
@@ -22,9 +22,7 @@
     },
     {
       "game": "Stellenbosch FC v Milford FC",
-      "kickoff": "2026-12-15T19:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674078-stellenbosch-fc-vs-milford-fc",
-      "page": "LIVE 0-0, line-ups 2"
+      "kickoff": "2026-12-15T19:30:00+02:00"
     }
   ]
 }
