@@ -3,12 +3,227 @@
   "comp": "betway-premiership",
   "home": "Kaizer Chiefs",
   "away": "TS Galaxy",
-  "updated": "2026-12-15T18:40:51+02:00",
+  "updated": "2026-12-15T18:51:26+02:00",
   "home_score": null,
   "away_score": null,
   "status": "NS",
   "minute": null,
   "events": [],
   "stats": [],
-  "lineups": []
+  "lineups": [
+    {
+      "team": "Kaizer Chiefs",
+      "starting": [
+        {
+          "no": "1",
+          "name": "Brandon Petersen",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "39",
+          "name": "Reeve Frosler",
+          "pos": "Defender"
+        },
+        {
+          "no": "84",
+          "name": "IM Ferreira Dos Santos",
+          "pos": "Defender"
+        },
+        {
+          "no": "4",
+          "name": "Zitha Kwinika",
+          "pos": "Defender"
+        },
+        {
+          "no": "48",
+          "name": "B Cross",
+          "pos": "Defender"
+        },
+        {
+          "no": "70",
+          "name": "L Phili",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "28",
+          "name": "M Vilakazi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "14",
+          "name": "E Mokwana",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "5",
+          "name": "S Mthethwa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "6",
+          "name": "Lebohang Maboe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "23",
+          "name": "Ethan Chislett",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "13",
+          "name": "Pule Mmodi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "42",
+          "name": "Thabo Moloisane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "2",
+          "name": "M Thabiso Monyane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "17",
+          "name": "Asenele Velebayi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "7",
+          "name": "M Shabalala",
+          "pos": "Substitute"
+        },
+        {
+          "no": "44",
+          "name": "Bruce Bvuma",
+          "pos": "Substitute"
+        },
+        {
+          "no": "74",
+          "name": "K Shinga",
+          "pos": "Substitute"
+        },
+        {
+          "no": "47",
+          "name": "W Duba",
+          "pos": "Substitute"
+        },
+        {
+          "no": "8",
+          "name": "Siphesihle Ndlovu",
+          "pos": "Substitute"
+        }
+      ]
+    },
+    {
+      "team": "TS Galaxy",
+      "starting": [
+        {
+          "no": "1",
+          "name": "S Maseti",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "24",
+          "name": "L Mathebula",
+          "pos": "Defender"
+        },
+        {
+          "no": "23",
+          "name": "P Fisher",
+          "pos": "Defender"
+        },
+        {
+          "no": "25",
+          "name": "K Mhlongo",
+          "pos": "Defender"
+        },
+        {
+          "no": "8",
+          "name": "Mlungisi Mbunjana",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "21",
+          "name": "Junior Zindoga",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "33",
+          "name": "Sifiso Ngobeni",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "14",
+          "name": "T Kakora",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "7",
+          "name": "S Mahlambi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "17",
+          "name": "Victor Letsoalo",
+          "pos": "Striker"
+        },
+        {
+          "no": "11",
+          "name": "A Williams",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "13",
+          "name": "S Xulu",
+          "pos": "Substitute"
+        },
+        {
+          "no": "2",
+          "name": "Mpho Mvelase",
+          "pos": "Substitute"
+        },
+        {
+          "no": "32",
+          "name": "M Mathebula",
+          "pos": "Substitute"
+        },
+        {
+          "no": "6",
+          "name": "N Nkosi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "36",
+          "name": "C Mdevulana",
+          "pos": "Substitute"
+        },
+        {
+          "no": "10",
+          "name": "S Tati",
+          "pos": "Substitute"
+        },
+        {
+          "no": "4",
+          "name": "MacBeth Mahlangu",
+          "pos": "Substitute"
+        },
+        {
+          "no": "45",
+          "name": "Veluyeke Zulu",
+          "pos": "Substitute"
+        },
+        {
+          "no": "19",
+          "name": "Sedwyn George",
+          "pos": "Substitute"
+        }
+      ]
+    }
+  ]
 }
