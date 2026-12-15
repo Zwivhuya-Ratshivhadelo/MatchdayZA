@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-15T20:56:22+02:00",
+  "updated": "2026-12-15T20:58:39+02:00",
   "log": [
     {
       "pos": 1,
@@ -1271,7 +1271,7 @@
       "home_score": 0,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "60'"
+      "minute": "63'"
     },
     {
       "home": "Durban City",
@@ -1280,11 +1280,11 @@
       "venue": "Chatsworth Stadium, Chatsworth",
       "match_id": "2674079",
       "url": "https://www.psl.co.za/matchcentre/detail/2674079-durban-city-vs-marumo-gallants",
-      "latest": "66' Yellow card, Gastón Sirino (Durban City)",
+      "latest": "71' Sub, Marumo Gallants: Thabiso Mkhwanazi on for Msindisi Kunene",
       "home_score": 0,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "66'"
+      "minute": "71'"
     },
     {
       "home": "Kaizer Chiefs",
@@ -1293,11 +1293,11 @@
       "venue": "Moses Mabhida Stadium, Durban",
       "match_id": "2674080",
       "url": "https://www.psl.co.za/matchcentre/detail/2674080-kaizer-chiefs-vs-ts-galaxy",
-      "latest": "66' Yellow card, Tshepo Kakora (TS Galaxy)",
+      "latest": "68' Sub, TS Galaxy: Mpho Mvelase on for Tshepo Kakora",
       "home_score": 1,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "67'"
+      "minute": "70'"
     },
     {
       "home": "Kruger United",
@@ -1306,11 +1306,11 @@
       "venue": "Mbombela Stadium, Nelspruit",
       "match_id": "2674075",
       "url": "https://www.psl.co.za/matchcentre/detail/2674075-kruger-united-vs-siwelele",
-      "latest": "66' Sub, Kruger United: Aphiwe Mpothwe on for Lesedi Kapinga",
+      "latest": "68' Sub, Siwelele: Jaisen Clifford on for Christian Saile",
       "home_score": 1,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "67'"
+      "minute": "68'"
     },
     {
       "home": "Stellenbosch FC",
@@ -1319,7 +1319,7 @@
       "venue": "Danie Craven Stadium, Stellenbosch",
       "match_id": "2674078",
       "url": "https://www.psl.co.za/matchcentre/detail/2674078-stellenbosch-fc-vs-milford-fc",
-      "latest": "66' Sub, Stellenbosch: Ashley Du Preez on for Adeyanju Lateef",
+      "latest": "66' Sub, Stellenbosch: Thabiso Lebitso on for Raoul Daniels",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",

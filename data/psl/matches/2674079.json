@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Durban City",
   "away": "Marumo Gallants",
-  "updated": "2026-12-15T20:56:18+02:00",
+  "updated": "2026-12-15T20:58:35+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "66'",
+  "minute": "71'",
   "events": [
+    {
+      "minute": "71'",
+      "type": "sub",
+      "team": "Marumo Gallants",
+      "player_in": "Thabiso Mkhwanazi",
+      "player_out": "Msindisi Kunene"
+    },
     {
       "minute": "66'",
       "type": "yellow",
@@ -121,7 +128,7 @@
     {
       "label": "Fouls",
       "home": "14",
-      "away": "13"
+      "away": "14"
     },
     {
       "label": "Yellow Cards",
