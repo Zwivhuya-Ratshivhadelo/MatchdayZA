@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Siwelele",
-  "updated": "2026-12-15T20:44:47+02:00",
+  "updated": "2026-12-15T20:47:04+02:00",
   "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "55'",
+  "minute": "58'",
   "events": [
+    {
+      "minute": "57'",
+      "type": "sub",
+      "team": "Siwelele",
+      "player_in": "Sphesihle Jeza",
+      "player_out": "Manelis Mazibuko"
+    },
+    {
+      "minute": "57'",
+      "type": "sub",
+      "team": "Siwelele",
+      "player_in": "Shadrack Kobedi",
+      "player_out": "Relebogile Mokhuoane"
+    },
     {
       "minute": "45'",
       "type": "second_half"
@@ -48,7 +62,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "11",
+      "home": "12",
       "away": "6"
     },
     {
@@ -64,7 +78,7 @@
     {
       "label": "Offsides",
       "home": "0",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Fouls",

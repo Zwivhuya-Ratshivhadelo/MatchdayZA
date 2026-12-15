@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Durban City",
   "away": "Marumo Gallants",
-  "updated": "2026-12-15T20:44:43+02:00",
+  "updated": "2026-12-15T20:47:01+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "55'",
+  "minute": "59'",
   "events": [
+    {
+      "minute": "59'",
+      "type": "yellow",
+      "player": "Ndabayithethwa Ndlondlo",
+      "team": "Marumo Gallants"
+    },
     {
       "minute": "45'",
       "type": "sub",
@@ -60,8 +66,8 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "3",
-      "away": "4"
+      "home": "5",
+      "away": "5"
     },
     {
       "label": "Shots on target",
@@ -76,17 +82,17 @@
     {
       "label": "Offsides",
       "home": "2",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Fouls",
       "home": "12",
-      "away": "12"
+      "away": "13"
     },
     {
       "label": "Yellow Cards",
       "home": "2",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Red Cards",
