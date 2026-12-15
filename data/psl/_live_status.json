@@ -1,25 +1,36 @@
 {
-  "time": "2026-12-15T17:55:47+02:00",
+  "time": "2026-12-15T18:20:09+02:00",
   "links_found": 6,
   "games": [
     {
-      "game": "Upington City v Leicesterford City FC",
-      "kickoff": "2026-12-15T15:30:00+02:00"
+      "game": "Chippa United v AmaZulu FC",
+      "kickoff": "2026-12-15T19:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674074",
+      "page": "NS None-None, line-ups 0"
     },
     {
-      "game": "Venda Football Club v Hope FC",
-      "kickoff": "2026-12-15T15:30:00+02:00"
+      "game": "Durban City v Marumo Gallants",
+      "kickoff": "2026-12-15T19:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674079",
+      "page": "NS None-None, line-ups 0"
     },
     {
-      "game": "Gomora United v NWU FC",
-      "kickoff": "2026-12-15T15:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2682182",
-      "page": "NS None-None, line-ups 0",
-      "365scores": "not found"
+      "game": "Kaizer Chiefs v TS Galaxy",
+      "kickoff": "2026-12-15T19:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674080",
+      "page": "NS None-None, line-ups 0"
     },
     {
-      "game": "Magesi FC v Real Native FC",
-      "kickoff": "2026-12-15T15:30:00+02:00"
+      "game": "Kruger United v Siwelele",
+      "kickoff": "2026-12-15T19:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674075",
+      "page": "NS None-None, line-ups 0"
+    },
+    {
+      "game": "Stellenbosch FC v Milford FC",
+      "kickoff": "2026-12-15T19:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674078",
+      "page": "NS None-None, line-ups 0"
     }
   ]
 }
