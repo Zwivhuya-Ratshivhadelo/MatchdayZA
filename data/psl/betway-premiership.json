@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-15T19:39:31+02:00",
+  "updated": "2026-12-15T19:41:48+02:00",
   "log": [
     {
       "pos": 1,
@@ -1284,7 +1284,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "6'"
+      "minute": "11'"
     },
     {
       "home": "Kaizer Chiefs",
@@ -1310,7 +1310,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "5'"
+      "minute": "9'"
     },
     {
       "home": "Stellenbosch FC",
@@ -1319,11 +1319,11 @@
       "venue": "Danie Craven Stadium, Stellenbosch",
       "match_id": "2674078",
       "url": "https://www.psl.co.za/matchcentre/detail/2674078-stellenbosch-fc-vs-milford-fc",
-      "latest": "6' Sub, Stellenbosch: Chumani Butsaka on for Lehlogonolo Matlou",
+      "latest": "10' Yellow card, Sifiso Mdluli (Milford)",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "8'"
+      "minute": "10'"
     }
   ],
   "fixtures": [
