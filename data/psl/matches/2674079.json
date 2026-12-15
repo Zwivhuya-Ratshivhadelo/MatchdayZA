@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Durban City",
   "away": "Marumo Gallants",
-  "updated": "2026-12-15T19:51:01+02:00",
+  "updated": "2026-12-15T19:53:19+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "17'",
+  "minute": "23'",
   "events": [
+    {
+      "minute": "22'",
+      "type": "yellow",
+      "player": "Samkelo Maseko",
+      "team": "Durban City"
+    },
     {
       "minute": "11'",
       "type": "yellow",
@@ -43,12 +49,12 @@
     },
     {
       "label": "Fouls",
-      "home": "5",
+      "home": "7",
       "away": "4"
     },
     {
       "label": "Yellow Cards",
-      "home": "0",
+      "home": "1",
       "away": "1"
     },
     {

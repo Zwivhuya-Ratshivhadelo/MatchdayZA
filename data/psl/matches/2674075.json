@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Siwelele",
-  "updated": "2026-12-15T19:51:04+02:00",
+  "updated": "2026-12-15T19:53:22+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "19'",
+  "minute": "21'",
   "events": [
     {
       "minute": "0'",
@@ -17,7 +17,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "4",
+      "home": "5",
       "away": "0"
     },
     {
@@ -61,13 +61,13 @@
           "pos": "Goalkeeper"
         },
         {
-          "no": "26",
-          "name": "Katlego Mohamme",
+          "no": "18",
+          "name": "Thendo Mukumela",
           "pos": "Defender"
         },
         {
-          "no": "74",
-          "name": "Lesedi Kapinga",
+          "no": "26",
+          "name": "Katlego Mohamme",
           "pos": "Defender"
         },
         {
@@ -76,8 +76,8 @@
           "pos": "Defender"
         },
         {
-          "no": "18",
-          "name": "Thendo Mukumela",
+          "no": "12",
+          "name": "B Malatjie",
           "pos": "Midfielder"
         },
         {
@@ -96,8 +96,8 @@
           "pos": "Midfielder"
         },
         {
-          "no": "12",
-          "name": "B Malatjie",
+          "no": "74",
+          "name": "Lesedi Kapinga",
           "pos": "Striker"
         },
         {
