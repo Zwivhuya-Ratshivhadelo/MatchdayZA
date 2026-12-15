@@ -3,12 +3,33 @@
   "comp": "betway-premiership",
   "home": "Kaizer Chiefs",
   "away": "TS Galaxy",
-  "updated": "2026-12-15T20:51:40+02:00",
+  "updated": "2026-12-15T20:53:58+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "61'",
+  "minute": "66'",
   "events": [
+    {
+      "minute": "63'",
+      "type": "sub",
+      "team": "Kaizer Chiefs",
+      "player_in": "Pule Mmodi",
+      "player_out": "Langelihle Phili"
+    },
+    {
+      "minute": "63'",
+      "type": "sub",
+      "team": "Kaizer Chiefs",
+      "player_in": "Wandile Duba",
+      "player_out": "Elias Mokwana"
+    },
+    {
+      "minute": "63'",
+      "type": "sub",
+      "team": "Kaizer Chiefs",
+      "player_in": "Mduduzi Shabalala",
+      "player_out": "Ethan Chislett"
+    },
     {
       "minute": "61'",
       "type": "yellow",
@@ -78,7 +99,7 @@
     {
       "label": "Fouls",
       "home": "10",
-      "away": "10"
+      "away": "11"
     },
     {
       "label": "Yellow Cards",

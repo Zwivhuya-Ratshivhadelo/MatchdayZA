@@ -3,12 +3,39 @@
   "comp": "betway-premiership",
   "home": "Durban City",
   "away": "Marumo Gallants",
-  "updated": "2026-12-15T20:51:39+02:00",
+  "updated": "2026-12-15T20:53:57+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "60'",
+  "minute": "65'",
   "events": [
+    {
+      "minute": "65'",
+      "type": "yellow",
+      "player": "Gastón Sirino",
+      "team": "Durban City"
+    },
+    {
+      "minute": "65'",
+      "type": "sub",
+      "team": "Marumo Gallants",
+      "player_in": "Katlego Otladisa",
+      "player_out": "Sibusiso Ncube"
+    },
+    {
+      "minute": "65'",
+      "type": "sub",
+      "team": "Durban City",
+      "player_in": "Saziso Magawana",
+      "player_out": "Samkelo Maseko"
+    },
+    {
+      "minute": "65'",
+      "type": "sub",
+      "team": "Durban City",
+      "player_in": "Jean Lwamba",
+      "player_out": "Trevor Mokwena"
+    },
     {
       "minute": "59'",
       "type": "yellow",
@@ -86,12 +113,12 @@
     },
     {
       "label": "Fouls",
-      "home": "12",
+      "home": "14",
       "away": "13"
     },
     {
       "label": "Yellow Cards",
-      "home": "2",
+      "home": "3",
       "away": "2"
     },
     {
