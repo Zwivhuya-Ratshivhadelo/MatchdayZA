@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Siwelele",
-  "updated": "2026-12-15T21:17:15+02:00",
+  "updated": "2026-12-15T21:19:33+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "88'",
+  "minute": "89'",
   "events": [
     {
       "minute": "88'",
@@ -147,7 +147,7 @@
     },
     {
       "label": "Fouls",
-      "home": "16",
+      "home": "17",
       "away": "9"
     },
     {
