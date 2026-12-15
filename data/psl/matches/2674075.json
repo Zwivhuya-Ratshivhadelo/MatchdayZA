@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Siwelele",
-  "updated": "2026-12-15T20:53:59+02:00",
+  "updated": "2026-12-15T20:56:20+02:00",
   "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "65'",
+  "minute": "67'",
   "events": [
+    {
+      "minute": "66'",
+      "type": "sub",
+      "team": "Kruger United",
+      "player_in": "Aphiwe Mpothwe",
+      "player_out": "Lesedi Kapinga"
+    },
+    {
+      "minute": "66'",
+      "type": "sub",
+      "team": "Kruger United",
+      "player_in": "Mlungisi Zwane",
+      "player_out": "Wonderboy Makhubu"
+    },
     {
       "minute": "57'",
       "type": "sub",
@@ -63,12 +77,12 @@
     {
       "label": "Shots",
       "home": "12",
-      "away": "8"
+      "away": "9"
     },
     {
       "label": "Shots on target",
       "home": "4",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Corners",
@@ -82,7 +96,7 @@
     },
     {
       "label": "Fouls",
-      "home": "10",
+      "home": "12",
       "away": "7"
     },
     {

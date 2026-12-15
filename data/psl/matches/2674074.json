@@ -3,18 +3,32 @@
   "comp": "betway-premiership",
   "home": "Chippa United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-15T20:53:55+02:00",
+  "updated": "2026-12-15T20:56:17+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "59'",
+  "minute": "60'",
   "events": [
+    {
+      "minute": "60'",
+      "type": "sub",
+      "team": "Chippa United",
+      "player_in": "Sammy Seabi",
+      "player_out": "Khaya Mfecane"
+    },
     {
       "minute": "59'",
       "type": "sub",
       "team": "Chippa United",
       "player_in": "Xolani Sithole",
       "player_out": "Banele Hlophe"
+    },
+    {
+      "minute": "59'",
+      "type": "sub",
+      "team": "Chippa United",
+      "player_in": "Sirgio Kammies",
+      "player_out": "Asanele Bonani"
     },
     {
       "minute": "50'",

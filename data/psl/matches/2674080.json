@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Kaizer Chiefs",
   "away": "TS Galaxy",
-  "updated": "2026-12-15T20:53:58+02:00",
+  "updated": "2026-12-15T20:56:19+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "66'",
+  "minute": "67'",
   "events": [
+    {
+      "minute": "66'",
+      "type": "yellow",
+      "player": "Tshepo Kakora",
+      "team": "TS Galaxy"
+    },
     {
       "minute": "63'",
       "type": "sub",
@@ -98,13 +104,13 @@
     },
     {
       "label": "Fouls",
-      "home": "10",
+      "home": "11",
       "away": "11"
     },
     {
       "label": "Yellow Cards",
       "home": "1",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Red Cards",

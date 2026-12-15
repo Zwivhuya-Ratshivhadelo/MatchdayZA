@@ -3,17 +3,24 @@
   "comp": "betway-premiership",
   "home": "Durban City",
   "away": "Marumo Gallants",
-  "updated": "2026-12-15T20:53:57+02:00",
+  "updated": "2026-12-15T20:56:18+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "65'",
+  "minute": "66'",
   "events": [
     {
-      "minute": "65'",
+      "minute": "66'",
       "type": "yellow",
       "player": "Gastón Sirino",
       "team": "Durban City"
+    },
+    {
+      "minute": "65'",
+      "type": "sub",
+      "team": "Marumo Gallants",
+      "player_in": "Samkele Sihlali",
+      "player_out": "Onke Moletshe"
     },
     {
       "minute": "65'",
