@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Kaizer Chiefs",
   "away": "TS Galaxy",
-  "updated": "2026-12-15T21:14:53+02:00",
+  "updated": "2026-12-15T21:17:13+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "84'",
+  "minute": "88'",
   "events": [
+    {
+      "minute": "87'",
+      "type": "sub",
+      "team": "TS Galaxy",
+      "player_in": "MacBeth Mahlangu",
+      "player_out": "Patrick Fisher"
+    },
     {
       "minute": "83'",
       "type": "yellow",
@@ -150,8 +157,8 @@
     },
     {
       "label": "Fouls",
-      "home": "15",
-      "away": "15"
+      "home": "16",
+      "away": "16"
     },
     {
       "label": "Yellow Cards",

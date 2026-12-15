@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Siwelele",
-  "updated": "2026-12-15T21:14:55+02:00",
+  "updated": "2026-12-15T21:17:15+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "86'",
+  "minute": "88'",
   "events": [
+    {
+      "minute": "88'",
+      "type": "sub",
+      "team": "Siwelele",
+      "player_in": "Kabelo Lekalakala",
+      "player_out": "Thato Letshedi"
+    },
+    {
+      "minute": "88'",
+      "type": "sub",
+      "team": "Siwelele",
+      "player_in": "Zakhele Lepasa",
+      "player_out": "Tebogo Potsane"
+    },
     {
       "minute": "80'",
       "type": "sub",
@@ -133,8 +147,8 @@
     },
     {
       "label": "Fouls",
-      "home": "15",
-      "away": "8"
+      "home": "16",
+      "away": "9"
     },
     {
       "label": "Yellow Cards",
