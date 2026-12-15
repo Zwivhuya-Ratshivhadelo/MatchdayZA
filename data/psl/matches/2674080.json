@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Kaizer Chiefs",
   "away": "TS Galaxy",
-  "updated": "2026-12-15T21:10:04+02:00",
+  "updated": "2026-12-15T21:12:35+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "82'",
+  "minute": "84'",
   "events": [
+    {
+      "minute": "83'",
+      "type": "yellow",
+      "player": "Patrick Fisher",
+      "team": "TS Galaxy"
+    },
     {
       "minute": "82'",
       "type": "sub",
@@ -124,12 +130,12 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "7",
+      "home": "8",
       "away": "7"
     },
     {
       "label": "Shots on target",
-      "home": "3",
+      "home": "4",
       "away": "1"
     },
     {
@@ -145,12 +151,12 @@
     {
       "label": "Fouls",
       "home": "15",
-      "away": "14"
+      "away": "15"
     },
     {
       "label": "Yellow Cards",
       "home": "3",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Red Cards",
