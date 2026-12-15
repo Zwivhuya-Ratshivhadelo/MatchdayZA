@@ -3,12 +3,25 @@
   "comp": "betway-premiership",
   "home": "Kaizer Chiefs",
   "away": "TS Galaxy",
-  "updated": "2026-12-15T21:00:54+02:00",
+  "updated": "2026-12-15T21:03:12+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "74'",
+  "minute": "76'",
   "events": [
+    {
+      "minute": "76'",
+      "type": "yellow",
+      "player": "Inácio Miguel",
+      "team": "Kaizer Chiefs"
+    },
+    {
+      "minute": "75'",
+      "type": "sub",
+      "team": "TS Galaxy",
+      "player_in": "Ntandoyenkosi Nkosi",
+      "player_out": "Seluleko Mahlambi"
+    },
     {
       "minute": "72'",
       "type": "sub",
@@ -118,12 +131,12 @@
     },
     {
       "label": "Fouls",
-      "home": "13",
+      "home": "14",
       "away": "13"
     },
     {
       "label": "Yellow Cards",
-      "home": "1",
+      "home": "2",
       "away": "2"
     },
     {
