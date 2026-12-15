@@ -3,12 +3,22 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Siwelele",
-  "updated": "2026-12-15T20:58:37+02:00",
+  "updated": "2026-12-15T21:00:56+02:00",
   "home_score": 1,
-  "away_score": 0,
+  "away_score": 1,
   "status": "LIVE",
-  "minute": "68'",
+  "minute": "73'",
   "events": [
+    {
+      "minute": "70'",
+      "type": "goal",
+      "player": "Maliele Pule",
+      "team": "Siwelele",
+      "score": [
+        1,
+        1
+      ]
+    },
     {
       "minute": "68'",
       "type": "sub",
@@ -83,7 +93,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "12",
+      "home": "13",
       "away": "10"
     },
     {
@@ -104,7 +114,7 @@
     {
       "label": "Fouls",
       "home": "12",
-      "away": "7"
+      "away": "8"
     },
     {
       "label": "Yellow Cards",

@@ -3,12 +3,25 @@
   "comp": "betway-premiership",
   "home": "Chippa United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-15T20:58:33+02:00",
+  "updated": "2026-12-15T21:00:51+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "63'",
+  "minute": "66'",
   "events": [
+    {
+      "minute": "65'",
+      "type": "sub",
+      "team": "AmaZulu",
+      "player_in": "Khomotjo Lekoloane",
+      "player_out": "Mondli Mbanjwa"
+    },
+    {
+      "minute": "63'",
+      "type": "yellow",
+      "player": "Langelihle Mhlongo",
+      "team": "AmaZulu"
+    },
     {
       "minute": "60'",
       "type": "sub",
@@ -104,7 +117,7 @@
     {
       "label": "Corners",
       "home": "3",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Offsides",
@@ -114,12 +127,12 @@
     {
       "label": "Fouls",
       "home": "7",
-      "away": "6"
+      "away": "7"
     },
     {
       "label": "Yellow Cards",
       "home": "3",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Red Cards",

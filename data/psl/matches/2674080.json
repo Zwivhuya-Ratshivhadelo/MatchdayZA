@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Kaizer Chiefs",
   "away": "TS Galaxy",
-  "updated": "2026-12-15T20:58:36+02:00",
+  "updated": "2026-12-15T21:00:54+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "70'",
+  "minute": "74'",
   "events": [
+    {
+      "minute": "72'",
+      "type": "sub",
+      "team": "Kaizer Chiefs",
+      "player_in": "Siphesihle Ndlovu",
+      "player_out": "Lebohang Maboe"
+    },
     {
       "minute": "68'",
       "type": "sub",
@@ -111,8 +118,8 @@
     },
     {
       "label": "Fouls",
-      "home": "11",
-      "away": "12"
+      "home": "13",
+      "away": "13"
     },
     {
       "label": "Yellow Cards",
