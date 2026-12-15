@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-15T19:34:58+02:00",
+  "updated": "2026-12-15T19:37:14+02:00",
   "log": [
     {
       "pos": 1,
@@ -1271,7 +1271,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "2'"
+      "minute": "5'"
     },
     {
       "home": "Durban City",
@@ -1284,7 +1284,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "3'"
+      "minute": "6'"
     },
     {
       "home": "Kaizer Chiefs",
@@ -1297,7 +1297,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "4'"
+      "minute": "6'"
     },
     {
       "home": "Kruger United",
@@ -1319,11 +1319,11 @@
       "venue": "Danie Craven Stadium, Stellenbosch",
       "match_id": "2674078",
       "url": "https://www.psl.co.za/matchcentre/detail/2674078-stellenbosch-fc-vs-milford-fc",
-      "latest": "0' Kick-off",
+      "latest": "4' Yellow card, Vusumuzi Mthabela (Milford)",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "1'"
+      "minute": "4'"
     }
   ],
   "fixtures": [
