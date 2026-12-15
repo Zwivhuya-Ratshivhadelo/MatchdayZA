@@ -3,12 +3,16 @@
   "comp": "betway-premiership",
   "home": "Chippa United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-15T20:18:54+02:00",
+  "updated": "2026-12-15T20:21:27+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "45+2'",
+  "minute": "45+5'",
   "events": [
+    {
+      "minute": "45+5'",
+      "type": "half_time"
+    },
     {
       "minute": "32'",
       "type": "yellow",
@@ -42,7 +46,7 @@
     {
       "label": "Shots",
       "home": "3",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Shots on target",

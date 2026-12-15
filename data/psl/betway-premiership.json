@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-15T20:19:00+02:00",
+  "updated": "2026-12-15T20:21:32+02:00",
   "log": [
     {
       "pos": 1,
@@ -1267,11 +1267,11 @@
       "venue": "Buffalo City Stadium, East London, South Africa",
       "match_id": "2674074",
       "url": "https://www.psl.co.za/matchcentre/detail/2674074-chippa-united-vs-amazulu-fc",
-      "latest": "32' Yellow card, Stanley Nwabali (Chippa United)",
+      "latest": "45+5' Half-time",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "45+2'"
+      "minute": "45+5'"
     },
     {
       "home": "Durban City",
@@ -1319,11 +1319,11 @@
       "venue": "Danie Craven Stadium, Stellenbosch",
       "match_id": "2674078",
       "url": "https://www.psl.co.za/matchcentre/detail/2674078-stellenbosch-fc-vs-milford-fc",
-      "latest": "34' Yellow card, Siviwe Nkwali (Stellenbosch)",
+      "latest": "45+5' Half-time",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "45+3'"
+      "minute": "45+5'"
     }
   ],
   "fixtures": [
