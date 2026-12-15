@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Durban City",
   "away": "Marumo Gallants",
-  "updated": "2026-12-15T20:11:49+02:00",
+  "updated": "2026-12-15T20:14:08+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "40'",
+  "minute": "43'",
   "events": [
+    {
+      "minute": "42'",
+      "type": "yellow",
+      "player": "Brooklyn Poggenpoel",
+      "team": "Durban City"
+    },
     {
       "minute": "22'",
       "type": "yellow",
@@ -49,12 +55,12 @@
     },
     {
       "label": "Fouls",
-      "home": "8",
-      "away": "7"
+      "home": "9",
+      "away": "8"
     },
     {
       "label": "Yellow Cards",
-      "home": "1",
+      "home": "2",
       "away": "1"
     },
     {

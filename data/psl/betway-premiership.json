@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-15T20:11:53+02:00",
+  "updated": "2026-12-15T20:14:13+02:00",
   "log": [
     {
       "pos": 1,
@@ -1271,7 +1271,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "39'"
+      "minute": "43'"
     },
     {
       "home": "Durban City",
@@ -1280,11 +1280,11 @@
       "venue": "Chatsworth Stadium, Chatsworth",
       "match_id": "2674079",
       "url": "https://www.psl.co.za/matchcentre/detail/2674079-durban-city-vs-marumo-gallants",
-      "latest": "22' Yellow card, Samkelo Maseko (Durban City)",
+      "latest": "42' Yellow card, Brooklyn Poggenpoel (Durban City)",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "40'"
+      "minute": "43'"
     },
     {
       "home": "Kaizer Chiefs",
@@ -1297,7 +1297,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "39'"
+      "minute": "41'"
     },
     {
       "home": "Kruger United",
@@ -1306,11 +1306,11 @@
       "venue": "Mbombela Stadium, Nelspruit",
       "match_id": "2674075",
       "url": "https://www.psl.co.za/matchcentre/detail/2674075-kruger-united-vs-siwelele",
-      "latest": "27' Goal, Sipho Sibiya (Kruger United)",
+      "latest": "35' Yellow card, Relebogile Mokhuoane (Siwelele)",
       "home_score": 1,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "39'"
+      "minute": "41'"
     },
     {
       "home": "Stellenbosch FC",
@@ -1323,7 +1323,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "38'"
+      "minute": "41'"
     }
   ],
   "fixtures": [
