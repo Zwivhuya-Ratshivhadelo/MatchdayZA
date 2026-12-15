@@ -3,12 +3,16 @@
   "comp": "betway-premiership",
   "home": "Kaizer Chiefs",
   "away": "TS Galaxy",
-  "updated": "2026-12-15T20:16:38+02:00",
+  "updated": "2026-12-15T20:18:56+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "41'",
+  "minute": "45+2'",
   "events": [
+    {
+      "minute": "45+2'",
+      "type": "half_time"
+    },
     {
       "minute": "0'",
       "type": "kickoff"
@@ -28,7 +32,7 @@
     {
       "label": "Corners",
       "home": "2",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Offsides",
