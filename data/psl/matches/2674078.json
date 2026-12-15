@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Stellenbosch FC",
   "away": "Milford FC",
-  "updated": "2026-12-15T21:07:49+02:00",
+  "updated": "2026-12-15T21:10:07+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "76'",
+  "minute": "78'",
   "events": [
+    {
+      "minute": "78'",
+      "type": "sub",
+      "team": "Stellenbosch",
+      "player_in": "Darrel Matsheke",
+      "player_out": "Tlakusani Mthethwa"
+    },
+    {
+      "minute": "78'",
+      "type": "sub",
+      "team": "Stellenbosch",
+      "player_in": "Arigo Godspower",
+      "player_out": "Sinoxolo Kwayiba"
+    },
     {
       "minute": "75'",
       "type": "sub",
@@ -111,7 +125,7 @@
     },
     {
       "label": "Offsides",
-      "home": "5",
+      "home": "6",
       "away": "2"
     },
     {

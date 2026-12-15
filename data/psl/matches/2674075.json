@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Kruger United",
   "away": "Siwelele",
-  "updated": "2026-12-15T21:07:48+02:00",
+  "updated": "2026-12-15T21:10:05+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "79'",
+  "minute": "80'",
   "events": [
+    {
+      "minute": "80'",
+      "type": "sub",
+      "team": "Kruger United",
+      "player_in": "Khetukuthula Ndlovu",
+      "player_out": "Ayabulela Konqobe"
+    },
+    {
+      "minute": "80'",
+      "type": "sub",
+      "team": "Kruger United",
+      "player_in": "Ntsako Makhubela",
+      "player_out": "Boitumelo Malatjie"
+    },
     {
       "minute": "76'",
       "type": "yellow",
@@ -115,7 +129,7 @@
     {
       "label": "Offsides",
       "home": "0",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Fouls",

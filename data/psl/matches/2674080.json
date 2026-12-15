@@ -3,12 +3,25 @@
   "comp": "betway-premiership",
   "home": "Kaizer Chiefs",
   "away": "TS Galaxy",
-  "updated": "2026-12-15T21:07:46+02:00",
+  "updated": "2026-12-15T21:10:04+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "78'",
+  "minute": "82'",
   "events": [
+    {
+      "minute": "82'",
+      "type": "sub",
+      "team": "Kaizer Chiefs",
+      "player_in": "Asanele Velebayi",
+      "player_out": "Mfundo Vilakazi"
+    },
+    {
+      "minute": "80'",
+      "type": "yellow",
+      "player": "Wandile Duba",
+      "team": "Kaizer Chiefs"
+    },
     {
       "minute": "76'",
       "type": "yellow",
@@ -132,11 +145,11 @@
     {
       "label": "Fouls",
       "home": "15",
-      "away": "13"
+      "away": "14"
     },
     {
       "label": "Yellow Cards",
-      "home": "2",
+      "home": "3",
       "away": "2"
     },
     {
