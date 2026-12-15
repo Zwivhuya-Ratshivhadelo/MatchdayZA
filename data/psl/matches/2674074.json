@@ -3,12 +3,24 @@
   "comp": "betway-premiership",
   "home": "Chippa United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-15T20:02:34+02:00",
+  "updated": "2026-12-15T20:04:52+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "29'",
+  "minute": "32'",
   "events": [
+    {
+      "minute": "32'",
+      "type": "yellow",
+      "player": "Stanley Nwabali",
+      "team": "Chippa United"
+    },
+    {
+      "minute": "32'",
+      "type": "yellow",
+      "player": "Riaan Hanamub",
+      "team": "AmaZulu"
+    },
     {
       "minute": "29'",
       "type": "yellow",
@@ -54,8 +66,8 @@
     },
     {
       "label": "Yellow Cards",
-      "home": "1",
-      "away": "1"
+      "home": "2",
+      "away": "2"
     },
     {
       "label": "Red Cards",

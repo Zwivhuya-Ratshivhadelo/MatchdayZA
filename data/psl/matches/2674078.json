@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Stellenbosch FC",
   "away": "Milford FC",
-  "updated": "2026-12-15T20:02:40+02:00",
+  "updated": "2026-12-15T20:04:58+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "27'",
+  "minute": "31'",
   "events": [
     {
       "minute": "25'",
@@ -43,7 +43,7 @@
     {
       "label": "Shots",
       "home": "0",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Shots on target",
@@ -140,6 +140,11 @@
         {
           "no": "31",
           "name": "D Matsheke",
+          "pos": "Substitute"
+        },
+        {
+          "no": "43",
+          "name": "J Mack",
           "pos": "Substitute"
         },
         {
