@@ -3,12 +3,222 @@
   "comp": "betway-premiership",
   "home": "Chippa United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-15T18:51:12+02:00",
+  "updated": "2026-12-15T19:01:41+02:00",
   "home_score": null,
   "away_score": null,
   "status": "NS",
   "minute": null,
   "events": [],
   "stats": [],
-  "lineups": []
+  "lineups": [
+    {
+      "team": "Chippa United",
+      "starting": [
+        {
+          "no": "23",
+          "name": "Stanley Nwabali",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "35",
+          "name": "K Majadibodu",
+          "pos": "Defender"
+        },
+        {
+          "no": "31",
+          "name": "I Jones",
+          "pos": "Defender"
+        },
+        {
+          "no": "28",
+          "name": "B Madingwane",
+          "pos": "Defender"
+        },
+        {
+          "no": "37",
+          "name": "M Tshepang",
+          "pos": "Defender"
+        },
+        {
+          "no": "44",
+          "name": "I Bancé",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "15",
+          "name": "A Tshobeni",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "7",
+          "name": "Justice Figuareido",
+          "pos": "Striker"
+        },
+        {
+          "no": "8",
+          "name": "K Mfecane",
+          "pos": "Striker"
+        },
+        {
+          "no": "9",
+          "name": "A Bonani",
+          "pos": "Striker"
+        },
+        {
+          "no": "33",
+          "name": "O Tshaya",
+          "pos": "Substitute"
+        }
+      ],
+      "subs": [
+        {
+          "no": "34",
+          "name": "L Tshabalala",
+          "pos": "Substitute"
+        },
+        {
+          "no": "29",
+          "name": "N Mlotshwa",
+          "pos": "Substitute"
+        },
+        {
+          "no": "3",
+          "name": "X Sithole",
+          "pos": "Substitute"
+        },
+        {
+          "no": "18",
+          "name": "E Sithole",
+          "pos": "Substitute"
+        },
+        {
+          "no": "6",
+          "name": "M Carrim",
+          "pos": "Substitute"
+        },
+        {
+          "no": "25",
+          "name": "Sirgio Kammies",
+          "pos": "Substitute"
+        },
+        {
+          "no": "5",
+          "name": "Seun Ndlovu",
+          "pos": "Substitute"
+        },
+        {
+          "no": "21",
+          "name": "Sammy Seabi",
+          "pos": "Substitute"
+        }
+      ]
+    },
+    {
+      "team": "AmaZulu FC",
+      "starting": [
+        {
+          "no": "1",
+          "name": "Olwethu Mzimela",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "12",
+          "name": "Taariq Fielies",
+          "pos": "Defender"
+        },
+        {
+          "no": "3",
+          "name": "O Mdaka",
+          "pos": "Defender"
+        },
+        {
+          "no": "4",
+          "name": "Riaan Hanamub",
+          "pos": "Defender"
+        },
+        {
+          "no": "42",
+          "name": "Sandile Mthethwa",
+          "pos": "Defender"
+        },
+        {
+          "no": "14",
+          "name": "N Radebe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "19",
+          "name": "S Zikhali",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "6",
+          "name": "S Hlangabeza",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "15",
+          "name": "M Mbanjwa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "2",
+          "name": "A Maqokola",
+          "pos": "Striker"
+        },
+        {
+          "no": "23",
+          "name": "T Ngwenya",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "5",
+          "name": "K Allan",
+          "pos": "Substitute"
+        },
+        {
+          "no": "50",
+          "name": "L Mhlongo",
+          "pos": "Substitute"
+        },
+        {
+          "no": "8",
+          "name": "K Lekoloane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "45",
+          "name": "M Shummah Shumah",
+          "pos": "Substitute"
+        },
+        {
+          "no": "33",
+          "name": "Keenan Phillips",
+          "pos": "Substitute"
+        },
+        {
+          "no": "10",
+          "name": "Sphesihle Maduna",
+          "pos": "Substitute"
+        },
+        {
+          "no": "21",
+          "name": "T Matlhoko",
+          "pos": "Substitute"
+        },
+        {
+          "no": "24",
+          "name": "W Kouassi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "34",
+          "name": "A Zouzou",
+          "pos": "Substitute"
+        }
+      ]
+    }
+  ]
 }
