@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Stellenbosch FC",
   "away": "Milford FC",
-  "updated": "2026-12-15T20:37:44+02:00",
+  "updated": "2026-12-15T20:40:03+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "45'",
+  "minute": "49'",
   "events": [
     {
       "minute": "45'",
@@ -63,7 +63,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "1",
+      "home": "2",
       "away": "6"
     },
     {

@@ -3,12 +3,22 @@
   "comp": "betway-premiership",
   "home": "Kaizer Chiefs",
   "away": "TS Galaxy",
-  "updated": "2026-12-15T20:37:41+02:00",
-  "home_score": 0,
+  "updated": "2026-12-15T20:40:00+02:00",
+  "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "47'",
+  "minute": "52'",
   "events": [
+    {
+      "minute": "50'",
+      "type": "goal",
+      "player": "Ethan Chislett",
+      "team": "Kaizer Chiefs",
+      "score": [
+        1,
+        0
+      ]
+    },
     {
       "minute": "45'",
       "type": "second_half"
@@ -25,12 +35,12 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "4",
-      "away": "3"
+      "home": "6",
+      "away": "4"
     },
     {
       "label": "Shots on target",
-      "home": "1",
+      "home": "2",
       "away": "0"
     },
     {
