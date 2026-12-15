@@ -5,7 +5,7 @@
   "name": "NC Stream A",
   "slug": "nc-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17734&stream_id=28884",
-  "updated": "2026-12-15T12:01:40+02:00",
+  "updated": "2026-12-15T22:31:57+02:00",
   "log": [
     {
       "pos": 1,
@@ -69,6 +69,18 @@
     },
     {
       "pos": 6,
+      "team": "Olympics",
+      "p": 6,
+      "w": 2,
+      "d": 1,
+      "l": 3,
+      "gf": 12,
+      "ga": 11,
+      "gd": 1,
+      "pts": 7
+    },
+    {
+      "pos": 7,
       "team": "Matjieskloof City FC",
       "p": 7,
       "w": 2,
@@ -80,7 +92,7 @@
       "pts": 7
     },
     {
-      "pos": 7,
+      "pos": 8,
       "team": "Tsantsabane Stars",
       "p": 7,
       "w": 2,
@@ -90,18 +102,6 @@
       "ga": 10,
       "gd": -5,
       "pts": 7
-    },
-    {
-      "pos": 8,
-      "team": "Olympics",
-      "p": 5,
-      "w": 2,
-      "d": 0,
-      "l": 3,
-      "gf": 9,
-      "ga": 8,
-      "gd": 1,
-      "pts": 6
     },
     {
       "pos": 9,
@@ -130,14 +130,14 @@
     {
       "pos": 11,
       "team": "Upington Tornado",
-      "p": 6,
+      "p": 7,
       "w": 1,
-      "d": 0,
+      "d": 1,
       "l": 5,
-      "gf": 3,
-      "ga": 17,
+      "gf": 6,
+      "ga": 20,
       "gd": -14,
-      "pts": 3
+      "pts": 4
     },
     {
       "pos": 12,
@@ -521,6 +521,16 @@
       "date": "2026-12-12",
       "home_score": 5,
       "away_score": 0,
+      "status": "FT"
+    },
+    {
+      "home": "Upington Tornado",
+      "away": "Olympics",
+      "match_no": 41,
+      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=41&s=l",
+      "date": "2026-12-12",
+      "home_score": 3,
+      "away_score": 3,
       "status": "FT"
     }
   ],

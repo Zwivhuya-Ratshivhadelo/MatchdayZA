@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-15T21:30:55+02:00",
+  "updated": "2026-12-15T22:30:31+02:00",
   "log": [
     {
       "pos": 1,
@@ -1306,21 +1306,21 @@
       "minute": "90+4'"
     },
     {
-      "home": "Mamelodi Sundowns",
-      "away": "Sekhukhune United",
-      "date": "2026-12-15T19:30:00+02:00",
-      "venue": "Loftus Versfeld Stadium, Pretoria",
-      "status": "FT"
-    },
-    {
       "home": "Chippa United",
       "away": "AmaZulu FC",
-      "date": "2026-12-15T19:30:00+02:00",
+      "date": "2026-12-15",
       "venue": "Buffalo City Stadium, East London, South Africa",
       "match_id": "2674074",
       "url": "https://www.psl.co.za/matchcentre/detail/2674074-chippa-united-vs-amazulu-fc",
       "home_score": 0,
       "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Mamelodi Sundowns",
+      "away": "Sekhukhune United",
+      "date": "2026-12-15T19:30:00+02:00",
+      "venue": "Loftus Versfeld Stadium, Pretoria",
       "status": "FT"
     }
   ],
