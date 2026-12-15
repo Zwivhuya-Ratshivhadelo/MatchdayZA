@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-15T17:23:18+02:00",
+  "updated": "2026-12-15T17:25:36+02:00",
   "log": [
     {
       "pos": 1,
@@ -1304,7 +1304,7 @@
       "url": "https://www.psl.co.za/matchcentre/detail/3019762",
       "home_score": 1,
       "away_score": 0,
-      "status": "LIVE",
+      "status": "FT",
       "minute": "90'"
     },
     {
@@ -1318,6 +1318,17 @@
       "away_score": 0,
       "status": "LIVE",
       "minute": "90'"
+    },
+    {
+      "home": "Magesi FC",
+      "away": "Real Native FC",
+      "date": "2026-12-15T15:30:00+02:00",
+      "venue": "Seshego Stadium, Polokwane",
+      "match_id": "3019776",
+      "url": "https://www.psl.co.za/matchcentre/detail/3019776",
+      "home_score": 0,
+      "away_score": 2,
+      "status": "FT"
     }
   ],
   "fixtures": [
@@ -1329,15 +1340,6 @@
       "status": "NS",
       "match_id": "2682182",
       "url": "https://www.psl.co.za/matchcentre/detail/2682182"
-    },
-    {
-      "home": "Magesi FC",
-      "away": "Real Native FC",
-      "date": "2026-12-15T15:30:00+02:00",
-      "venue": "Seshego Stadium, Polokwane",
-      "status": "NS",
-      "match_id": "3019776",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019776"
     },
     {
       "home": "The Bees",

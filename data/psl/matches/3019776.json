@@ -3,12 +3,12 @@
   "comp": "national-first-division",
   "home": "Magesi FC",
   "away": "Real Native FC",
-  "updated": "2026-12-15T17:23:18+02:00",
-  "home_score": null,
-  "away_score": null,
-  "status": "NS",
+  "updated": "2026-12-15T17:24:28+02:00",
+  "home_score": 0,
+  "away_score": 2,
+  "status": "FT",
   "minute": null,
-  "events": [],
   "stats": [],
-  "lineups": []
+  "lineups": [],
+  "events": []
 }
