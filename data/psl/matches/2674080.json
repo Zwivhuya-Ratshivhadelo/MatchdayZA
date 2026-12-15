@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Kaizer Chiefs",
   "away": "TS Galaxy",
-  "updated": "2026-12-15T21:05:30+02:00",
+  "updated": "2026-12-15T21:07:46+02:00",
   "home_score": 1,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "76'",
+  "minute": "78'",
   "events": [
     {
       "minute": "76'",
@@ -131,7 +131,7 @@
     },
     {
       "label": "Fouls",
-      "home": "14",
+      "home": "15",
       "away": "13"
     },
     {
