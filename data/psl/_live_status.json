@@ -1,17 +1,17 @@
 {
-  "time": "2026-12-15T19:32:33+02:00",
-  "links_found": 8,
+  "time": "2026-12-15T19:34:50+02:00",
+  "links_found": 11,
   "games": [
     {
       "game": "Chippa United v AmaZulu FC",
       "kickoff": "2026-12-15T19:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674074",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674074-chippa-united-vs-amazulu-fc",
       "page": "LIVE 0-0, line-ups 2"
     },
     {
       "game": "Durban City v Marumo Gallants",
       "kickoff": "2026-12-15T19:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674079",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674079-durban-city-vs-marumo-gallants",
       "page": "LIVE 0-0, line-ups 2"
     },
     {
@@ -29,7 +29,7 @@
     {
       "game": "Stellenbosch FC v Milford FC",
       "kickoff": "2026-12-15T19:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674078",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674078-stellenbosch-fc-vs-milford-fc",
       "page": "LIVE 0-0, line-ups 2"
     }
   ]
