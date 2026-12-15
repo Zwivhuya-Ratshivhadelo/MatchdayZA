@@ -4,17 +4,17 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-15T17:55:51+02:00",
+  "updated": "2026-12-15T17:56:26+02:00",
   "log": [
     {
       "pos": 1,
       "team": "Real Native FC",
       "club": "Real_Native_FC",
-      "p": 14,
-      "w": 10,
+      "p": 15,
+      "w": 11,
       "d": 2,
       "l": 2,
-      "pts": 32
+      "pts": 35
     },
     {
       "pos": 2,
@@ -30,10 +30,10 @@
       "pos": 3,
       "team": "Hope FC",
       "club": "Hope_FC",
-      "p": 14,
+      "p": 15,
       "w": 8,
       "d": 2,
-      "l": 4,
+      "l": 5,
       "pts": 26
     },
     {
@@ -50,10 +50,10 @@
       "pos": 5,
       "team": "Magesi FC",
       "club": "Magesi_FC",
-      "p": 14,
+      "p": 15,
       "w": 7,
       "d": 4,
-      "l": 3,
+      "l": 4,
       "pts": 25
     },
     {
@@ -68,6 +68,16 @@
     },
     {
       "pos": 7,
+      "team": "Upington City",
+      "club": "Upington_City",
+      "p": 15,
+      "w": 6,
+      "d": 4,
+      "l": 5,
+      "pts": 22
+    },
+    {
+      "pos": 8,
       "team": "Hungry Lions",
       "club": "Hungry_Lions",
       "p": 14,
@@ -77,27 +87,27 @@
       "pts": 21
     },
     {
-      "pos": 8,
-      "team": "Upington City",
-      "club": "Upington_City",
-      "p": 14,
-      "w": 5,
-      "d": 4,
-      "l": 5,
-      "pts": 19
-    },
-    {
       "pos": 9,
       "team": "NWU FC",
       "club": "NWU_FC",
-      "p": 14,
+      "p": 15,
       "w": 4,
-      "d": 6,
+      "d": 7,
       "l": 4,
-      "pts": 18
+      "pts": 19
     },
     {
       "pos": 10,
+      "team": "Venda Football Club",
+      "club": "Venda_Football_Club",
+      "p": 15,
+      "w": 4,
+      "d": 5,
+      "l": 6,
+      "pts": 17
+    },
+    {
+      "pos": 11,
       "team": "The Bees",
       "club": "The_Bees",
       "p": 14,
@@ -107,24 +117,14 @@
       "pts": 16
     },
     {
-      "pos": 11,
-      "team": "Venda Football Club",
-      "club": "Venda_Football_Club",
-      "p": 14,
-      "w": 3,
-      "d": 5,
-      "l": 6,
-      "pts": 14
-    },
-    {
       "pos": 12,
       "team": "Gomora United",
       "club": "Gomora_United",
-      "p": 14,
+      "p": 15,
       "w": 3,
-      "d": 5,
+      "d": 6,
       "l": 6,
-      "pts": 14
+      "pts": 15
     },
     {
       "pos": 13,
@@ -160,10 +160,10 @@
       "pos": 16,
       "team": "Leicesterford City FC",
       "club": "Leicesterford_City_FC",
-      "p": 14,
+      "p": 15,
       "w": 3,
       "d": 1,
-      "l": 10,
+      "l": 11,
       "pts": 10
     }
   ],
@@ -1304,8 +1304,7 @@
       "url": "https://www.psl.co.za/matchcentre/detail/3019762",
       "home_score": 1,
       "away_score": 0,
-      "status": "FT",
-      "minute": "90'"
+      "status": "FT"
     },
     {
       "home": "Upington City",
@@ -1316,8 +1315,7 @@
       "url": "https://www.psl.co.za/matchcentre/detail/3019733",
       "home_score": 2,
       "away_score": 0,
-      "status": "FT",
-      "minute": "90'"
+      "status": "FT"
     },
     {
       "home": "Magesi FC",
