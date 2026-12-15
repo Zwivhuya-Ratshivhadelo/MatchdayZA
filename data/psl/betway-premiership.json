@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-15T21:24:05+02:00",
+  "updated": "2026-12-15T21:26:13+02:00",
   "log": [
     {
       "pos": 1,
@@ -1267,11 +1267,11 @@
       "venue": "Buffalo City Stadium, East London, South Africa",
       "match_id": "2674074",
       "url": "https://www.psl.co.za/matchcentre/detail/2674074-chippa-united-vs-amazulu-fc",
-      "latest": "77' Sub, Chippa United: Ntuthuko Mlotshwa on for Azola Tshobeni",
+      "latest": "90+1' Sub, AmaZulu: Keenan Phillips on for Nkosikhona Radebe",
       "home_score": 0,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "88'"
+      "minute": "90+1'"
     },
     {
       "home": "Durban City",
@@ -1323,7 +1323,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "90+1'"
+      "minute": "90+4'"
     }
   ],
   "fixtures": [

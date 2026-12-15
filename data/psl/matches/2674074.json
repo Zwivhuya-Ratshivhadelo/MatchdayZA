@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Chippa United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-15T21:24:02+02:00",
+  "updated": "2026-12-15T21:26:11+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "88'",
+  "minute": "90+1'",
   "events": [
+    {
+      "minute": "90+1'",
+      "type": "sub",
+      "team": "AmaZulu",
+      "player_in": "Keenan Phillips",
+      "player_out": "Nkosikhona Radebe"
+    },
+    {
+      "minute": "90'",
+      "type": "sub",
+      "team": "AmaZulu",
+      "player_in": "Sphesihle Maduna",
+      "player_out": "Thando Ngwenya"
+    },
     {
       "minute": "77'",
       "type": "sub",

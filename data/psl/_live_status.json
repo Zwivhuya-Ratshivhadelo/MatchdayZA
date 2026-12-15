@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-15T21:24:00+02:00",
-  "links_found": 9,
+  "time": "2026-12-15T21:26:09+02:00",
+  "links_found": 8,
   "games": [
     {
       "game": "Chippa United v AmaZulu FC",
@@ -18,9 +18,7 @@
     },
     {
       "game": "Kruger United v Siwelele",
-      "kickoff": "2026-12-15T19:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674075-kruger-united-vs-siwelele",
-      "page": "FT 1-1, line-ups 2"
+      "kickoff": "2026-12-15T19:30:00+02:00"
     },
     {
       "game": "Stellenbosch FC v Milford FC",
