@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-15T21:21:43+02:00",
-  "links_found": 10,
+  "time": "2026-12-15T21:24:00+02:00",
+  "links_found": 9,
   "games": [
     {
       "game": "Chippa United v AmaZulu FC",
@@ -10,21 +10,17 @@
     },
     {
       "game": "Durban City v Marumo Gallants",
-      "kickoff": "2026-12-15T19:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674079-durban-city-vs-marumo-gallants",
-      "page": "LIVE 0-2, line-ups 2"
+      "kickoff": "2026-12-15T19:30:00+02:00"
     },
     {
       "game": "Kaizer Chiefs v TS Galaxy",
-      "kickoff": "2026-12-15T19:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674080",
-      "page": "FT 1-1, line-ups 2"
+      "kickoff": "2026-12-15T19:30:00+02:00"
     },
     {
       "game": "Kruger United v Siwelele",
       "kickoff": "2026-12-15T19:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/2674075-kruger-united-vs-siwelele",
-      "page": "LIVE 1-1, line-ups 2"
+      "page": "FT 1-1, line-ups 2"
     },
     {
       "game": "Stellenbosch FC v Milford FC",
