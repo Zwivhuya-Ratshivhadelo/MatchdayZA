@@ -3,7 +3,7 @@
   "comp": "betway-premiership",
   "home": "Kaizer Chiefs",
   "away": "TS Galaxy",
-  "updated": "2026-12-15T19:48:44+02:00",
+  "updated": "2026-12-15T19:51:02+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
@@ -91,13 +91,13 @@
           "pos": "Midfielder"
         },
         {
-          "no": "14",
-          "name": "E Mokwana",
+          "no": "5",
+          "name": "S Mthethwa",
           "pos": "Midfielder"
         },
         {
-          "no": "5",
-          "name": "S Mthethwa",
+          "no": "23",
+          "name": "Ethan Chislett",
           "pos": "Midfielder"
         },
         {
@@ -106,8 +106,8 @@
           "pos": "Midfielder"
         },
         {
-          "no": "23",
-          "name": "Ethan Chislett",
+          "no": "14",
+          "name": "E Mokwana",
           "pos": "Striker"
         }
       ],
@@ -133,13 +133,13 @@
           "pos": "Substitute"
         },
         {
-          "no": "7",
-          "name": "M Shabalala",
+          "no": "44",
+          "name": "Bruce Bvuma",
           "pos": "Substitute"
         },
         {
-          "no": "44",
-          "name": "Bruce Bvuma",
+          "no": "7",
+          "name": "M Shabalala",
           "pos": "Substitute"
         },
         {
@@ -168,6 +168,11 @@
           "pos": "Goalkeeper"
         },
         {
+          "no": "33",
+          "name": "Sifiso Ngobeni",
+          "pos": "Defender"
+        },
+        {
           "no": "24",
           "name": "L Mathebula",
           "pos": "Defender"
@@ -193,8 +198,8 @@
           "pos": "Midfielder"
         },
         {
-          "no": "33",
-          "name": "Sifiso Ngobeni",
+          "no": "11",
+          "name": "A Williams",
           "pos": "Midfielder"
         },
         {
@@ -210,11 +215,6 @@
         {
           "no": "17",
           "name": "Victor Letsoalo",
-          "pos": "Striker"
-        },
-        {
-          "no": "11",
-          "name": "A Williams",
           "pos": "Striker"
         }
       ],
