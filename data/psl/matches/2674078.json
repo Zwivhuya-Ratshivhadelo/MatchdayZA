@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Stellenbosch FC",
   "away": "Milford FC",
-  "updated": "2026-12-15T20:04:58+02:00",
+  "updated": "2026-12-15T20:07:18+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "31'",
+  "minute": "34'",
   "events": [
+    {
+      "minute": "34'",
+      "type": "yellow",
+      "player": "Siviwe Nkwali",
+      "team": "Stellenbosch"
+    },
     {
       "minute": "25'",
       "type": "yellow",
@@ -62,12 +68,12 @@
     },
     {
       "label": "Fouls",
-      "home": "5",
+      "home": "6",
       "away": "3"
     },
     {
       "label": "Yellow Cards",
-      "home": "1",
+      "home": "2",
       "away": "2"
     },
     {
