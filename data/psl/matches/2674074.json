@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Chippa United",
   "away": "AmaZulu FC",
-  "updated": "2026-12-15T21:19:28+02:00",
+  "updated": "2026-12-15T21:21:45+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "82'",
+  "minute": "87'",
   "events": [
     {
       "minute": "77'",
@@ -141,7 +141,7 @@
     {
       "label": "Fouls",
       "home": "8",
-      "away": "8"
+      "away": "9"
     },
     {
       "label": "Yellow Cards",

@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-15T21:19:26+02:00",
-  "links_found": 11,
+  "time": "2026-12-15T21:21:43+02:00",
+  "links_found": 10,
   "games": [
     {
       "game": "Chippa United v AmaZulu FC",
@@ -17,8 +17,8 @@
     {
       "game": "Kaizer Chiefs v TS Galaxy",
       "kickoff": "2026-12-15T19:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674080-kaizer-chiefs-vs-ts-galaxy",
-      "page": "LIVE 1-1, line-ups 2"
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674080",
+      "page": "FT 1-1, line-ups 2"
     },
     {
       "game": "Kruger United v Siwelele",
