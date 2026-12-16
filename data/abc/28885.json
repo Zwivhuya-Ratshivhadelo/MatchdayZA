@@ -5,7 +5,7 @@
   "name": "NC Stream B",
   "slug": "nc-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17734&stream_id=28885",
-  "updated": "2026-12-16T12:31:46+02:00",
+  "updated": "2026-12-16T22:01:55+02:00",
   "log": [
     {
       "pos": 1,
@@ -759,6 +759,14 @@
       "match_no": 65,
       "url": "https://inqaku.com/match/view?stream_id=28885&match_no=65&s=l",
       "date": "2027-02-13T16:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "SPU FC",
+      "away": "Destiny United FC",
+      "match_no": 36,
+      "url": "https://inqaku.com/match/view?stream_id=28885&match_no=36&s=l",
+      "date": "2027-02-14T16:00:00+02:00",
       "status": "NS"
     },
     {

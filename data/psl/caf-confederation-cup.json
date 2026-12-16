@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-16T21:00:37+02:00",
+  "updated": "2026-12-16T22:00:42+02:00",
   "log": [],
   "groups": [
     {
@@ -1604,7 +1604,7 @@
       "match_id": "c4886719",
       "status": "NS",
       "sa": true,
-      "venue": "Chatsworth Stadium"
+      "venue": "11 June Stadium"
     },
     {
       "home": "Primeiro de Agosto",
