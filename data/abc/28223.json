@@ -5,7 +5,7 @@
   "name": "EC Coastal Stream",
   "slug": "ec-coastal-stream",
   "source": "https://inqaku.com/leagues/view/?season_id=17741&stream_id=28223",
-  "updated": "2026-12-15T22:30:49+02:00",
+  "updated": "2026-12-16T06:30:35+02:00",
   "log": [
     {
       "pos": 1,
@@ -581,22 +581,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Sundays River Valley Academy",
-      "away": "Prides AFC",
-      "match_no": 8,
-      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=8&s=l",
-      "date": "2026-12-15T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Sundays River Valley Academy",
-      "away": "Makana Rhini United FC",
-      "match_no": 16,
-      "url": "https://inqaku.com/match/view?stream_id=28223&match_no=16&s=l",
-      "date": "2026-12-15T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Makana Rhini United FC",
       "away": "Camdeboo Football Academy Development",
