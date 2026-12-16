@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Richards Bay",
   "away": "Orlando Pirates",
-  "updated": "2026-12-16T16:43:16+02:00",
+  "updated": "2026-12-16T16:45:40+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "53'",
+  "minute": "54'",
   "events": [
     {
       "minute": "45'",
@@ -45,7 +45,7 @@
     {
       "label": "Shots",
       "home": "0",
-      "away": "9"
+      "away": "10"
     },
     {
       "label": "Shots on target",
