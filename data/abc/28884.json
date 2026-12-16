@@ -5,7 +5,7 @@
   "name": "NC Stream A",
   "slug": "nc-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17734&stream_id=28884",
-  "updated": "2026-12-16T06:31:38+02:00",
+  "updated": "2026-12-16T12:31:42+02:00",
   "log": [
     {
       "pos": 1,
@@ -781,6 +781,14 @@
       "match_no": 72,
       "url": "https://inqaku.com/match/view?stream_id=28884&match_no=72&s=l",
       "date": "2027-02-20T15:00:00+02:00",
+      "status": "NS"
+    },
+    {
+      "home": "Rasta Far Eagles FC",
+      "away": "Kakamas United FC",
+      "match_no": 17,
+      "url": "https://inqaku.com/match/view?stream_id=28884&match_no=17&s=l",
+      "date": "2027-02-21T14:00:00+02:00",
       "status": "NS"
     },
     {
