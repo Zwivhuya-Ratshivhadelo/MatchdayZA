@@ -1,0 +1,71 @@
+{
+  "match_id": "2682188",
+  "comp": "national-first-division",
+  "home": "Midlands Wanderers",
+  "away": "Highbury",
+  "updated": "2026-12-16T20:00:37+02:00",
+  "home_score": 3,
+  "away_score": 2,
+  "status": "FT",
+  "minute": null,
+  "events": [],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "51%",
+      "away": "49%"
+    },
+    {
+      "label": "Attacks",
+      "home": "83",
+      "away": "84"
+    },
+    {
+      "label": "Corners",
+      "home": "6",
+      "away": "9"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Offsides",
+      "home": "2",
+      "away": "5"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "27",
+      "away": "31"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "10",
+      "away": "5"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [],
+  "tried365": true
+}

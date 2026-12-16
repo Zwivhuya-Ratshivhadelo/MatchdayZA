@@ -1,0 +1,71 @@
+{
+  "match_id": "2682189",
+  "comp": "national-first-division",
+  "home": "The Bees",
+  "away": "Orbit College FC",
+  "updated": "2026-12-16T20:00:36+02:00",
+  "home_score": 4,
+  "away_score": 2,
+  "status": "FT",
+  "minute": null,
+  "events": [],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "50%",
+      "away": "50%"
+    },
+    {
+      "label": "Attacks",
+      "home": "44",
+      "away": "63"
+    },
+    {
+      "label": "Corners",
+      "home": "7",
+      "away": "6"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Offsides",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "8",
+      "away": "12"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [],
+  "tried365": true
+}
