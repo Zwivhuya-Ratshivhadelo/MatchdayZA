@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Richards Bay",
   "away": "Orlando Pirates",
-  "updated": "2026-12-16T16:48:04+02:00",
+  "updated": "2026-12-16T16:50:29+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "56'",
+  "minute": "60'",
   "events": [
+    {
+      "minute": "60'",
+      "type": "yellow",
+      "player": "Thalente Mbatha",
+      "team": "Orlando Pirates"
+    },
     {
       "minute": "56'",
       "type": "sub",
@@ -72,12 +78,12 @@
     {
       "label": "Fouls",
       "home": "6",
-      "away": "7"
+      "away": "9"
     },
     {
       "label": "Yellow Cards",
       "home": "1",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Red Cards",
@@ -212,9 +218,19 @@
           "pos": "Defender"
         },
         {
+          "no": "36",
+          "name": "K Sebelebele",
+          "pos": "Defender"
+        },
+        {
           "no": "6",
           "name": "L Seema",
           "pos": "Defender"
+        },
+        {
+          "no": "38",
+          "name": "M Padime",
+          "pos": "Midfielder"
         },
         {
           "no": "8",
@@ -232,23 +248,13 @@
           "pos": "Midfielder"
         },
         {
-          "no": "36",
-          "name": "K Sebelebele",
+          "no": "11",
+          "name": "T Moremi",
           "pos": "Midfielder"
         },
         {
           "no": "9",
           "name": "Y Mbuthuma",
-          "pos": "Striker"
-        },
-        {
-          "no": "38",
-          "name": "M Padime",
-          "pos": "Striker"
-        },
-        {
-          "no": "11",
-          "name": "T Moremi",
           "pos": "Striker"
         }
       ],
