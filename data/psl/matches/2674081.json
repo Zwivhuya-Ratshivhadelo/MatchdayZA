@@ -3,12 +3,23 @@
   "comp": "betway-premiership",
   "home": "Polokwane City",
   "away": "Golden Arrows",
-  "updated": "2026-12-16T19:01:02+02:00",
+  "updated": "2026-12-16T19:03:07+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "45+3'",
+  "minute": "45'",
   "events": [
+    {
+      "minute": "45'",
+      "type": "second_half"
+    },
+    {
+      "minute": "45'",
+      "type": "sub",
+      "team": "Polokwane City",
+      "player_in": "Banele Mnguni",
+      "player_out": "Lucky Malatsi"
+    },
     {
       "minute": "45+3'",
       "type": "half_time"
