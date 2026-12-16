@@ -1,13 +1,12 @@
 {
-  "time": "2026-12-16T17:59:54+02:00",
-  "links_found": 6,
+  "time": "2026-12-16T18:02:04+02:00",
+  "links_found": 7,
   "games": [
     {
       "game": "Polokwane City v Golden Arrows",
       "kickoff": "2026-12-16T18:00:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674081",
-      "page": "NS None-None, line-ups 2",
-      "365scores": "NS None-None "
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674081-polokwane-city-vs-golden-arrows",
+      "page": "LIVE 0-0, line-ups 2"
     }
   ]
 }

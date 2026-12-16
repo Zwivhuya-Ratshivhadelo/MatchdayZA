@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-16T17:59:59+02:00",
+  "updated": "2026-12-16T18:02:06+02:00",
   "log": [
     {
       "pos": 1,
@@ -1335,6 +1335,19 @@
       "away_score": 0,
       "status": "FT",
       "minute": "90+4'"
+    },
+    {
+      "home": "Polokwane City",
+      "away": "Golden Arrows",
+      "date": "2026-12-16T18:00:00+02:00",
+      "venue": "Old Peter Mokaba Stadium, Polokwane",
+      "match_id": "2674081",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674081-polokwane-city-vs-golden-arrows",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "0'",
+      "latest": "0' Kick-off"
     }
   ],
   "fixtures": [
@@ -1344,15 +1357,6 @@
       "date": "2026-12-16",
       "venue": "Richards Bay",
       "status": "NS"
-    },
-    {
-      "home": "Polokwane City",
-      "away": "Golden Arrows",
-      "date": "2026-12-16T18:00:00+02:00",
-      "venue": "Old Peter Mokaba Stadium, Polokwane",
-      "status": "NS",
-      "match_id": "2674081",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674081"
     },
     {
       "home": "Stellenbosch FC",
