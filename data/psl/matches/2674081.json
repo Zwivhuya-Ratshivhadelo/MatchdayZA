@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Polokwane City",
   "away": "Golden Arrows",
-  "updated": "2026-12-16T19:41:01+02:00",
+  "updated": "2026-12-16T19:43:07+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "79'",
+  "minute": "85'",
   "events": [
     {
       "minute": "79'",
@@ -98,18 +98,18 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "14",
+      "home": "16",
       "away": "10"
     },
     {
       "label": "Shots on target",
-      "home": "3",
+      "home": "4",
       "away": "2"
     },
     {
       "label": "Corners",
       "home": "6",
-      "away": "7"
+      "away": "8"
     },
     {
       "label": "Offsides",
@@ -254,11 +254,6 @@
           "pos": "Defender"
         },
         {
-          "no": "46",
-          "name": "Siphesihle Msomi",
-          "pos": "Defender"
-        },
-        {
           "no": "20",
           "name": "O Maluleke",
           "pos": "Defender"
@@ -269,13 +264,23 @@
           "pos": "Defender"
         },
         {
+          "no": "25",
+          "name": "A Maxwele",
+          "pos": "Defender"
+        },
+        {
           "no": "41",
           "name": "N Zwane",
           "pos": "Midfielder"
         },
         {
-          "no": "25",
-          "name": "A Maxwele",
+          "no": "49",
+          "name": "N Gasa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "28",
+          "name": "R Van Neel",
           "pos": "Midfielder"
         },
         {
@@ -284,18 +289,13 @@
           "pos": "Midfielder"
         },
         {
+          "no": "46",
+          "name": "Siphesihle Msomi",
+          "pos": "Midfielder"
+        },
+        {
           "no": "40",
           "name": "L Nguse",
-          "pos": "Striker"
-        },
-        {
-          "no": "28",
-          "name": "R Van Neel",
-          "pos": "Striker"
-        },
-        {
-          "no": "49",
-          "name": "N Gasa",
           "pos": "Striker"
         }
       ],
