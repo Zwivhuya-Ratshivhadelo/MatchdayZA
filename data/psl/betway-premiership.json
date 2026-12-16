@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-16T16:33:39+02:00",
+  "updated": "2026-12-16T16:36:06+02:00",
   "log": [
     {
       "pos": 1,
@@ -1330,11 +1330,11 @@
       "venue": "King Goodwill Zwelithini Stadium, Durban",
       "match_id": "2674077",
       "url": "https://www.psl.co.za/matchcentre/detail/2674077-richards-bay-vs-orlando-pirates",
-      "latest": "45+3' Half-time",
+      "latest": "45' Second half under way",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "45+3'"
+      "minute": "45'"
     }
   ],
   "fixtures": [
