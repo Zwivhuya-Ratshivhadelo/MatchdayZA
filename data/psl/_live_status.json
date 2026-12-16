@@ -1,12 +1,10 @@
 {
-  "time": "2026-12-16T17:26:38+02:00",
-  "links_found": 13,
+  "time": "2026-12-16T17:28:57+02:00",
+  "links_found": 12,
   "games": [
     {
       "game": "Richards Bay v Orlando Pirates",
-      "kickoff": "2026-12-16T15:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674077-richards-bay-vs-orlando-pirates",
-      "page": "LIVE 0-0, line-ups 2"
+      "kickoff": "2026-12-16T15:30:00+02:00"
     },
     {
       "game": "The Bees v Orbit College FC",
