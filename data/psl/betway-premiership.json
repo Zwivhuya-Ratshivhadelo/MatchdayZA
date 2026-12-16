@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-16T19:26:23+02:00",
+  "updated": "2026-12-16T19:28:28+02:00",
   "log": [
     {
       "pos": 1,
@@ -1346,8 +1346,8 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "68'",
-      "latest": "65' Yellow card, Lungelo Nguse (Golden Arrows)"
+      "minute": "71'",
+      "latest": "71' Sub, Polokwane City: Monty Batlhabane on for Banele Mnguni"
     }
   ],
   "fixtures": [
