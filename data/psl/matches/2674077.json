@@ -3,17 +3,15 @@
   "comp": "betway-premiership",
   "home": "Richards Bay",
   "away": "Orlando Pirates",
-  "updated": "2026-12-16T17:21:59+02:00",
+  "updated": "2026-12-16T17:24:21+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "90+2'",
+  "minute": "90+4'",
   "events": [
     {
-      "minute": "90+2'",
-      "type": "penalty_won",
-      "team": "Orlando Pirates",
-      "player": "Mohau Nkota"
+      "minute": "90+3'",
+      "type": "var"
     },
     {
       "minute": "90'",
@@ -119,17 +117,17 @@
     {
       "label": "Shots",
       "home": "1",
-      "away": "14"
+      "away": "15"
     },
     {
       "label": "Shots on target",
       "home": "0",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Corners",
       "home": "2",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Offsides",
@@ -138,7 +136,7 @@
     },
     {
       "label": "Fouls",
-      "home": "8",
+      "home": "7",
       "away": "11"
     },
     {
