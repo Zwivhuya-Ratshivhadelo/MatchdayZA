@@ -3,12 +3,227 @@
   "comp": "betway-premiership",
   "home": "Richards Bay",
   "away": "Orlando Pirates",
-  "updated": "2026-12-16T14:41:25+02:00",
+  "updated": "2026-12-16T14:51:44+02:00",
   "home_score": null,
   "away_score": null,
   "status": "NS",
   "minute": null,
   "events": [],
   "stats": [],
-  "lineups": []
+  "lineups": [
+    {
+      "team": "Richards Bay",
+      "starting": [
+        {
+          "no": "16",
+          "name": "N Ngcobo",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "5",
+          "name": "Thembela Sikhakhane",
+          "pos": "Defender"
+        },
+        {
+          "no": "3",
+          "name": "S Khumalo",
+          "pos": "Defender"
+        },
+        {
+          "no": "22",
+          "name": "L Mabuya",
+          "pos": "Defender"
+        },
+        {
+          "no": "25",
+          "name": "Simphiwe Mcineka",
+          "pos": "Defender"
+        },
+        {
+          "no": "30",
+          "name": "Sanele Barns",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "20",
+          "name": "M Mthembu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "45",
+          "name": "B Nashixwa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "8",
+          "name": "L Zikhali",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "17",
+          "name": "T Gumede",
+          "pos": "Striker"
+        },
+        {
+          "no": "27",
+          "name": "N Xulu",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "24",
+          "name": "S Gumede",
+          "pos": "Substitute"
+        },
+        {
+          "no": "12",
+          "name": "S Gumbi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "19",
+          "name": "S Nzama",
+          "pos": "Substitute"
+        },
+        {
+          "no": "37",
+          "name": "S Gwele",
+          "pos": "Substitute"
+        },
+        {
+          "no": "1",
+          "name": "I Otieno",
+          "pos": "Substitute"
+        },
+        {
+          "no": "33",
+          "name": "W Ngema",
+          "pos": "Substitute"
+        },
+        {
+          "no": "14",
+          "name": "L Mahala",
+          "pos": "Substitute"
+        },
+        {
+          "no": "77",
+          "name": "L Khumalo",
+          "pos": "Substitute"
+        },
+        {
+          "no": "15",
+          "name": "M Ndelu",
+          "pos": "Substitute"
+        }
+      ]
+    },
+    {
+      "team": "Orlando Pirates",
+      "starting": [
+        {
+          "no": "24",
+          "name": "Sipho Chaine",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "43",
+          "name": "M Chabatsane",
+          "pos": "Defender"
+        },
+        {
+          "no": "3",
+          "name": "N Ndaba",
+          "pos": "Defender"
+        },
+        {
+          "no": "6",
+          "name": "L Seema",
+          "pos": "Defender"
+        },
+        {
+          "no": "38",
+          "name": "M Padime",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "8",
+          "name": "M Makhaula",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "12",
+          "name": "Oswin Appollis",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "16",
+          "name": "Thalente Mbatha",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "9",
+          "name": "Y Mbuthuma",
+          "pos": "Striker"
+        },
+        {
+          "no": "36",
+          "name": "K Sebelebele",
+          "pos": "Striker"
+        },
+        {
+          "no": "11",
+          "name": "T Moremi",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "27",
+          "name": "Tapelo Xoki",
+          "pos": "Substitute"
+        },
+        {
+          "no": "17",
+          "name": "Evidence Makgopa",
+          "pos": "Substitute"
+        },
+        {
+          "no": "30",
+          "name": "Sihle Nduli",
+          "pos": "Substitute"
+        },
+        {
+          "no": "21",
+          "name": "M Nkota",
+          "pos": "Substitute"
+        },
+        {
+          "no": "29",
+          "name": "M Mthiyane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "32",
+          "name": "S Dladla",
+          "pos": "Substitute"
+        },
+        {
+          "no": "20",
+          "name": "S Selepe",
+          "pos": "Substitute"
+        },
+        {
+          "no": "41",
+          "name": "B Mabuza",
+          "pos": "Substitute"
+        },
+        {
+          "no": "7",
+          "name": "Deon Hotto",
+          "pos": "Substitute"
+        }
+      ]
+    }
+  ]
 }
