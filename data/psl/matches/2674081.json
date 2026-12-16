@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Polokwane City",
   "away": "Golden Arrows",
-  "updated": "2026-12-16T19:17:52+02:00",
+  "updated": "2026-12-16T19:19:58+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "59'",
+  "minute": "61'",
   "events": [
+    {
+      "minute": "60'",
+      "type": "sub",
+      "team": "Golden Arrows",
+      "player_in": "Eroine Agnikoi",
+      "player_out": "Nhlanhla Gasa"
+    },
+    {
+      "minute": "60'",
+      "type": "sub",
+      "team": "Golden Arrows",
+      "player_in": "Nduduzo Sibiya",
+      "player_out": "Osborn Maluleke"
+    },
     {
       "minute": "45'",
       "type": "second_half"
@@ -39,12 +53,12 @@
     {
       "label": "Shots",
       "home": "11",
-      "away": "9"
+      "away": "10"
     },
     {
       "label": "Shots on target",
       "home": "2",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Corners",
