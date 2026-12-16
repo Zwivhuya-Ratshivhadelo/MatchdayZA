@@ -3,12 +3,16 @@
   "comp": "betway-premiership",
   "home": "Polokwane City",
   "away": "Golden Arrows",
-  "updated": "2026-12-16T18:48:26+02:00",
+  "updated": "2026-12-16T18:50:33+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "45+1'",
+  "minute": "45+3'",
   "events": [
+    {
+      "minute": "45+3'",
+      "type": "half_time"
+    },
     {
       "minute": "18'",
       "type": "yellow",
@@ -24,7 +28,7 @@
     {
       "label": "Shots",
       "home": "7",
-      "away": "7"
+      "away": "8"
     },
     {
       "label": "Shots on target",
@@ -34,7 +38,7 @@
     {
       "label": "Corners",
       "home": "4",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Offsides",
