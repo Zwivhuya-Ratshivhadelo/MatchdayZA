@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Richards Bay",
   "away": "Orlando Pirates",
-  "updated": "2026-12-16T17:12:20+02:00",
+  "updated": "2026-12-16T17:14:46+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "81'",
+  "minute": "84'",
   "events": [
+    {
+      "minute": "84'",
+      "type": "sub",
+      "team": "Orlando Pirates",
+      "player_in": "Mohau Nkota",
+      "player_out": "Thalente Mbatha"
+    },
+    {
+      "minute": "84'",
+      "type": "sub",
+      "team": "Orlando Pirates",
+      "player_in": "Simphiwe Selepe",
+      "player_out": "Kamogelo Sebelebele"
+    },
     {
       "minute": "81'",
       "type": "sub",
@@ -93,7 +107,7 @@
     {
       "label": "Shots",
       "home": "1",
-      "away": "13"
+      "away": "14"
     },
     {
       "label": "Shots on target",

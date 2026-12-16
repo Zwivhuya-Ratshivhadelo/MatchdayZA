@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-16T17:12:29+02:00",
+  "updated": "2026-12-16T17:14:54+02:00",
   "log": [
     {
       "pos": 1,
@@ -1349,7 +1349,7 @@
       "home_score": 4,
       "away_score": 2,
       "status": "LIVE",
-      "minute": "77'"
+      "minute": "79'"
     },
     {
       "home": "Midlands Wanderers",
@@ -1361,7 +1361,7 @@
       "home_score": 3,
       "away_score": 2,
       "status": "LIVE",
-      "minute": "86'"
+      "minute": "88'"
     },
     {
       "home": "Hungry Lions",
@@ -1373,7 +1373,7 @@
       "home_score": 0,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "81'"
+      "minute": "83'"
     }
   ],
   "fixtures": [
