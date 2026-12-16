@@ -1,0 +1,229 @@
+{
+  "match_id": "2674081",
+  "comp": "betway-premiership",
+  "home": "Polokwane City",
+  "away": "Golden Arrows",
+  "updated": "2026-12-16T17:53:44+02:00",
+  "home_score": null,
+  "away_score": null,
+  "status": "NS",
+  "minute": null,
+  "events": [],
+  "stats": [],
+  "lineups": [
+    {
+      "team": "Polokwane City",
+      "starting": [
+        {
+          "no": "30",
+          "name": "M Makhavhu",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "42",
+          "name": "S Manthosi",
+          "pos": "Defender"
+        },
+        {
+          "no": "22",
+          "name": "E Ramaja",
+          "pos": "Defender"
+        },
+        {
+          "no": "4",
+          "name": "B Nikani",
+          "pos": "Defender"
+        },
+        {
+          "no": "3",
+          "name": "T Nkwe",
+          "pos": "Defender"
+        },
+        {
+          "no": "21",
+          "name": "Manuel Kambala Nhanga Kambala",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "28",
+          "name": "L Malatsi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "17",
+          "name": "B Dlamini",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "18",
+          "name": "G Philander",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "14",
+          "name": "Ndamulelo Maphangule",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "44",
+          "name": "T Molokwane",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "29",
+          "name": "M Khosa",
+          "pos": "Substitute"
+        },
+        {
+          "no": "5",
+          "name": "M Mvundlela",
+          "pos": "Substitute"
+        },
+        {
+          "no": "60",
+          "name": "A Ngwenya",
+          "pos": "Substitute"
+        },
+        {
+          "no": "47",
+          "name": "M Batlhabane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "6",
+          "name": "Sapholwethu Kelepu",
+          "pos": "Substitute"
+        },
+        {
+          "no": "27",
+          "name": "Malebogo Modise",
+          "pos": "Substitute"
+        },
+        {
+          "no": "16",
+          "name": "S Mashini",
+          "pos": "Substitute"
+        },
+        {
+          "no": "35",
+          "name": "B Mnguni",
+          "pos": "Substitute"
+        },
+        {
+          "no": "46",
+          "name": "T Matube",
+          "pos": "Substitute"
+        }
+      ]
+    },
+    {
+      "team": "Golden Arrows",
+      "starting": [
+        {
+          "no": "27",
+          "name": "Thakasani Mbanjwa",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "38",
+          "name": "N Mabaso",
+          "pos": "Defender"
+        },
+        {
+          "no": "46",
+          "name": "Siphesihle Msomi",
+          "pos": "Defender"
+        },
+        {
+          "no": "20",
+          "name": "O Maluleke",
+          "pos": "Defender"
+        },
+        {
+          "no": "4",
+          "name": "A Jiyane",
+          "pos": "Defender"
+        },
+        {
+          "no": "41",
+          "name": "N Zwane",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "25",
+          "name": "A Maxwele",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "24",
+          "name": "N Dlamini",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "40",
+          "name": "L Nguse",
+          "pos": "Striker"
+        },
+        {
+          "no": "28",
+          "name": "R Van Neel",
+          "pos": "Striker"
+        },
+        {
+          "no": "49",
+          "name": "N Gasa",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "3",
+          "name": "K Shezi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "26",
+          "name": "E Agnikoi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "11",
+          "name": "Nduduzo Sibiya",
+          "pos": "Substitute"
+        },
+        {
+          "no": "29",
+          "name": "S Sithole",
+          "pos": "Substitute"
+        },
+        {
+          "no": "37",
+          "name": "S Mazibuko",
+          "pos": "Substitute"
+        },
+        {
+          "no": "35",
+          "name": "Themba Mantshiyane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "39",
+          "name": "A Booysen",
+          "pos": "Substitute"
+        },
+        {
+          "no": "19",
+          "name": "Dumisani Msibi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "17",
+          "name": "TP Khumalo",
+          "pos": "Substitute"
+        }
+      ]
+    }
+  ]
+}
