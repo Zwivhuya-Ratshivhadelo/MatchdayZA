@@ -3,12 +3,24 @@
   "comp": "betway-premiership",
   "home": "Polokwane City",
   "away": "Golden Arrows",
-  "updated": "2026-12-16T19:22:04+02:00",
+  "updated": "2026-12-16T19:24:11+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "64'",
+  "minute": "65'",
   "events": [
+    {
+      "minute": "65'",
+      "type": "yellow",
+      "player": "Lungelo Nguse",
+      "team": "Golden Arrows"
+    },
+    {
+      "minute": "61'",
+      "type": "yellow",
+      "player": "Banele Mnguni",
+      "team": "Polokwane City"
+    },
     {
       "minute": "60'",
       "type": "sub",
@@ -73,12 +85,12 @@
     {
       "label": "Fouls",
       "home": "10",
-      "away": "6"
+      "away": "7"
     },
     {
       "label": "Yellow Cards",
-      "home": "1",
-      "away": "0"
+      "home": "2",
+      "away": "1"
     },
     {
       "label": "Red Cards",
