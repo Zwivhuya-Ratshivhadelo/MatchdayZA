@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Richards Bay",
   "away": "Orlando Pirates",
-  "updated": "2026-12-16T16:01:58+02:00",
+  "updated": "2026-12-16T16:04:20+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
   "minute": "30'",
   "events": [
+    {
+      "minute": "30'",
+      "type": "yellow",
+      "player": "Moses Mthembu",
+      "team": "Richards Bay"
+    },
     {
       "minute": "30'",
       "type": "sub",
@@ -50,12 +56,12 @@
     },
     {
       "label": "Fouls",
-      "home": "3",
+      "home": "4",
       "away": "5"
     },
     {
       "label": "Yellow Cards",
-      "home": "0",
+      "home": "1",
       "away": "1"
     },
     {
