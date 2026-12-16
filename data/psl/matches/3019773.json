@@ -3,11 +3,11 @@
   "comp": "national-first-division",
   "home": "The Bees",
   "away": "Orbit College FC",
-  "updated": "2026-12-16T16:52:58+02:00",
+  "updated": "2026-12-16T16:55:27+02:00",
   "home_score": 3,
   "away_score": 2,
   "status": "LIVE",
-  "minute": "57'",
+  "minute": "60'",
   "stats": [
     {
       "label": "Possession",
@@ -16,13 +16,13 @@
     },
     {
       "label": "Attacks",
-      "home": "29",
+      "home": "31",
       "away": "39"
     },
     {
       "label": "Corners",
       "home": "6",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Free Kicks",
@@ -37,7 +37,7 @@
     {
       "label": "Throw-Ins",
       "home": "3",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Goal Kicks",
