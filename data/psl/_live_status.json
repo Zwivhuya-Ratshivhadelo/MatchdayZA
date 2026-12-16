@@ -1,30 +1,33 @@
 {
-  "time": "2026-12-16T15:22:38+02:00",
-  "links_found": 12,
+  "time": "2026-12-16T15:32:58+02:00",
+  "links_found": 13,
   "games": [
     {
       "game": "Richards Bay v Orlando Pirates",
       "kickoff": "2026-12-16T15:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674077",
-      "page": "NS None-None, line-ups 2"
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674077-richards-bay-vs-orlando-pirates",
+      "page": "LIVE 0-0, line-ups 2"
     },
     {
       "game": "The Bees v Orbit College FC",
       "kickoff": "2026-12-16T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019773",
-      "page": "NS None-None, line-ups 0"
+      "page": "NS None-None, line-ups 0",
+      "365scores": "LIVE 0-0 1'"
     },
     {
       "game": "Midlands Wanderers v Highbury",
       "kickoff": "2026-12-16T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019607",
-      "page": "NS None-None, line-ups 0"
+      "page": "NS None-None, line-ups 0",
+      "365scores": "LIVE 0-0 5'"
     },
     {
       "game": "Hungry Lions v Lerumo Lions",
       "kickoff": "2026-12-16T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019714",
-      "page": "NS None-None, line-ups 0"
+      "page": "NS None-None, line-ups 0",
+      "365scores": "NS None-None "
     }
   ]
 }

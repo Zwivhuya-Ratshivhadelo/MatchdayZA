@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-16T15:22:41+02:00",
+  "updated": "2026-12-16T15:33:01+02:00",
   "log": [
     {
       "pos": 1,
@@ -1322,6 +1322,19 @@
       "date": "2026-12-15T19:30:00+02:00",
       "venue": "Loftus Versfeld Stadium, Pretoria",
       "status": "FT"
+    },
+    {
+      "home": "Richards Bay",
+      "away": "Orlando Pirates",
+      "date": "2026-12-16T15:30:00+02:00",
+      "venue": "King Goodwill Zwelithini Stadium, Durban",
+      "match_id": "2674077",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674077-richards-bay-vs-orlando-pirates",
+      "latest": "0' Kick-off",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE",
+      "minute": "1'"
     }
   ],
   "fixtures": [
@@ -1331,15 +1344,6 @@
       "date": "2026-12-16",
       "venue": "Richards Bay",
       "status": "NS"
-    },
-    {
-      "home": "Richards Bay",
-      "away": "Orlando Pirates",
-      "date": "2026-12-16T15:30:00+02:00",
-      "venue": "King Goodwill Zwelithini Stadium, Durban",
-      "status": "NS",
-      "match_id": "2674077",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674077"
     },
     {
       "home": "Polokwane City",
