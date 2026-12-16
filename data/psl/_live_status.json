@@ -1,28 +1,30 @@
 {
-  "time": "2026-12-15T21:30:22+02:00",
-  "links_found": 7,
+  "time": "2026-12-16T14:20:24+02:00",
+  "links_found": 12,
   "games": [
     {
-      "game": "Chippa United v AmaZulu FC",
-      "kickoff": "2026-12-15T19:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674074-chippa-united-vs-amazulu-fc",
-      "page": "FT 0-1, line-ups 2"
+      "game": "Richards Bay v Orlando Pirates",
+      "kickoff": "2026-12-16T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674077",
+      "page": "NS None-None, line-ups 0"
     },
     {
-      "game": "Durban City v Marumo Gallants",
-      "kickoff": "2026-12-15T19:30:00+02:00"
+      "game": "The Bees v Orbit College FC",
+      "kickoff": "2026-12-16T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/3019773",
+      "page": "NS None-None, line-ups 0"
     },
     {
-      "game": "Kaizer Chiefs v TS Galaxy",
-      "kickoff": "2026-12-15T19:30:00+02:00"
+      "game": "Midlands Wanderers v Highbury",
+      "kickoff": "2026-12-16T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/3019607",
+      "page": "NS None-None, line-ups 0"
     },
     {
-      "game": "Kruger United v Siwelele",
-      "kickoff": "2026-12-15T19:30:00+02:00"
-    },
-    {
-      "game": "Stellenbosch FC v Milford FC",
-      "kickoff": "2026-12-15T19:30:00+02:00"
+      "game": "Hungry Lions v Lerumo Lions",
+      "kickoff": "2026-12-16T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/3019714",
+      "page": "NS None-None, line-ups 0"
     }
   ]
 }
