@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Polokwane City",
   "away": "Golden Arrows",
-  "updated": "2026-12-16T19:36:49+02:00",
+  "updated": "2026-12-16T19:38:55+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
   "minute": "79'",
   "events": [
+    {
+      "minute": "79'",
+      "type": "sub",
+      "team": "Golden Arrows",
+      "player_in": "Sifiso Mazibuko",
+      "player_out": "Ronaldo Van Neel"
+    },
     {
       "minute": "79'",
       "type": "sub",
