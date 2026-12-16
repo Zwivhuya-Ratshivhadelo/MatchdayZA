@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Richards Bay",
   "away": "Orlando Pirates",
-  "updated": "2026-12-16T17:00:07+02:00",
+  "updated": "2026-12-16T17:02:35+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "66'",
+  "minute": "72'",
   "events": [
+    {
+      "minute": "71'",
+      "type": "sub",
+      "team": "Richards Bay",
+      "player_in": "Wandile Ngema",
+      "player_out": "Thulani Gumede"
+    },
+    {
+      "minute": "71'",
+      "type": "sub",
+      "team": "Richards Bay",
+      "player_in": "Luyanda Khumalo",
+      "player_out": "Lindokuhle Zikhali"
+    },
     {
       "minute": "66'",
       "type": "sub",
@@ -91,8 +105,8 @@
     },
     {
       "label": "Fouls",
-      "home": "6",
-      "away": "9"
+      "home": "7",
+      "away": "10"
     },
     {
       "label": "Yellow Cards",
