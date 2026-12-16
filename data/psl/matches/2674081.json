@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Polokwane City",
   "away": "Golden Arrows",
-  "updated": "2026-12-16T19:34:44+02:00",
+  "updated": "2026-12-16T19:36:49+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "77'",
+  "minute": "79'",
   "events": [
+    {
+      "minute": "79'",
+      "type": "sub",
+      "team": "Golden Arrows",
+      "player_in": "Sabelo Sithole",
+      "player_out": "Nhlanhla Zwane"
+    },
+    {
+      "minute": "79'",
+      "type": "sub",
+      "team": "Golden Arrows",
+      "player_in": "Khulekani Shezi",
+      "player_out": "Ayabulela Maxwele"
+    },
     {
       "minute": "71'",
       "type": "sub",
@@ -77,12 +91,12 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "11",
+      "home": "14",
       "away": "10"
     },
     {
       "label": "Shots on target",
-      "home": "2",
+      "home": "3",
       "away": "2"
     },
     {
@@ -97,7 +111,7 @@
     },
     {
       "label": "Fouls",
-      "home": "12",
+      "home": "13",
       "away": "9"
     },
     {
