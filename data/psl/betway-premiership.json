@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-16T23:00:29+02:00",
+  "updated": "2026-12-17T00:00:27+02:00",
   "log": [
     {
       "pos": 1,
@@ -1351,13 +1351,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Mamelodi Sundowns",
-      "away": "Sekhukhune United",
-      "date": "2026-12-16",
-      "venue": "Richards Bay",
-      "status": "NS"
-    },
     {
       "home": "Stellenbosch FC",
       "away": "Mamelodi Sundowns",
