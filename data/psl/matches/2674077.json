@@ -3,18 +3,25 @@
   "comp": "betway-premiership",
   "home": "Richards Bay",
   "away": "Orlando Pirates",
-  "updated": "2026-12-16T16:55:22+02:00",
+  "updated": "2026-12-16T16:57:45+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "65'",
+  "minute": "66'",
   "events": [
     {
-      "minute": "64'",
+      "minute": "66'",
       "type": "sub",
       "team": "Orlando Pirates",
       "player_in": "Mthetheleli Mthiyane",
-      "player_out": "Thalente Mbatha"
+      "player_out": "Makhehlene Makhaula"
+    },
+    {
+      "minute": "66'",
+      "type": "sub",
+      "team": "Orlando Pirates",
+      "player_in": "Bheki Mabuza",
+      "player_out": "Mpho Padime"
     },
     {
       "minute": "60'",

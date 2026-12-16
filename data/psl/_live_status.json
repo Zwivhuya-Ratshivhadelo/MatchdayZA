@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-16T16:55:14+02:00",
+  "time": "2026-12-16T16:57:42+02:00",
   "links_found": 13,
   "games": [
     {
@@ -13,21 +13,21 @@
       "kickoff": "2026-12-16T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019773",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 3-2 60'"
+      "365scores": "LIVE 4-2 62'"
     },
     {
       "game": "Midlands Wanderers v Highbury",
       "kickoff": "2026-12-16T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019607",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 3-2 69'"
+      "365scores": "LIVE 3-2 71'"
     },
     {
       "game": "Hungry Lions v Lerumo Lions",
       "kickoff": "2026-12-16T15:30:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/3019714",
       "page": "NS None-None, line-ups 0",
-      "365scores": "LIVE 0-1 64'"
+      "365scores": "LIVE 0-1 66'"
     }
   ]
 }

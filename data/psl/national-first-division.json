@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-16T16:55:30+02:00",
+  "updated": "2026-12-16T16:57:52+02:00",
   "log": [
     {
       "pos": 1,
@@ -1346,10 +1346,10 @@
       "venue": "KaNyamazane Stadium, Nelspruit",
       "match_id": "3019773",
       "url": "https://www.psl.co.za/matchcentre/detail/3019773",
-      "home_score": 3,
+      "home_score": 4,
       "away_score": 2,
       "status": "LIVE",
-      "minute": "60'"
+      "minute": "62'"
     },
     {
       "home": "Midlands Wanderers",
@@ -1361,7 +1361,7 @@
       "home_score": 3,
       "away_score": 2,
       "status": "LIVE",
-      "minute": "69'"
+      "minute": "71'"
     },
     {
       "home": "Hungry Lions",
@@ -1373,7 +1373,7 @@
       "home_score": 0,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "64'"
+      "minute": "66'"
     }
   ],
   "fixtures": [
