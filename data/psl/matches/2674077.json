@@ -3,7 +3,7 @@
   "comp": "betway-premiership",
   "home": "Richards Bay",
   "away": "Orlando Pirates",
-  "updated": "2026-12-16T15:45:02+02:00",
+  "updated": "2026-12-16T15:47:27+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
@@ -18,7 +18,7 @@
     {
       "label": "Shots",
       "home": "0",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Shots on target",
@@ -183,11 +183,6 @@
           "pos": "Defender"
         },
         {
-          "no": "38",
-          "name": "M Padime",
-          "pos": "Midfielder"
-        },
-        {
           "no": "8",
           "name": "M Makhaula",
           "pos": "Midfielder"
@@ -203,13 +198,18 @@
           "pos": "Midfielder"
         },
         {
+          "no": "36",
+          "name": "K Sebelebele",
+          "pos": "Midfielder"
+        },
+        {
           "no": "9",
           "name": "Y Mbuthuma",
           "pos": "Striker"
         },
         {
-          "no": "36",
-          "name": "K Sebelebele",
+          "no": "38",
+          "name": "M Padime",
           "pos": "Striker"
         },
         {
