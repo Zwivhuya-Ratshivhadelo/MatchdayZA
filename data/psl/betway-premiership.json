@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-16T19:05:19+02:00",
+  "updated": "2026-12-16T19:07:24+02:00",
   "log": [
     {
       "pos": 1,
@@ -1346,7 +1346,7 @@
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "46'",
+      "minute": "48'",
       "latest": "45' Second half under way"
     }
   ],
