@@ -3,21 +3,21 @@
   "comp": "national-first-division",
   "home": "Midlands Wanderers",
   "away": "Highbury",
-  "updated": "2026-12-16T15:49:59+02:00",
+  "updated": "2026-12-16T15:52:32+02:00",
   "home_score": 0,
-  "away_score": 1,
+  "away_score": 2,
   "status": "LIVE",
-  "minute": "22'",
+  "minute": "24'",
   "stats": [
     {
       "label": "Possession",
-      "home": "54%",
-      "away": "46%"
+      "home": "55%",
+      "away": "45%"
     },
     {
       "label": "Attacks",
-      "home": "19",
-      "away": "14"
+      "home": "22",
+      "away": "17"
     },
     {
       "label": "Corners",
@@ -31,18 +31,18 @@
     },
     {
       "label": "Offsides",
-      "home": "1",
+      "home": "2",
       "away": "0"
     },
     {
       "label": "Throw-Ins",
-      "home": "5",
+      "home": "6",
       "away": "5"
     },
     {
       "label": "Goal Kicks",
       "home": "1",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Yellow Cards",
