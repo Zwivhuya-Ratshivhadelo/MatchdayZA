@@ -3,7 +3,7 @@
   "comp": "national-first-division",
   "home": "Cape Town City FC",
   "away": "University of Pretoria",
-  "updated": "2026-12-17T17:20:15+02:00",
+  "updated": "2026-12-17T17:22:32+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
@@ -36,13 +36,13 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "18",
+      "home": "19",
       "away": "6"
     },
     {
       "label": "Goal Kicks",
       "home": "2",
-      "away": "16"
+      "away": "17"
     },
     {
       "label": "Yellow Cards",
