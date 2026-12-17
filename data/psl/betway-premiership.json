@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-17T10:00:35+02:00",
+  "updated": "2026-12-17T11:00:25+02:00",
   "log": [
     {
       "pos": 1,
@@ -1366,6 +1366,13 @@
       "status": "NS"
     },
     {
+      "home": "Orlando Pirates",
+      "away": "Stellenbosch FC",
+      "date": "2026-12-19",
+      "venue": "Marumo Gallants",
+      "status": "NS"
+    },
+    {
       "home": "Marumo Gallants",
       "away": "Kaizer Chiefs",
       "date": "2026-12-19T15:30:00+02:00",
@@ -1496,6 +1503,13 @@
       "away": "Durban City",
       "date": "2027-01-10T18:00:00+02:00",
       "venue": "FNB Stadium, Johannesburg",
+      "status": "NS"
+    },
+    {
+      "home": "Mamelodi Sundowns",
+      "away": "Sekhukhune United",
+      "date": "2027-01-12T19:30:00+02:00",
+      "venue": "Loftus Versfeld Stadium, Pretoria",
       "status": "NS"
     },
     {
