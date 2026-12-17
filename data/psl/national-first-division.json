@@ -4,7 +4,7 @@
   "short": "Championship",
   "league": true,
   "source": "https://www.psl.co.za/tournament/national-first-division",
-  "updated": "2026-12-17T17:30:27+02:00",
+  "updated": "2026-12-17T18:30:31+02:00",
   "log": [
     {
       "pos": 1,
@@ -40,10 +40,10 @@
       "pos": 4,
       "team": "Cape Town City FC",
       "club": "Cape_Town_City_FC",
-      "p": 14,
+      "p": 15,
       "w": 7,
       "d": 4,
-      "l": 3,
+      "l": 4,
       "pts": 25
     },
     {
@@ -138,6 +138,16 @@
     },
     {
       "pos": 14,
+      "team": "University of Pretoria",
+      "club": "University_of_Pretoria",
+      "p": 15,
+      "w": 3,
+      "d": 4,
+      "l": 8,
+      "pts": 13
+    },
+    {
+      "pos": 15,
       "team": "Orbit College FC",
       "club": "Orbit_College_FC",
       "p": 15,
@@ -145,16 +155,6 @@
       "d": 5,
       "l": 8,
       "pts": 11
-    },
-    {
-      "pos": 15,
-      "team": "University of Pretoria",
-      "club": "University_of_Pretoria",
-      "p": 14,
-      "w": 2,
-      "d": 4,
-      "l": 8,
-      "pts": 10
     },
     {
       "pos": 16,
@@ -1375,14 +1375,13 @@
     {
       "home": "Cape Town City FC",
       "away": "University of Pretoria",
-      "date": "2026-12-17T15:30:00+02:00",
+      "date": "2026-12-17",
       "venue": "Athlone Stadium, Cape Town",
-      "match_id": "3019753",
-      "url": "https://www.psl.co.za/matchcentre/detail/3019753",
+      "match_id": "2682187",
+      "url": "https://www.psl.co.za/matchcentre/detail/2682187-cape-town-city-fc-vs-university-of-pr",
       "home_score": 0,
       "away_score": 1,
-      "status": "FT",
-      "minute": "87'"
+      "status": "FT"
     }
   ],
   "fixtures": [
@@ -1419,6 +1418,13 @@
       "away": "Venda Football Club",
       "date": "2027-01-12T15:30:00+02:00",
       "venue": "Tuks Stadium, Pretoria",
+      "status": "NS"
+    },
+    {
+      "home": "Lerumo Lions",
+      "away": "The Bees",
+      "date": "2027-01-13T15:30:00+02:00",
+      "venue": "Dobsonville Stadium, Soweto, Johannesburg",
       "status": "NS"
     }
   ],
