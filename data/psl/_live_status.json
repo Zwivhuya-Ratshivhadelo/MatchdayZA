@@ -1,12 +1,12 @@
 {
-  "time": "2026-12-16T19:52:54+02:00",
-  "links_found": 7,
+  "time": "2026-12-17T14:20:05+02:00",
+  "links_found": 6,
   "games": [
     {
-      "game": "Polokwane City v Golden Arrows",
-      "kickoff": "2026-12-16T18:00:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674081-polokwane-city-vs-golden-arrows",
-      "page": "FT 0-1, line-ups 2"
+      "game": "Cape Town City FC v University of Pretoria",
+      "kickoff": "2026-12-17T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/3019753",
+      "page": "NS None-None, line-ups 0"
     }
   ]
 }
