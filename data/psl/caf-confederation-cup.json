@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-17T09:00:40+02:00",
+  "updated": "2026-12-17T10:00:43+02:00",
   "log": [],
   "groups": [
     {
@@ -1604,7 +1604,7 @@
       "match_id": "c4886719",
       "status": "NS",
       "sa": true,
-      "venue": "11 June Stadium"
+      "venue": "Chatsworth Stadium"
     },
     {
       "home": "Primeiro de Agosto",
@@ -1644,7 +1644,7 @@
       "date": "2026-12-20T21:00:00+02:00",
       "match_id": "c4886715",
       "status": "NS",
-      "venue": "Stade du 5 Juillet 1962"
+      "venue": "Stade 5 Juillet 1962"
     },
     {
       "home": "Black Bulls Maputo",
