@@ -5,7 +5,7 @@
   "name": "WC Stream A",
   "slug": "wc-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17738&stream_id=28002",
-  "updated": "2026-12-16T22:02:00+02:00",
+  "updated": "2026-12-17T06:02:01+02:00",
   "log": [
     {
       "pos": 1,
@@ -925,14 +925,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Saxon Rovers FC",
-      "away": "Santos FC",
-      "match_no": 6,
-      "url": "https://inqaku.com/match/view?stream_id=28002&match_no=6&s=l",
-      "date": "2026-12-16T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Ikapa Sporting FC",
       "away": "Ubuntu Football Club",

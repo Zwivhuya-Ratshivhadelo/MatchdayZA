@@ -5,7 +5,7 @@
   "name": "WC Stream B",
   "slug": "wc-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17738&stream_id=28003",
-  "updated": "2026-12-16T22:02:05+02:00",
+  "updated": "2026-12-17T06:02:06+02:00",
   "log": [
     {
       "pos": 1,
@@ -845,38 +845,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Ubuntu Spartans FC",
-      "away": "Maties FC",
-      "match_no": 11,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=11&s=l",
-      "date": "2026-12-16T12:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Ubuntu Spartans FC",
-      "away": "Diadora FC",
-      "match_no": 31,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=31&s=l",
-      "date": "2026-12-16T12:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Barcelona FC",
-      "away": "Royal Blues FC",
-      "match_no": 12,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=12&s=l",
-      "date": "2026-12-16T14:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "FC Kayamandi",
-      "away": "One Football Club",
-      "match_no": 47,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=47&s=l",
-      "date": "2026-12-16T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Maties FC",
       "away": "Royal Blues FC",
