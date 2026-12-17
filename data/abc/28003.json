@@ -5,7 +5,7 @@
   "name": "WC Stream B",
   "slug": "wc-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17738&stream_id=28003",
-  "updated": "2026-12-17T18:31:57+02:00",
+  "updated": "2026-12-17T22:31:56+02:00",
   "log": [
     {
       "pos": 1,
@@ -45,50 +45,50 @@
     },
     {
       "pos": 4,
-      "team": "FC Kayamandi",
+      "team": "One Football Club",
       "p": 11,
       "w": 6,
-      "d": 2,
-      "l": 3,
-      "gf": 22,
-      "ga": 9,
-      "gd": 13,
-      "pts": 20
+      "d": 4,
+      "l": 1,
+      "gf": 25,
+      "ga": 11,
+      "gd": 14,
+      "pts": 22
     },
     {
       "pos": 5,
-      "team": "One Football Club",
-      "p": 10,
-      "w": 5,
-      "d": 4,
-      "l": 1,
-      "gf": 21,
-      "ga": 11,
-      "gd": 10,
-      "pts": 19
+      "team": "FC Kayamandi",
+      "p": 12,
+      "w": 6,
+      "d": 2,
+      "l": 4,
+      "gf": 22,
+      "ga": 13,
+      "gd": 9,
+      "pts": 20
     },
     {
       "pos": 6,
       "team": "Diadora FC",
-      "p": 11,
-      "w": 5,
+      "p": 12,
+      "w": 6,
       "d": 1,
       "l": 5,
-      "gf": 17,
-      "ga": 13,
-      "gd": 4,
-      "pts": 16
+      "gf": 19,
+      "ga": 14,
+      "gd": 5,
+      "pts": 19
     },
     {
       "pos": 7,
       "team": "Ubuntu Spartans FC",
-      "p": 10,
+      "p": 11,
       "w": 5,
       "d": 1,
-      "l": 4,
-      "gf": 22,
-      "ga": 24,
-      "gd": -2,
+      "l": 5,
+      "gf": 23,
+      "ga": 26,
+      "gd": -3,
       "pts": 16
     },
     {
@@ -106,17 +106,29 @@
     {
       "pos": 9,
       "team": "Barcelona FC",
-      "p": 12,
+      "p": 13,
       "w": 2,
       "d": 3,
-      "l": 7,
+      "l": 8,
       "gf": 11,
-      "ga": 24,
-      "gd": -13,
+      "ga": 26,
+      "gd": -15,
       "pts": 9
     },
     {
       "pos": 10,
+      "team": "Royal Blues FC",
+      "p": 12,
+      "w": 1,
+      "d": 5,
+      "l": 6,
+      "gf": 15,
+      "ga": 22,
+      "gd": -7,
+      "pts": 8
+    },
+    {
+      "pos": 11,
       "team": "Mbekweni Cosmos FC",
       "p": 12,
       "w": 2,
@@ -126,18 +138,6 @@
       "ga": 36,
       "gd": -26,
       "pts": 7
-    },
-    {
-      "pos": 11,
-      "team": "Royal Blues FC",
-      "p": 11,
-      "w": 0,
-      "d": 5,
-      "l": 6,
-      "gf": 13,
-      "ga": 22,
-      "gd": -9,
-      "pts": 5
     },
     {
       "pos": 12,
@@ -841,6 +841,36 @@
       "date": "2026-12-12",
       "home_score": 1,
       "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "FC Kayamandi",
+      "away": "One Football Club",
+      "match_no": 47,
+      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=47&s=l",
+      "date": "2026-12-16",
+      "home_score": 0,
+      "away_score": 4,
+      "status": "FT"
+    },
+    {
+      "home": "Barcelona FC",
+      "away": "Royal Blues FC",
+      "match_no": 12,
+      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=12&s=l",
+      "date": "2026-12-16",
+      "home_score": 0,
+      "away_score": 2,
+      "status": "FT"
+    },
+    {
+      "home": "Ubuntu Spartans FC",
+      "away": "Diadora FC",
+      "match_no": 31,
+      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=31&s=l",
+      "date": "2026-12-16",
+      "home_score": 1,
+      "away_score": 2,
       "status": "FT"
     }
   ],
