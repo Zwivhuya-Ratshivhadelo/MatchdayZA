@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-18T21:56:07+02:00",
+  "updated": "2026-12-18T23:00:38+02:00",
   "log": [],
   "groups": [
     {
@@ -619,9 +619,9 @@
           "w": 2,
           "d": 0,
           "l": 1,
-          "gf": 5,
+          "gf": 6,
           "ga": 4,
-          "gd": 1,
+          "gd": 2,
           "pts": 6
         },
         {
@@ -644,8 +644,8 @@
           "d": 0,
           "l": 2,
           "gf": 2,
-          "ga": 2,
-          "gd": 0,
+          "ga": 3,
+          "gd": -1,
           "pts": 3
         },
         {
@@ -1584,10 +1584,9 @@
       "away": "AS Maniema Union",
       "date": "2026-12-18T21:00:00+02:00",
       "match_id": "c4904316",
-      "status": "LIVE",
-      "home_score": 1,
+      "status": "FT",
+      "home_score": 2,
       "away_score": 0,
-      "minute": "HT",
       "venue": "Stade de Nelson Mandela"
     }
   ],

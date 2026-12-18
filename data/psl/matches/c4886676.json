@@ -2,10 +2,40 @@
   "home": "Esperance ST",
   "away": "Petro Luanda",
   "status": "LIVE",
-  "minute": "HT",
-  "home_score": 3,
-  "away_score": 1,
+  "minute": "90+5'",
+  "home_score": 4,
+  "away_score": 3,
   "events": [
+    {
+      "minute": "88'",
+      "type": "goal",
+      "team": "Esperance ST",
+      "player": "Hazem Mastouri",
+      "score": [
+        4,
+        3
+      ]
+    },
+    {
+      "minute": "50'",
+      "type": "goal",
+      "team": "Petro Luanda",
+      "player": "Tiago Reis",
+      "score": [
+        3,
+        3
+      ]
+    },
+    {
+      "minute": "47'",
+      "type": "goal",
+      "team": "Petro Luanda",
+      "player": "Jonathan Rubio Toro",
+      "score": [
+        3,
+        2
+      ]
+    },
     {
       "minute": "45'",
       "type": "goal",
@@ -56,23 +86,23 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "45%",
-      "away": "55%"
+      "home": "52%",
+      "away": "48%"
     },
     {
       "label": "Attacks",
-      "home": "33",
-      "away": "41"
+      "home": "75",
+      "away": "66"
     },
     {
       "label": "Corners",
-      "home": "0",
-      "away": "2"
+      "home": "3",
+      "away": "3"
     },
     {
       "label": "Free Kicks",
-      "home": "6",
-      "away": "6"
+      "home": "13",
+      "away": "11"
     },
     {
       "label": "Offsides",
@@ -81,13 +111,13 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "11",
-      "away": "9"
+      "home": "19",
+      "away": "14"
     },
     {
       "label": "Goal Kicks",
-      "home": "2",
-      "away": "5"
+      "home": "5",
+      "away": "11"
     },
     {
       "label": "Yellow Cards",
@@ -101,37 +131,37 @@
     },
     {
       "label": "Expected Goals",
-      "home": "0.8",
-      "away": "0.24"
+      "home": "1.93",
+      "away": "0.92"
     },
     {
       "label": "Total Shots",
-      "home": "5",
-      "away": "5"
+      "home": "14",
+      "away": "7"
     },
     {
       "label": "Shots On Target",
-      "home": "3",
-      "away": "2"
+      "home": "6",
+      "away": "4"
     },
     {
       "label": "Big Chances Created",
-      "home": "3",
-      "away": "0"
+      "home": "6",
+      "away": "2"
     },
     {
       "label": "Passes Completed",
-      "home": "179",
-      "away": "208"
+      "home": "387",
+      "away": "347"
     },
     {
       "label": "Shots Off Target",
-      "home": "2",
+      "home": "5",
       "away": "1"
     },
     {
       "label": "Shots Blocked",
-      "home": "0",
+      "home": "3",
       "away": "2"
     },
     {
@@ -141,93 +171,93 @@
     },
     {
       "label": "Expected Goals On Target",
-      "home": "1.05",
-      "away": "0.95"
+      "home": "1.85",
+      "away": "2.63"
     },
     {
       "label": "Shots Inside The Box",
-      "home": "4",
-      "away": "3"
+      "home": "11",
+      "away": "5"
     },
     {
       "label": "Total Passes",
-      "home": "205",
-      "away": "246"
+      "home": "450",
+      "away": "415"
     },
     {
       "label": "Shots Outside The Box",
-      "home": "1",
+      "home": "3",
       "away": "2"
     },
     {
       "label": "Big Chances Missed",
-      "home": "1",
+      "home": "3",
       "away": "0"
     },
     {
       "label": "Expected Assists",
-      "home": "0.83",
-      "away": "0.55"
+      "home": "1.97",
+      "away": "0.72"
     },
     {
       "label": "Crosses Completed",
-      "home": "1/4 (25%)",
-      "away": "1/8 (12%)"
+      "home": "5/21 (24%)",
+      "away": "2/15 (13%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "135",
-      "away": "117"
+      "home": "223",
+      "away": "199"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "74",
-      "away": "137"
+      "home": "248",
+      "away": "231"
     },
     {
       "label": "Long Passes Completed",
-      "home": "13/25 (52%)",
-      "away": "11/24 (46%)"
+      "home": "20/49 (41%)",
+      "away": "15/47 (32%)"
     },
     {
       "label": "Key Passes",
-      "home": "4",
-      "away": "5"
+      "home": "8",
+      "away": "6"
     },
     {
       "label": "Passes Into Final Third",
-      "home": "24",
-      "away": "43"
+      "home": "83",
+      "away": "65"
     },
     {
       "label": "Backward Passes",
-      "home": "36",
-      "away": "38"
+      "home": "85",
+      "away": "73"
     },
     {
       "label": "Interceptions",
-      "home": "12",
-      "away": "2"
+      "home": "15",
+      "away": "7"
     },
     {
       "label": "Expected Goals Conceded",
-      "home": "0.24",
-      "away": "0.8"
+      "home": "0.92",
+      "away": "1.93"
     },
     {
       "label": "Goalkeeper Saves",
       "home": "1",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Tackles Won",
-      "home": "6/7 (86%)",
-      "away": "5/7 (71%)"
+      "home": "7/11 (64%)",
+      "away": "8/14 (57%)"
     },
     {
       "label": "Clearances",
-      "home": "10",
-      "away": "5"
+      "home": "14",
+      "away": "25"
     },
     {
       "label": "Error Led To Goal",
@@ -236,48 +266,48 @@
     },
     {
       "label": "Duels Won",
-      "home": "21",
-      "away": "17"
+      "home": "47",
+      "away": "33"
     },
     {
       "label": "Aerial Duels Won",
-      "home": "5/6 (83%)",
-      "away": "1/6 (17%)"
+      "home": "17/21 (81%)",
+      "away": "4/21 (19%)"
     },
     {
       "label": "Ground Duels Won",
-      "home": "16/32 (50%)",
-      "away": "16/32 (50%)"
+      "home": "30/58 (52%)",
+      "away": "29/59 (49%)"
     },
     {
       "label": "Was Fouled",
-      "home": "6",
-      "away": "6"
+      "home": "13",
+      "away": "11"
     },
     {
       "label": "Successful Dribbles",
-      "home": "3/8 (38%)",
-      "away": "3/5 (60%)"
+      "home": "6/16 (38%)",
+      "away": "4/8 (50%)"
     },
     {
       "label": "Was Dribbled Past",
-      "home": "5",
-      "away": "2"
+      "home": "10",
+      "away": "4"
     },
     {
       "label": "Final Third Possession Won",
-      "home": "3",
+      "home": "7",
       "away": "4"
     },
     {
       "label": "Possession Lost",
-      "home": "45",
-      "away": "57"
+      "home": "106",
+      "away": "103"
     },
     {
       "label": "Fouls",
-      "home": "6",
-      "away": "6"
+      "home": "11",
+      "away": "14"
     }
   ],
   "lineups": [
@@ -342,16 +372,6 @@
       ],
       "subs": [
         {
-          "no": 1,
-          "name": "Amanallah Memmich",
-          "pos": "Goalkeeper"
-        },
-        {
-          "no": 2,
-          "name": "Mohamed Ben Ali",
-          "pos": "Defender"
-        },
-        {
           "no": 3,
           "name": "Elies Araar Fernandez",
           "pos": "Defender"
@@ -372,6 +392,21 @@
           "pos": "Midfielder"
         },
         {
+          "no": 27,
+          "name": "Hazem Mastouri",
+          "pos": "Attacker"
+        },
+        {
+          "no": 1,
+          "name": "Amanallah Memmich",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Mohamed Ben Ali",
+          "pos": "Defender"
+        },
+        {
           "no": 24,
           "name": "Youssef Becha",
           "pos": "Midfielder"
@@ -379,11 +414,6 @@
         {
           "no": 31,
           "name": "Chiheb Jebali",
-          "pos": "Attacker"
-        },
-        {
-          "no": 27,
-          "name": "Hazem Mastouri",
           "pos": "Attacker"
         },
         {
@@ -464,11 +494,6 @@
       ],
       "subs": [
         {
-          "no": 30,
-          "name": "Agostinho Calunga",
-          "pos": "Goalkeeper"
-        },
-        {
           "no": 4,
           "name": "Ruben Aderito",
           "pos": "Defender"
@@ -477,6 +502,21 @@
           "no": 6,
           "name": "Mário Balbúrdia",
           "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Tiago Azulão",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Depú",
+          "pos": "Attacker"
+        },
+        {
+          "no": 30,
+          "name": "Agostinho Calunga",
+          "pos": "Goalkeeper"
         },
         {
           "no": 34,
@@ -496,16 +536,6 @@
         {
           "no": 13,
           "name": "Berna",
-          "pos": "Attacker"
-        },
-        {
-          "no": 26,
-          "name": "Tiago Azulão",
-          "pos": "Attacker"
-        },
-        {
-          "no": 29,
-          "name": "Depú",
           "pos": "Attacker"
         },
         {

@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-12-18T21:56:05+02:00",
+  "updated": "2026-12-18T23:00:35+02:00",
   "log": [],
   "groups": [
     {
@@ -621,9 +621,9 @@
           "w": 3,
           "d": 0,
           "l": 0,
-          "gf": 9,
-          "ga": 2,
-          "gd": 7,
+          "gf": 10,
+          "ga": 4,
+          "gd": 6,
           "pts": 9
         },
         {
@@ -633,9 +633,9 @@
           "w": 1,
           "d": 1,
           "l": 1,
-          "gf": 3,
-          "ga": 4,
-          "gd": -1,
+          "gf": 5,
+          "ga": 5,
+          "gd": 0,
           "pts": 4
         },
         {
@@ -1811,9 +1811,9 @@
       "date": "2026-12-18T21:00:00+02:00",
       "match_id": "c4886676",
       "status": "LIVE",
-      "home_score": 3,
-      "away_score": 1,
-      "minute": "HT",
+      "home_score": 4,
+      "away_score": 3,
+      "minute": "90+5'",
       "venue": "Stade Olympique Hammadi Agrebi"
     }
   ],
