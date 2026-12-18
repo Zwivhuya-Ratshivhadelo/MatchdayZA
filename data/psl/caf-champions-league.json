@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-12-18T23:00:35+02:00",
+  "updated": "2026-12-19T00:04:14+02:00",
   "log": [],
   "groups": [
     {
@@ -1810,10 +1810,9 @@
       "away": "Petro Luanda",
       "date": "2026-12-18T21:00:00+02:00",
       "match_id": "c4886676",
-      "status": "LIVE",
+      "status": "FT",
       "home_score": 4,
       "away_score": 3,
-      "minute": "90+5'",
       "venue": "Stade Olympique Hammadi Agrebi"
     }
   ],
