@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-18T17:30:31+02:00",
+  "updated": "2026-12-18T21:56:07+02:00",
   "log": [],
   "groups": [
     {
@@ -614,6 +614,18 @@
       "log": [
         {
           "pos": 1,
+          "team": "CR Belouizdad",
+          "p": 3,
+          "w": 2,
+          "d": 0,
+          "l": 1,
+          "gf": 5,
+          "ga": 4,
+          "gd": 1,
+          "pts": 6
+        },
+        {
+          "pos": 2,
           "team": "Singida Black Stars SC",
           "p": 2,
           "w": 1,
@@ -625,26 +637,14 @@
           "pts": 3
         },
         {
-          "pos": 2,
-          "team": "AS Maniema Union",
-          "p": 2,
-          "w": 1,
-          "d": 0,
-          "l": 1,
-          "gf": 2,
-          "ga": 1,
-          "gd": 1,
-          "pts": 3
-        },
-        {
           "pos": 3,
-          "team": "CR Belouizdad",
-          "p": 2,
+          "team": "AS Maniema Union",
+          "p": 3,
           "w": 1,
           "d": 0,
-          "l": 1,
-          "gf": 4,
-          "ga": 4,
+          "l": 2,
+          "gf": 2,
+          "ga": 2,
           "gd": 0,
           "pts": 3
         },
@@ -1417,6 +1417,15 @@
       "away_score": 2
     },
     {
+      "home": "CR Belouizdad",
+      "away": "AS Douanes",
+      "date": "2026-11-27T21:00:00+02:00",
+      "match_id": "c4895937",
+      "status": "FT",
+      "home_score": 0,
+      "away_score": 0
+    },
+    {
       "home": "AS FAR Rabat",
       "away": "Durban City",
       "date": "2026-11-28T21:00:00+02:00",
@@ -1569,17 +1578,20 @@
       "status": "FT",
       "home_score": 4,
       "away_score": 0
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "CR Belouizdad",
       "away": "AS Maniema Union",
       "date": "2026-12-18T21:00:00+02:00",
       "match_id": "c4904316",
-      "status": "NS",
+      "status": "LIVE",
+      "home_score": 1,
+      "away_score": 0,
+      "minute": "HT",
       "venue": "Stade de Nelson Mandela"
-    },
+    }
+  ],
+  "fixtures": [
     {
       "home": "Red Arrows",
       "away": "Singida Black Stars SC",

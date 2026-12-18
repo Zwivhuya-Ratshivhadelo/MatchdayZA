@@ -1,0 +1,365 @@
+{
+  "home": "CR Belouizdad",
+  "away": "AS Maniema Union",
+  "status": "LIVE",
+  "minute": "HT",
+  "home_score": 1,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "45'",
+      "type": "penalty_goal",
+      "team": "CR Belouizdad",
+      "player": "Yousri Bouzok",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "minute": "17'",
+      "type": "yellow",
+      "team": "AS Maniema Union",
+      "player": "Edouard Apakati"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "72%",
+      "away": "28%"
+    },
+    {
+      "label": "Attacks",
+      "home": "82",
+      "away": "58"
+    },
+    {
+      "label": "Corners",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "10",
+      "away": "7"
+    },
+    {
+      "label": "Offsides",
+      "home": "3",
+      "away": "1"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "10",
+      "away": "9"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "0",
+      "away": "7"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "9",
+      "away": "0"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "230",
+      "away": "58"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "7",
+      "away": "0"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "274",
+      "away": "106"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "5/7 (71%)",
+      "away": "7/11 (64%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "6",
+      "away": "15"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "10",
+      "away": "7"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "7",
+      "away": "14"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "CR Belouizdad",
+      "starting": [
+        {
+          "no": 30,
+          "name": "Farid Chaâl",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 21,
+          "name": "Youcef Amine Laouafi",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Sofiane Bouchar",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Riyane Akacem",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Houcine Benayada",
+          "pos": "Defender"
+        },
+        {
+          "no": 10,
+          "name": "Farid El Mellali",
+          "pos": "Attacker"
+        },
+        {
+          "no": 6,
+          "name": "Mehdi Boudjemaa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 5,
+          "name": "Abdelmalek Kelaleche",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Yousri Bouzok",
+          "pos": "Attacker"
+        },
+        {
+          "no": 20,
+          "name": "Mohamed Ali Ben Hammouda",
+          "pos": "Attacker"
+        },
+        {
+          "no": 12,
+          "name": "Kouceila Boualia",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 1,
+          "name": "Tarek Bousseder",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 13,
+          "name": "Haithem Elkouacher",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Chouaib Keddad",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Benahmed Bendahmane",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 29,
+          "name": "Bilal Boukerchaoui",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Djaber Kaassis",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 19,
+          "name": "Abdelaziz Kahia",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Franck Etouga",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Nabil Maâloul",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "AS Maniema Union",
+      "starting": [
+        {
+          "no": 30,
+          "name": "Detan Ogundare",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 23,
+          "name": "Exaucia Moanda Kia Moanda",
+          "pos": "Defender"
+        },
+        {
+          "no": 12,
+          "name": "Jeancy Lita",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Steve Binene",
+          "pos": "Defender"
+        },
+        {
+          "no": 22,
+          "name": "Edouard Apakati",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Onoya Sangana",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Mola Otinga",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Obed Mbala Titan",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Clément Pitroipa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "Israël Mudiayi Ekofo",
+          "pos": "Attacker"
+        },
+        {
+          "no": 36,
+          "name": "Beni Namboka",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 33,
+          "name": "V. Mboma",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 35,
+          "name": "Kalubi Nsakala",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Abedi Bokomboli Lina",
+          "pos": "Defender"
+        },
+        {
+          "no": 40,
+          "name": "A. Djakalé",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Barclet Bakadi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 5,
+          "name": "Jean Norbert Kasimu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Eliel Boko Mafulu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Andy Junior Magagula",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 32,
+          "name": "Souleymane Kane",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Mauril Mesack Njoya",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade de Nelson Mandela"
+}

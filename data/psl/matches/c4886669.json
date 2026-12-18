@@ -1,0 +1,507 @@
+{
+  "home": "Pyramids",
+  "away": "Al Hilal Omdurman",
+  "status": "FT",
+  "minute": null,
+  "home_score": 1,
+  "away_score": 1,
+  "events": [
+    {
+      "minute": "45'",
+      "type": "yellow",
+      "team": "Al Hilal Omdurman",
+      "player": "Ahmed M'Bracek"
+    },
+    {
+      "minute": "34'",
+      "type": "yellow",
+      "team": "Pyramids",
+      "player": "Mohamed Chibi"
+    },
+    {
+      "minute": "34'",
+      "type": "yellow",
+      "team": "Pyramids",
+      "player": "El Karti"
+    },
+    {
+      "minute": "30'",
+      "type": "goal",
+      "team": "Al Hilal Omdurman",
+      "player": "Ahmed Moctar",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "minute": "12'",
+      "type": "goal",
+      "team": "Pyramids",
+      "player": "Ahmed Samy",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "69%",
+      "away": "31%"
+    },
+    {
+      "label": "Attacks",
+      "home": "161",
+      "away": "107"
+    },
+    {
+      "label": "Corners",
+      "home": "8",
+      "away": "2"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "6",
+      "away": "10"
+    },
+    {
+      "label": "Offsides",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "28",
+      "away": "22"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "10",
+      "away": "10"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Expected Goals",
+      "home": "0.71",
+      "away": "1.2"
+    },
+    {
+      "label": "Total Shots",
+      "home": "12",
+      "away": "11"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "3",
+      "away": "4"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "3",
+      "away": "1"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "480",
+      "away": "192"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "7",
+      "away": "4"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "2",
+      "away": "3"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Expected Goals On Target",
+      "home": "1.08",
+      "away": "1.52"
+    },
+    {
+      "label": "Shots Inside The Box",
+      "home": "9",
+      "away": "7"
+    },
+    {
+      "label": "Total Passes",
+      "home": "563",
+      "away": "256"
+    },
+    {
+      "label": "Shots Outside The Box",
+      "home": "3",
+      "away": "4"
+    },
+    {
+      "label": "Big Chances Missed",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Expected Assists",
+      "home": "0.9",
+      "away": "0.82"
+    },
+    {
+      "label": "Crosses Completed",
+      "home": "6/36 (17%)",
+      "away": "2/13 (15%)"
+    },
+    {
+      "label": "Passes Own Half",
+      "home": "276",
+      "away": "108"
+    },
+    {
+      "label": "Passes Opposition Half",
+      "home": "323",
+      "away": "161"
+    },
+    {
+      "label": "Long Passes Completed",
+      "home": "49/75 (65%)",
+      "away": "21/60 (35%)"
+    },
+    {
+      "label": "Key Passes",
+      "home": "7",
+      "away": "8"
+    },
+    {
+      "label": "Passes Into Final Third",
+      "home": "111",
+      "away": "45"
+    },
+    {
+      "label": "Backward Passes",
+      "home": "69",
+      "away": "45"
+    },
+    {
+      "label": "Interceptions",
+      "home": "4",
+      "away": "18"
+    },
+    {
+      "label": "Expected Goals Conceded",
+      "home": "1.2",
+      "away": "0.71"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "3",
+      "away": "2"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "15/23 (65%)",
+      "away": "11/17 (65%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "22",
+      "away": "40"
+    },
+    {
+      "label": "Duels Won",
+      "home": "44",
+      "away": "46"
+    },
+    {
+      "label": "Aerial Duels Won",
+      "home": "8/16 (50%)",
+      "away": "8/16 (50%)"
+    },
+    {
+      "label": "Ground Duels Won",
+      "home": "36/74 (49%)",
+      "away": "38/74 (51%)"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "6",
+      "away": "10"
+    },
+    {
+      "label": "Successful Dribbles",
+      "home": "7/18 (39%)",
+      "away": "11/19 (58%)"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "11",
+      "away": "8"
+    },
+    {
+      "label": "Final Third Possession Won",
+      "home": "5",
+      "away": "3"
+    },
+    {
+      "label": "Possession Lost",
+      "home": "154",
+      "away": "128"
+    },
+    {
+      "label": "Fouls",
+      "home": "10",
+      "away": "7"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Pyramids",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Ahmed El Shenawy",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 4,
+          "name": "Ahmed Samy",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Mohamed Chibi",
+          "pos": "Defender"
+        },
+        {
+          "no": 29,
+          "name": "Karim Hafez",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Mahmoud Marei",
+          "pos": "Defender"
+        },
+        {
+          "no": 14,
+          "name": "Mohanad Lasheen",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Mostafa Fathi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 20,
+          "name": "Abdelrahman Magdi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 30,
+          "name": "Mostafa Ziko",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "El Karti",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 22,
+          "name": "Nasser Maher",
+          "pos": "Midfielder"
+        }
+      ],
+      "subs": [
+        {
+          "no": 23,
+          "name": "Ahmed Atef Otta",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 5,
+          "name": "Hamed Hamdan",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Youssef Ibrahim Obama",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "Ahmed Abdelkader",
+          "pos": "Attacker"
+        },
+        {
+          "no": 32,
+          "name": "Ewerton",
+          "pos": "Attacker"
+        },
+        {
+          "no": 28,
+          "name": "Mahmoud Gad",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 34,
+          "name": "Eyad El Askalany",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Mahmoud Saber",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Odeh Fakhouri",
+          "pos": "Attacker"
+        },
+        {
+          "no": 24,
+          "name": "Khaled Awad",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Osama Galal",
+          "pos": "Defender"
+        },
+        {
+          "no": -1,
+          "name": "Rhulani Mokwena",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Al Hilal Omdurman",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Farid Ouédraogo",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 14,
+          "name": "Aprocius Petrus",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Ernest Luzolo",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Steven Ebuela",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Mustafa Karshoum",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Salaheldin Adil",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 38,
+          "name": "Ivan Jordan Nana",
+          "pos": "Attacker"
+        },
+        {
+          "no": 39,
+          "name": "Ahmed Moctar",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Adama Coulibaly",
+          "pos": "Attacker"
+        },
+        {
+          "no": 26,
+          "name": "Mohammed Rawa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 23,
+          "name": "Ahmed M'Bracek",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 22,
+          "name": "Haman Mandjan",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Ansumana Samura",
+          "pos": "Attacker"
+        },
+        {
+          "no": 33,
+          "name": "Mohamed Moustapha",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 29,
+          "name": "Babé Diarra",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Mamudu Kamaradini",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Yaser Awad",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Abdelrazig Abderraouf Omer",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 31,
+          "name": "Sunday Adetunji",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Mohamed Abdelrahman",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Joe Zinnbauer",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "30 June Air Defence Stadium"
+}
