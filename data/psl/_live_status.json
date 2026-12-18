@@ -1,13 +1,12 @@
 {
-  "time": "2026-12-17T17:25:06+02:00",
+  "time": "2026-12-18T18:20:02+02:00",
   "links_found": 6,
   "games": [
     {
-      "game": "Cape Town City FC v University of Pretoria",
-      "kickoff": "2026-12-17T15:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/3019753",
-      "page": "NS None-None, line-ups 0",
-      "365scores": "FT 0-1 "
+      "game": "Stellenbosch FC v Mamelodi Sundowns",
+      "kickoff": "2026-12-18T19:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674083",
+      "page": "NS None-None, line-ups 0"
     }
   ]
 }
