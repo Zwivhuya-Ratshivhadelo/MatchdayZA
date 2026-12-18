@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:31:56+02:00",
+  "updated": "2026-12-18T06:31:56+02:00",
   "streams": [
     {
       "season_id": "17741",
@@ -84,20 +84,6 @@
       "province": "Mpumalanga",
       "name": "MP Stream B",
       "slug": "mp-stream-b"
-    },
-    {
-      "season_id": "17733",
-      "stream_id": "28492",
-      "province": "North West",
-      "name": "NW Stream A",
-      "slug": "nw-stream-a"
-    },
-    {
-      "season_id": "17733",
-      "stream_id": "28493",
-      "province": "North West",
-      "name": "NW Stream B",
-      "slug": "nw-stream-b"
     },
     {
       "season_id": "17734",
