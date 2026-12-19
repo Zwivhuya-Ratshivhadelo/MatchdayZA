@@ -2,7 +2,7 @@
   "home": "Durban City",
   "away": "Al Ahli Tripoli",
   "status": "LIVE",
-  "minute": "20'",
+  "minute": "23'",
   "home_score": 0,
   "away_score": 1,
   "events": [
@@ -20,13 +20,13 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "31%",
-      "away": "69%"
+      "home": "30%",
+      "away": "70%"
     },
     {
       "label": "Attacks",
-      "home": "27",
-      "away": "23"
+      "home": "29",
+      "away": "32"
     },
     {
       "label": "Corners",
@@ -35,8 +35,8 @@
     },
     {
       "label": "Free Kicks",
-      "home": "0",
-      "away": "1"
+      "home": "1",
+      "away": "2"
     },
     {
       "label": "Offsides",
@@ -45,8 +45,8 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "4",
-      "away": "4"
+      "home": "6",
+      "away": "5"
     },
     {
       "label": "Goal Kicks",
@@ -80,8 +80,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "39",
-      "away": "105"
+      "home": "42",
+      "away": "122"
     },
     {
       "label": "Shots Off Target",
@@ -100,8 +100,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "54",
-      "away": "124"
+      "home": "59",
+      "away": "143"
     },
     {
       "label": "Goalkeeper Saves",
@@ -110,18 +110,18 @@
     },
     {
       "label": "Tackles Won",
-      "home": "1/1 (100%)",
+      "home": "2/2 (100%)",
       "away": "3/3 (100%)"
     },
     {
       "label": "Clearances",
-      "home": "5",
+      "home": "7",
       "away": "5"
     },
     {
       "label": "Was Fouled",
-      "home": "0",
-      "away": "1"
+      "home": "1",
+      "away": "2"
     },
     {
       "label": "Was Dribbled Past",
