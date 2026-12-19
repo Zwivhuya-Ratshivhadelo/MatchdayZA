@@ -1,6 +1,6 @@
 {
-  "time": "2026-12-19T17:21:19+02:00",
-  "links_found": 8,
+  "time": "2026-12-19T17:23:37+02:00",
+  "links_found": 7,
   "games": [
     {
       "game": "Marumo Gallants v Kaizer Chiefs",
@@ -11,8 +11,8 @@
     {
       "game": "Sekhukhune United v Golden Arrows",
       "kickoff": "2026-12-19T15:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674086-sekhukhune-united-vs-golden-arrows",
-      "page": "LIVE 0-1, line-ups 2"
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674086",
+      "page": "FT 0-2, line-ups 2"
     }
   ]
 }

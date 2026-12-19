@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Golden Arrows",
-  "updated": "2026-12-19T17:21:32+02:00",
+  "updated": "2026-12-19T17:23:41+02:00",
   "home_score": 0,
-  "away_score": 1,
-  "status": "LIVE",
-  "minute": "90+1'",
+  "away_score": 2,
+  "status": "FT",
+  "minute": null,
   "events": [
+    {
+      "minute": "90+5'",
+      "type": "full_time"
+    },
+    {
+      "minute": "90+3'",
+      "type": "goal",
+      "player": "Thokozani Khumalo",
+      "team": "Golden Arrows",
+      "score": [
+        0,
+        2
+      ]
+    },
     {
       "minute": "85'",
       "type": "sub",
@@ -110,13 +124,13 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "12",
-      "away": "10"
+      "home": "13",
+      "away": "11"
     },
     {
       "label": "Shots on target",
       "home": "2",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Corners",

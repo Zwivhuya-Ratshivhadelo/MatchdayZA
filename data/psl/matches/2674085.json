@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Marumo Gallants",
   "away": "Kaizer Chiefs",
-  "updated": "2026-12-19T17:21:31+02:00",
+  "updated": "2026-12-19T17:23:39+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "90'",
+  "minute": "90+2'",
   "events": [
     {
       "minute": "86'",
@@ -125,7 +125,7 @@
     {
       "label": "Shots",
       "home": "2",
-      "away": "8"
+      "away": "10"
     },
     {
       "label": "Shots on target",
