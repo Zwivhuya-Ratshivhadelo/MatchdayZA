@@ -2,10 +2,21 @@
   "home": "Durban City",
   "away": "Al Ahli Tripoli",
   "status": "LIVE",
-  "minute": "11'",
+  "minute": "13'",
   "home_score": 0,
-  "away_score": 0,
-  "events": [],
+  "away_score": 1,
+  "events": [
+    {
+      "minute": "12'",
+      "type": "penalty_goal",
+      "team": "Al Ahli Tripoli",
+      "player": "Mohamed El-Munir",
+      "score": [
+        0,
+        1
+      ]
+    }
+  ],
   "stats": [
     {
       "label": "Possession",
@@ -14,8 +25,8 @@
     },
     {
       "label": "Attacks",
-      "home": "12",
-      "away": "14"
+      "home": "17",
+      "away": "15"
     },
     {
       "label": "Corners",
@@ -55,12 +66,12 @@
     {
       "label": "Total Shots",
       "home": "0",
-      "away": "1"
+      "away": "3"
     },
     {
       "label": "Shots On Target",
       "home": "0",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Big Chances Created",
@@ -75,7 +86,7 @@
     {
       "label": "Shots Off Target",
       "home": "0",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Shots Blocked",
@@ -119,7 +130,7 @@
     },
     {
       "label": "Fouls",
-      "home": "0",
+      "home": "1",
       "away": "0"
     }
   ],
