@@ -2,7 +2,7 @@
   "home": "Durban City",
   "away": "Al Ahli Tripoli",
   "status": "LIVE",
-  "minute": "25'",
+  "minute": "27'",
   "home_score": 0,
   "away_score": 1,
   "events": [
@@ -25,8 +25,8 @@
     },
     {
       "label": "Attacks",
-      "home": "31",
-      "away": "36"
+      "home": "35",
+      "away": "39"
     },
     {
       "label": "Corners",
