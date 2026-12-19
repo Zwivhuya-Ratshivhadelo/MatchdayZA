@@ -3,12 +3,227 @@
   "comp": "betway-premiership",
   "home": "Marumo Gallants",
   "away": "Kaizer Chiefs",
-  "updated": "2026-12-19T15:10:54+02:00",
+  "updated": "2026-12-19T15:21:02+02:00",
   "home_score": null,
   "away_score": null,
   "status": "NS",
   "minute": null,
   "events": [],
   "stats": [],
-  "lineups": []
+  "lineups": [
+    {
+      "team": "Marumo Gallants",
+      "starting": [
+        {
+          "no": "30",
+          "name": "E Lako",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "22",
+          "name": "Mbhazima Rikhotso",
+          "pos": "Defender"
+        },
+        {
+          "no": "17",
+          "name": "P Motsoeneng",
+          "pos": "Defender"
+        },
+        {
+          "no": "20",
+          "name": "P Manku",
+          "pos": "Defender"
+        },
+        {
+          "no": "24",
+          "name": "Y Madiba",
+          "pos": "Defender"
+        },
+        {
+          "no": "15",
+          "name": "Ndabayithethwa Ndlondlo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "27",
+          "name": "Saketso Moremi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "18",
+          "name": "M Ndlovu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "13",
+          "name": "S Ncube",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "19",
+          "name": "T Pheeha",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "9",
+          "name": "Onke Moletshe",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "37",
+          "name": "N Ralenkoane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "5",
+          "name": "Diala Manaka",
+          "pos": "Substitute"
+        },
+        {
+          "no": "21",
+          "name": "T Mkhwanazi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "38",
+          "name": "S Sihlali",
+          "pos": "Substitute"
+        },
+        {
+          "no": "40",
+          "name": "D Lukhele",
+          "pos": "Substitute"
+        },
+        {
+          "no": "8",
+          "name": "S Mbhele",
+          "pos": "Substitute"
+        },
+        {
+          "no": "16",
+          "name": "Kagiso Mlambo",
+          "pos": "Substitute"
+        },
+        {
+          "no": "3",
+          "name": "Siphosakhe Ntiya-Ntiya",
+          "pos": "Substitute"
+        },
+        {
+          "no": "12",
+          "name": "Katlego Otladisa",
+          "pos": "Substitute"
+        }
+      ]
+    },
+    {
+      "team": "Kaizer Chiefs",
+      "starting": [
+        {
+          "no": "1",
+          "name": "Brandon Petersen",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "18",
+          "name": "Dillan Solomons",
+          "pos": "Defender"
+        },
+        {
+          "no": "48",
+          "name": "B Cross",
+          "pos": "Defender"
+        },
+        {
+          "no": "42",
+          "name": "Thabo Moloisane",
+          "pos": "Defender"
+        },
+        {
+          "no": "24",
+          "name": "R Dortley",
+          "pos": "Defender"
+        },
+        {
+          "no": "8",
+          "name": "Siphesihle Ndlovu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "23",
+          "name": "Ethan Chislett",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "13",
+          "name": "Pule Mmodi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "5",
+          "name": "S Mthethwa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "14",
+          "name": "E Mokwana",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "47",
+          "name": "W Duba",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "70",
+          "name": "L Phili",
+          "pos": "Substitute"
+        },
+        {
+          "no": "3",
+          "name": "Khanyisa Mayo",
+          "pos": "Substitute"
+        },
+        {
+          "no": "28",
+          "name": "M Vilakazi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "74",
+          "name": "K Shinga",
+          "pos": "Substitute"
+        },
+        {
+          "no": "7",
+          "name": "M Shabalala",
+          "pos": "Substitute"
+        },
+        {
+          "no": "2",
+          "name": "M Thabiso Monyane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "4",
+          "name": "Zitha Kwinika",
+          "pos": "Substitute"
+        },
+        {
+          "no": "44",
+          "name": "Bruce Bvuma",
+          "pos": "Substitute"
+        },
+        {
+          "no": "6",
+          "name": "Lebohang Maboe",
+          "pos": "Substitute"
+        }
+      ]
+    }
+  ]
 }
