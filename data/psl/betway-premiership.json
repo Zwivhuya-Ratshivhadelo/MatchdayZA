@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-19T16:18:41+02:00",
+  "updated": "2026-12-19T16:20:49+02:00",
   "log": [
     {
       "pos": 1,
@@ -1356,11 +1356,11 @@
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "match_id": "2674085",
       "url": "https://www.psl.co.za/matchcentre/detail/2674085-marumo-gallants-vs-kaizer-chiefs",
-      "latest": "35' Yellow card, Ethan Chislett (Kaizer Chiefs)",
+      "latest": "45+3' Half-time",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "45'"
+      "minute": "45+3'"
     },
     {
       "home": "Sekhukhune United",
