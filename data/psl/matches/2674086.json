@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Golden Arrows",
-  "updated": "2026-12-19T16:51:02+02:00",
+  "updated": "2026-12-19T16:53:10+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "62'",
+  "minute": "63'",
   "events": [
+    {
+      "minute": "63'",
+      "type": "yellow",
+      "player": "Sizani Makgalaka",
+      "team": "Sekhukhune United"
+    },
     {
       "minute": "59'",
       "type": "sub",
@@ -75,12 +81,12 @@
     },
     {
       "label": "Fouls",
-      "home": "8",
+      "home": "9",
       "away": "7"
     },
     {
       "label": "Yellow Cards",
-      "home": "1",
+      "home": "2",
       "away": "0"
     },
     {
