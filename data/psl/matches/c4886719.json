@@ -1,0 +1,238 @@
+{
+  "home": "Durban City",
+  "away": "Al Ahli Tripoli",
+  "status": "NS",
+  "minute": null,
+  "home_score": null,
+  "away_score": null,
+  "events": [],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "50%",
+      "away": "50%"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Durban City",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Salim Magoola",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 24,
+          "name": "John Mokone",
+          "pos": "Defender"
+        },
+        {
+          "no": 22,
+          "name": "Liam de Kock",
+          "pos": "Defender"
+        },
+        {
+          "no": 27,
+          "name": "Siya Msomi",
+          "pos": "Defender"
+        },
+        {
+          "no": 12,
+          "name": "Kabelo Mofokeng",
+          "pos": "Defender"
+        },
+        {
+          "no": 28,
+          "name": "Ethan Brooks",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 23,
+          "name": "Tylo Sanger",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 16,
+          "name": "Lifa Makua",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 29,
+          "name": "Alou Doumbia",
+          "pos": "Defender"
+        },
+        {
+          "no": 20,
+          "name": "Jean Lwamba",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Samkelo Maseko",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 34,
+          "name": "Aden Dreyer",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 11,
+          "name": "Saziso Magawana",
+          "pos": "Attacker"
+        },
+        {
+          "no": 13,
+          "name": "Seth Green",
+          "pos": "Attacker"
+        },
+        {
+          "no": 14,
+          "name": "Letsie Koapeng",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Tashreeq Morris",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Eric Tinkler",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Al Ahli Tripoli",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Ayman Altihar",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 19,
+          "name": "Mohamed El-Munir",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Abdelaziz Ali",
+          "pos": "Defender"
+        },
+        {
+          "no": 21,
+          "name": "Mohamed Tougai",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Mostafa Shakshak",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Moatasem Al-Musrati",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Mamadou Lamine Camara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Muaid Ellafi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Hamdou Elhouni",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Fiston Mayele",
+          "pos": "Attacker"
+        },
+        {
+          "no": 17,
+          "name": "Jean Claude Girumugisha",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 12,
+          "name": "Muad Allafi",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 3,
+          "name": "Hocine Dehiri",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Mohammed Al-Ajnaf",
+          "pos": "Defender"
+        },
+        {
+          "no": 16,
+          "name": "Maruwan Al-Hbeishi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Ibrahim Blati Touré",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 20,
+          "name": "Omran Al-Tawerghi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Tareq Bshara",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Fagrie Lakay",
+          "pos": "Attacker"
+        },
+        {
+          "no": 14,
+          "name": "Ezzeddin El Maremi",
+          "pos": ""
+        },
+        {
+          "no": "",
+          "name": "Hossam El Badry",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "11 June Stadium"
+}
