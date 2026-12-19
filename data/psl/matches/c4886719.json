@@ -2,7 +2,7 @@
   "home": "Durban City",
   "away": "Al Ahli Tripoli",
   "status": "LIVE",
-  "minute": "74'",
+  "minute": "76'",
   "home_score": 0,
   "away_score": 2,
   "events": [
@@ -36,7 +36,7 @@
     {
       "label": "Attacks",
       "home": "104",
-      "away": "100"
+      "away": "103"
     },
     {
       "label": "Corners",
@@ -46,7 +46,7 @@
     {
       "label": "Free Kicks",
       "home": "4",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Offsides",
@@ -56,11 +56,11 @@
     {
       "label": "Throw-Ins",
       "home": "14",
-      "away": "14"
+      "away": "15"
     },
     {
       "label": "Goal Kicks",
-      "home": "8",
+      "home": "9",
       "away": "5"
     },
     {
@@ -90,8 +90,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "210",
-      "away": "448"
+      "home": "211",
+      "away": "458"
     },
     {
       "label": "Shots Off Target",
@@ -110,8 +110,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "274",
-      "away": "516"
+      "home": "276",
+      "away": "526"
     },
     {
       "label": "Goalkeeper Saves",
@@ -131,7 +131,7 @@
     {
       "label": "Was Fouled",
       "home": "4",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Was Dribbled Past",
@@ -206,6 +206,11 @@
       ],
       "subs": [
         {
+          "no": 34,
+          "name": "Aden Dreyer",
+          "pos": "Goalkeeper"
+        },
+        {
           "no": 14,
           "name": "Letsie Koapeng",
           "pos": "Attacker"
@@ -214,11 +219,6 @@
           "no": 9,
           "name": "Tashreeq Morris",
           "pos": "Attacker"
-        },
-        {
-          "no": 34,
-          "name": "Aden Dreyer",
-          "pos": "Goalkeeper"
         },
         {
           "no": 11,
