@@ -2,20 +2,20 @@
   "home": "Durban City",
   "away": "Al Ahli Tripoli",
   "status": "LIVE",
-  "minute": "2'",
+  "minute": "4'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
   "stats": [
     {
       "label": "Possession",
-      "home": "0%",
-      "away": "100%"
+      "home": "8%",
+      "away": "92%"
     },
     {
       "label": "Attacks",
-      "home": "0",
-      "away": "5"
+      "home": "3",
+      "away": "7"
     },
     {
       "label": "Corners",
@@ -39,7 +39,7 @@
     },
     {
       "label": "Goal Kicks",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
@@ -70,7 +70,7 @@
     {
       "label": "Passes Completed",
       "home": "0",
-      "away": "16"
+      "away": "20"
     },
     {
       "label": "Shots Off Target",
@@ -89,8 +89,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "0",
-      "away": "17"
+      "home": "1",
+      "away": "23"
     },
     {
       "label": "Goalkeeper Saves",
@@ -220,13 +220,13 @@
           "pos": "Defender"
         },
         {
-          "no": 4,
-          "name": "Abdelaziz Ali",
+          "no": 21,
+          "name": "Mohamed Tougai",
           "pos": "Defender"
         },
         {
-          "no": 21,
-          "name": "Mohamed Tougai",
+          "no": 4,
+          "name": "Abdelaziz Ali",
           "pos": "Defender"
         },
         {
@@ -235,18 +235,23 @@
           "pos": "Defender"
         },
         {
-          "no": 23,
-          "name": "Moatasem Al-Musrati",
-          "pos": "Midfielder"
-        },
-        {
           "no": 6,
           "name": "Mamadou Lamine Camara",
           "pos": "Midfielder"
         },
         {
+          "no": 23,
+          "name": "Moatasem Al-Musrati",
+          "pos": "Midfielder"
+        },
+        {
           "no": 10,
           "name": "Hamdou Elhouni",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Muaid Ellafi",
           "pos": "Attacker"
         },
         {
@@ -257,11 +262,6 @@
         {
           "no": 9,
           "name": "Fiston Mayele",
-          "pos": "Attacker"
-        },
-        {
-          "no": 7,
-          "name": "Muaid Ellafi",
           "pos": "Attacker"
         }
       ],
