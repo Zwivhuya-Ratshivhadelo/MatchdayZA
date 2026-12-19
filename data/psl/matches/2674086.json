@@ -3,12 +3,33 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Golden Arrows",
-  "updated": "2026-12-19T16:59:42+02:00",
+  "updated": "2026-12-19T17:01:51+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "68'",
+  "minute": "72'",
   "events": [
+    {
+      "minute": "71'",
+      "type": "sub",
+      "team": "Sekhukhune United",
+      "player_in": "Malekgene Mampuru",
+      "player_out": "Mcedi Vandala"
+    },
+    {
+      "minute": "70'",
+      "type": "sub",
+      "team": "Sekhukhune United",
+      "player_in": "Thato Khiba",
+      "player_out": "Athenkosi Mcaba"
+    },
+    {
+      "minute": "70'",
+      "type": "sub",
+      "team": "Sekhukhune United",
+      "player_in": "Tshepho Mashiloane",
+      "player_out": "Siyabonga Ndlozi"
+    },
     {
       "minute": "67'",
       "type": "sub",
@@ -68,7 +89,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "8",
+      "home": "9",
       "away": "8"
     },
     {
@@ -78,7 +99,7 @@
     },
     {
       "label": "Corners",
-      "home": "2",
+      "home": "3",
       "away": "1"
     },
     {
