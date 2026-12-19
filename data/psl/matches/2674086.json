@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Golden Arrows",
-  "updated": "2026-12-19T16:12:14+02:00",
+  "updated": "2026-12-19T16:14:23+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "39'",
+  "minute": "44'",
   "events": [
+    {
+      "minute": "43'",
+      "type": "yellow",
+      "player": "Samba O’Neil",
+      "team": "Sekhukhune United"
+    },
     {
       "minute": "39'",
       "type": "goal",
@@ -54,12 +60,12 @@
     },
     {
       "label": "Fouls",
-      "home": "5",
-      "away": "3"
+      "home": "6",
+      "away": "4"
     },
     {
       "label": "Yellow Cards",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
