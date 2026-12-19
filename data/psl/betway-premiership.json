@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-19T15:31:27+02:00",
+  "updated": "2026-12-19T15:33:37+02:00",
   "log": [
     {
       "pos": 1,
@@ -1355,12 +1355,12 @@
       "date": "2026-12-19T15:30:00+02:00",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "match_id": "2674085",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674085",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674085-marumo-gallants-vs-kaizer-chiefs",
       "latest": "0' Kick-off",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "0'"
+      "minute": "2'"
     },
     {
       "home": "Sekhukhune United",
@@ -1368,12 +1368,12 @@
       "date": "2026-12-19T15:30:00+02:00",
       "venue": "Peter Mokaba Stadium, Polokwane",
       "match_id": "2674086",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674086",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674086-sekhukhune-united-vs-golden-arrows",
       "latest": "0' Kick-off",
       "home_score": 0,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "1'"
+      "minute": "3'"
     }
   ],
   "fixtures": [
