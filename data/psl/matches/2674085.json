@@ -3,12 +3,30 @@
   "comp": "betway-premiership",
   "home": "Marumo Gallants",
   "away": "Kaizer Chiefs",
-  "updated": "2026-12-19T16:33:43+02:00",
+  "updated": "2026-12-19T16:35:51+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "45+3'",
+  "minute": "45'",
   "events": [
+    {
+      "minute": "45'",
+      "type": "second_half"
+    },
+    {
+      "minute": "45'",
+      "type": "sub",
+      "team": "Marumo Gallants",
+      "player_in": "Siphosakhe Ntiya-Ntiya",
+      "player_out": "Onke Moletshe"
+    },
+    {
+      "minute": "45'",
+      "type": "sub",
+      "team": "Marumo Gallants",
+      "player_in": "Thabiso Mkhwanazi",
+      "player_out": "Sibusiso Ncube"
+    },
     {
       "minute": "45+3'",
       "type": "half_time"
