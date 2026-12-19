@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-19T19:39:56+02:00",
+  "updated": "2026-12-19T19:45:54+02:00",
   "log": [
     {
       "pos": 1,
@@ -1405,7 +1405,9 @@
       "away": "Polokwane City",
       "date": "2026-12-19T20:15:00+02:00",
       "venue": "Orlando Amstel Arena, Soweto",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "2674087",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674087"
     },
     {
       "home": "Richards Bay",
