@@ -2,7 +2,7 @@
   "home": "Durban City",
   "away": "Al Ahli Tripoli",
   "status": "LIVE",
-  "minute": "76'",
+  "minute": "79'",
   "home_score": 0,
   "away_score": 2,
   "events": [
@@ -30,13 +30,13 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "35%",
-      "away": "65%"
+      "home": "34%",
+      "away": "66%"
     },
     {
       "label": "Attacks",
       "home": "104",
-      "away": "103"
+      "away": "111"
     },
     {
       "label": "Corners",
@@ -91,7 +91,7 @@
     {
       "label": "Passes Completed",
       "home": "211",
-      "away": "458"
+      "away": "468"
     },
     {
       "label": "Shots Off Target",
@@ -111,7 +111,7 @@
     {
       "label": "Total Passes",
       "home": "276",
-      "away": "526"
+      "away": "537"
     },
     {
       "label": "Goalkeeper Saves",
@@ -125,7 +125,7 @@
     },
     {
       "label": "Clearances",
-      "home": "23",
+      "home": "25",
       "away": "18"
     },
     {
@@ -140,7 +140,7 @@
     },
     {
       "label": "Fouls",
-      "home": "3",
+      "home": "4",
       "away": "5"
     }
   ],
@@ -298,6 +298,16 @@
       ],
       "subs": [
         {
+          "no": 14,
+          "name": "Ezzeddin Amer Faraj El Maremi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Fagrie Lakay",
+          "pos": "Attacker"
+        },
+        {
           "no": 12,
           "name": "Muad Allafi",
           "pos": "Goalkeeper"
@@ -330,16 +340,6 @@
         {
           "no": 11,
           "name": "Tareq Bshara",
-          "pos": "Attacker"
-        },
-        {
-          "no": 14,
-          "name": "Ezzeddin Amer Faraj El Maremi",
-          "pos": "Attacker"
-        },
-        {
-          "no": 29,
-          "name": "Fagrie Lakay",
           "pos": "Attacker"
         },
         {
