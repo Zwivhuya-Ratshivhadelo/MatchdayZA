@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-19T16:10:05+02:00",
+  "updated": "2026-12-19T16:12:14+02:00",
   "log": [
     {
       "pos": 1,
@@ -1369,11 +1369,11 @@
       "venue": "Peter Mokaba Stadium, Polokwane",
       "match_id": "2674086",
       "url": "https://www.psl.co.za/matchcentre/detail/2674086-sekhukhune-united-vs-golden-arrows",
-      "latest": "38' Sub, Sekhukhune United: Sizani Makgalaka on for Chibuike Ohizu",
+      "latest": "39' Goal, Lungelo Nguse (Golden Arrows)",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "status": "LIVE",
-      "minute": "38'"
+      "minute": "39'"
     }
   ],
   "fixtures": [
