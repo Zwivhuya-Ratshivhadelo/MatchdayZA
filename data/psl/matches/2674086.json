@@ -3,7 +3,7 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Golden Arrows",
-  "updated": "2026-12-19T16:05:48+02:00",
+  "updated": "2026-12-19T16:07:56+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
@@ -28,7 +28,7 @@
     {
       "label": "Corners",
       "home": "1",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Offsides",
@@ -178,28 +178,18 @@
           "pos": "Defender"
         },
         {
-          "no": "25",
-          "name": "A Maxwele",
-          "pos": "Defender"
-        },
-        {
           "no": "3",
           "name": "K Shezi",
           "pos": "Defender"
         },
         {
-          "no": "41",
-          "name": "N Zwane",
-          "pos": "Midfielder"
-        },
-        {
-          "no": "28",
-          "name": "R Van Neel",
-          "pos": "Midfielder"
-        },
-        {
           "no": "26",
           "name": "E Agnikoi",
+          "pos": "Defender"
+        },
+        {
+          "no": "46",
+          "name": "Siphesihle Msomi",
           "pos": "Midfielder"
         },
         {
@@ -208,9 +198,19 @@
           "pos": "Midfielder"
         },
         {
-          "no": "46",
-          "name": "Siphesihle Msomi",
+          "no": "25",
+          "name": "A Maxwele",
           "pos": "Midfielder"
+        },
+        {
+          "no": "41",
+          "name": "N Zwane",
+          "pos": "Striker"
+        },
+        {
+          "no": "28",
+          "name": "R Van Neel",
+          "pos": "Striker"
         },
         {
           "no": "40",
