@@ -1,13 +1,18 @@
 {
-  "time": "2026-12-18T21:55:28+02:00",
+  "time": "2026-12-19T14:20:03+02:00",
   "links_found": 6,
   "games": [
     {
-      "game": "Stellenbosch FC v Mamelodi Sundowns",
-      "kickoff": "2026-12-18T19:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674083",
-      "page": "NS None-None, line-ups 0",
-      "365scores": "not found"
+      "game": "Marumo Gallants v Kaizer Chiefs",
+      "kickoff": "2026-12-19T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674085",
+      "page": "NS None-None, line-ups 0"
+    },
+    {
+      "game": "Sekhukhune United v Golden Arrows",
+      "kickoff": "2026-12-19T15:30:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674086",
+      "page": "NS None-None, line-ups 0"
     }
   ]
 }
