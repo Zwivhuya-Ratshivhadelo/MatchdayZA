@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "Marumo Gallants",
   "away": "Kaizer Chiefs",
-  "updated": "2026-12-19T17:01:49+02:00",
+  "updated": "2026-12-19T17:03:58+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "69'",
+  "minute": "73'",
   "events": [
+    {
+      "minute": "73'",
+      "type": "sub",
+      "team": "Kaizer Chiefs",
+      "player_in": "Mfundo Vilakazi",
+      "player_out": "Siphesihle Ndlovu"
+    },
+    {
+      "minute": "73'",
+      "type": "sub",
+      "team": "Kaizer Chiefs",
+      "player_in": "Lebohang Maboe",
+      "player_out": "Elias Mokwana"
+    },
     {
       "minute": "60'",
       "type": "sub",
@@ -59,7 +73,7 @@
     {
       "label": "Shots",
       "home": "2",
-      "away": "6"
+      "away": "7"
     },
     {
       "label": "Shots on target",

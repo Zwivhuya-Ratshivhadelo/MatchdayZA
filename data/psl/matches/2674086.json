@@ -3,14 +3,21 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Golden Arrows",
-  "updated": "2026-12-19T17:01:51+02:00",
+  "updated": "2026-12-19T17:04:00+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "72'",
+  "minute": "73'",
   "events": [
     {
-      "minute": "71'",
+      "minute": "73'",
+      "type": "sub",
+      "team": "Golden Arrows",
+      "player_in": "Thokozani Khumalo",
+      "player_out": "Lungelo Nguse"
+    },
+    {
+      "minute": "70'",
       "type": "sub",
       "team": "Sekhukhune United",
       "player_in": "Malekgene Mampuru",
