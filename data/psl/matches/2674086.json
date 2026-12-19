@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Golden Arrows",
-  "updated": "2026-12-19T16:46:44+02:00",
+  "updated": "2026-12-19T16:48:52+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "58'",
+  "minute": "59'",
   "events": [
+    {
+      "minute": "59'",
+      "type": "sub",
+      "team": "Sekhukhune United",
+      "player_in": "Lehlogonolo Mojela",
+      "player_out": "Thabo Nkwana"
+    },
     {
       "minute": "45'",
       "type": "second_half"
@@ -48,7 +55,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "6",
+      "home": "7",
       "away": "7"
     },
     {
