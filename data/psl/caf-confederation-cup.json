@@ -1594,12 +1594,11 @@
       "away": "Al Ahli Tripoli",
       "date": "2026-12-19T21:00:00+02:00",
       "match_id": "c4886719",
-      "status": "LIVE",
+      "status": "FT",
       "sa": true,
       "venue": "11 June Stadium",
       "home_score": 0,
-      "away_score": 5,
-      "minute": "90+2'"
+      "away_score": 5
     }
   ],
   "fixtures": [
