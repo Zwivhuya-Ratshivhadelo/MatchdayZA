@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-19T17:25:46+02:00",
+  "updated": "2026-12-19T17:31:20+02:00",
   "log": [
     {
       "pos": 1,
@@ -1396,7 +1396,9 @@
       "away": "Kruger United",
       "date": "2026-12-19T18:00:00+02:00",
       "venue": "Moses Mabhida Stadium, Durban",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "2674084",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674084"
     },
     {
       "home": "Orlando Pirates",

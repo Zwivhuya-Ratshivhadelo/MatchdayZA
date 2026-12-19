@@ -1,16 +1,12 @@
 {
-  "time": "2026-12-19T17:25:44+02:00",
+  "time": "2026-12-19T17:31:12+02:00",
   "links_found": 6,
   "games": [
     {
-      "game": "Marumo Gallants v Kaizer Chiefs",
-      "kickoff": "2026-12-19T15:30:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674085-marumo-gallants-vs-kaizer-chiefs",
-      "page": "FT 0-0, line-ups 2"
-    },
-    {
-      "game": "Sekhukhune United v Golden Arrows",
-      "kickoff": "2026-12-19T15:30:00+02:00"
+      "game": "AmaZulu FC v Kruger United",
+      "kickoff": "2026-12-19T18:00:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674084",
+      "page": "NS None-None, line-ups 0"
     }
   ]
 }
