@@ -2,15 +2,25 @@
   "home": "Durban City",
   "away": "Al Ahli Tripoli",
   "status": "LIVE",
-  "minute": "83'",
+  "minute": "85'",
   "home_score": 0,
-  "away_score": 3,
+  "away_score": 4,
   "events": [
     {
       "minute": "83'",
       "type": "yellow",
       "team": "Durban City",
       "player": "Lifa Makua"
+    },
+    {
+      "minute": "83'",
+      "type": "goal",
+      "team": "Al Ahli Tripoli",
+      "player": "Ezzeddin Amer Faraj El Maremi",
+      "score": [
+        0,
+        4
+      ]
     },
     {
       "minute": "81'",
@@ -51,8 +61,8 @@
     },
     {
       "label": "Attacks",
-      "home": "109",
-      "away": "118"
+      "home": "112",
+      "away": "119"
     },
     {
       "label": "Corners",
@@ -62,7 +72,7 @@
     {
       "label": "Free Kicks",
       "home": "4",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Offsides",
@@ -81,7 +91,7 @@
     },
     {
       "label": "Yellow Cards",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
@@ -92,12 +102,12 @@
     {
       "label": "Total Shots",
       "home": "4",
-      "away": "17"
+      "away": "18"
     },
     {
       "label": "Shots On Target",
       "home": "2",
-      "away": "9"
+      "away": "10"
     },
     {
       "label": "Big Chances Created",
@@ -106,8 +116,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "223",
-      "away": "497"
+      "home": "224",
+      "away": "504"
     },
     {
       "label": "Shots Off Target",
@@ -126,8 +136,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "290",
-      "away": "568"
+      "home": "292",
+      "away": "576"
     },
     {
       "label": "Goalkeeper Saves",
@@ -147,7 +157,7 @@
     {
       "label": "Was Fouled",
       "home": "4",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Was Dribbled Past",
@@ -156,7 +166,7 @@
     },
     {
       "label": "Fouls",
-      "home": "4",
+      "home": "5",
       "away": "5"
     }
   ],
