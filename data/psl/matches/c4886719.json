@@ -2,7 +2,7 @@
   "home": "Durban City",
   "away": "Al Ahli Tripoli",
   "status": "LIVE",
-  "minute": "72'",
+  "minute": "74'",
   "home_score": 0,
   "away_score": 2,
   "events": [
@@ -41,7 +41,7 @@
     {
       "label": "Corners",
       "home": "3",
-      "away": "7"
+      "away": "8"
     },
     {
       "label": "Free Kicks",
@@ -91,7 +91,7 @@
     {
       "label": "Passes Completed",
       "home": "210",
-      "away": "446"
+      "away": "448"
     },
     {
       "label": "Shots Off Target",
@@ -111,7 +111,7 @@
     {
       "label": "Total Passes",
       "home": "274",
-      "away": "513"
+      "away": "516"
     },
     {
       "label": "Goalkeeper Saves",
@@ -206,6 +206,11 @@
       ],
       "subs": [
         {
+          "no": 14,
+          "name": "Letsie Koapeng",
+          "pos": "Attacker"
+        },
+        {
           "no": 9,
           "name": "Tashreeq Morris",
           "pos": "Attacker"
@@ -223,11 +228,6 @@
         {
           "no": 13,
           "name": "Seth Green",
-          "pos": "Attacker"
-        },
-        {
-          "no": 14,
-          "name": "Letsie Koapeng",
           "pos": "Attacker"
         },
         {
