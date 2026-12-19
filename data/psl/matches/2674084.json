@@ -3,12 +3,227 @@
   "comp": "betway-premiership",
   "home": "AmaZulu FC",
   "away": "Kruger United",
-  "updated": "2026-12-19T17:31:20+02:00",
+  "updated": "2026-12-19T17:41:27+02:00",
   "home_score": null,
   "away_score": null,
   "status": "NS",
   "minute": null,
   "events": [],
   "stats": [],
-  "lineups": []
+  "lineups": [
+    {
+      "team": "AmaZulu FC",
+      "starting": [
+        {
+          "no": "1",
+          "name": "Olwethu Mzimela",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "12",
+          "name": "Taariq Fielies",
+          "pos": "Defender"
+        },
+        {
+          "no": "3",
+          "name": "O Mdaka",
+          "pos": "Defender"
+        },
+        {
+          "no": "4",
+          "name": "Riaan Hanamub",
+          "pos": "Defender"
+        },
+        {
+          "no": "42",
+          "name": "Sandile Mthethwa",
+          "pos": "Defender"
+        },
+        {
+          "no": "14",
+          "name": "N Radebe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "6",
+          "name": "S Hlangabeza",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "15",
+          "name": "M Mbanjwa",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "10",
+          "name": "Sphesihle Maduna",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "2",
+          "name": "A Maqokola",
+          "pos": "Striker"
+        },
+        {
+          "no": "21",
+          "name": "T Matlhoko",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "8",
+          "name": "K Lekoloane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "5",
+          "name": "K Allan",
+          "pos": "Substitute"
+        },
+        {
+          "no": "50",
+          "name": "L Mhlongo",
+          "pos": "Substitute"
+        },
+        {
+          "no": "45",
+          "name": "M Shummah Shumah",
+          "pos": "Substitute"
+        },
+        {
+          "no": "33",
+          "name": "Keenan Phillips",
+          "pos": "Substitute"
+        },
+        {
+          "no": "19",
+          "name": "S Zikhali",
+          "pos": "Substitute"
+        },
+        {
+          "no": "24",
+          "name": "W Kouassi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "22",
+          "name": "B Thabede",
+          "pos": "Substitute"
+        },
+        {
+          "no": "34",
+          "name": "A Zouzou",
+          "pos": "Substitute"
+        }
+      ]
+    },
+    {
+      "team": "Kruger United",
+      "starting": [
+        {
+          "no": "48",
+          "name": "P Manqele",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": "45",
+          "name": "Kwandakwensizwa Mngonyama",
+          "pos": "Defender"
+        },
+        {
+          "no": "26",
+          "name": "Katlego Mohamme",
+          "pos": "Defender"
+        },
+        {
+          "no": "12",
+          "name": "B Malatjie",
+          "pos": "Defender"
+        },
+        {
+          "no": "27",
+          "name": "A Tiwani",
+          "pos": "Defender"
+        },
+        {
+          "no": "3",
+          "name": "Shane Saralina",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "35",
+          "name": "Motsie Mervyn Matima",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "55",
+          "name": "Ayabulela Konqobe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "20",
+          "name": "Celimpilo Ngema",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "7",
+          "name": "M Zwane",
+          "pos": "Striker"
+        },
+        {
+          "no": "9",
+          "name": "Wonderboy Makhubu",
+          "pos": "Striker"
+        }
+      ],
+      "subs": [
+        {
+          "no": "29",
+          "name": "S Fakude",
+          "pos": "Substitute"
+        },
+        {
+          "no": "30",
+          "name": "M Zwane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "28",
+          "name": "N Thwala",
+          "pos": "Substitute"
+        },
+        {
+          "no": "22",
+          "name": "K Ndlovu",
+          "pos": "Substitute"
+        },
+        {
+          "no": "10",
+          "name": "Ntsako Makhubela",
+          "pos": "Substitute"
+        },
+        {
+          "no": "5",
+          "name": "Thulane Matthews Ndlela",
+          "pos": "Substitute"
+        },
+        {
+          "no": "74",
+          "name": "Lesedi Kapinga",
+          "pos": "Substitute"
+        },
+        {
+          "no": "24",
+          "name": "Langelihle Ndlovu",
+          "pos": "Substitute"
+        },
+        {
+          "no": "16",
+          "name": "Marcel Dandjinou",
+          "pos": "Substitute"
+        }
+      ]
+    }
+  ]
 }
