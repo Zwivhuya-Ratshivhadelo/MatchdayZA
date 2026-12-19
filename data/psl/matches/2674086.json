@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Golden Arrows",
-  "updated": "2026-12-19T17:04:00+02:00",
+  "updated": "2026-12-19T17:06:13+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "73'",
+  "minute": "76'",
   "events": [
     {
       "minute": "73'",
@@ -96,7 +96,7 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "9",
+      "home": "10",
       "away": "8"
     },
     {
@@ -112,11 +112,11 @@
     {
       "label": "Offsides",
       "home": "2",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Fouls",
-      "home": "9",
+      "home": "10",
       "away": "7"
     },
     {
