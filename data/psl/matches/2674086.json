@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Sekhukhune United",
   "away": "Golden Arrows",
-  "updated": "2026-12-19T16:55:26+02:00",
+  "updated": "2026-12-19T16:57:34+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "63'",
+  "minute": "68'",
   "events": [
+    {
+      "minute": "67'",
+      "type": "sub",
+      "team": "Golden Arrows",
+      "player_in": "Alwande Booysen",
+      "player_out": "Nhlanhla Zwane"
+    },
     {
       "minute": "63'",
       "type": "yellow",
@@ -77,7 +84,7 @@
     {
       "label": "Offsides",
       "home": "2",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Fouls",
