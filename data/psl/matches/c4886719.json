@@ -2,10 +2,16 @@
   "home": "Durban City",
   "away": "Al Ahli Tripoli",
   "status": "LIVE",
-  "minute": "90'",
+  "minute": "90+2'",
   "home_score": 0,
   "away_score": 5,
   "events": [
+    {
+      "minute": "90'",
+      "type": "yellow",
+      "team": "Al Ahli Tripoli",
+      "player": "Fagrie Lakay"
+    },
     {
       "minute": "86'",
       "type": "goal",
@@ -66,22 +72,22 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "35%",
-      "away": "65%"
+      "home": "34%",
+      "away": "66%"
     },
     {
       "label": "Attacks",
-      "home": "115",
-      "away": "125"
+      "home": "118",
+      "away": "132"
     },
     {
       "label": "Corners",
       "home": "3",
-      "away": "8"
+      "away": "9"
     },
     {
       "label": "Free Kicks",
-      "home": "5",
+      "home": "6",
       "away": "5"
     },
     {
@@ -92,7 +98,7 @@
     {
       "label": "Throw-Ins",
       "home": "16",
-      "away": "18"
+      "away": "19"
     },
     {
       "label": "Goal Kicks",
@@ -102,7 +108,7 @@
     {
       "label": "Yellow Cards",
       "home": "1",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Red Cards",
@@ -126,8 +132,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "237",
-      "away": "514"
+      "home": "238",
+      "away": "530"
     },
     {
       "label": "Shots Off Target",
@@ -146,8 +152,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "308",
-      "away": "587"
+      "home": "309",
+      "away": "605"
     },
     {
       "label": "Goalkeeper Saves",
@@ -157,16 +163,16 @@
     {
       "label": "Tackles Won",
       "home": "12/16 (75%)",
-      "away": "8/12 (67%)"
+      "away": "9/13 (69%)"
     },
     {
       "label": "Clearances",
-      "home": "25",
-      "away": "17"
+      "home": "28",
+      "away": "18"
     },
     {
       "label": "Was Fouled",
-      "home": "5",
+      "home": "6",
       "away": "5"
     },
     {
@@ -177,7 +183,7 @@
     {
       "label": "Fouls",
       "home": "5",
-      "away": "5"
+      "away": "6"
     }
   ],
   "lineups": [
@@ -247,16 +253,6 @@
           "pos": "Goalkeeper"
         },
         {
-          "no": 14,
-          "name": "Letsie Koapeng",
-          "pos": "Attacker"
-        },
-        {
-          "no": 9,
-          "name": "Tashreeq Morris",
-          "pos": "Attacker"
-        },
-        {
           "no": 11,
           "name": "Saziso Magawana",
           "pos": "Attacker"
@@ -264,6 +260,16 @@
         {
           "no": 13,
           "name": "Seth Green",
+          "pos": "Attacker"
+        },
+        {
+          "no": 14,
+          "name": "Letsie Koapeng",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Tashreeq Morris",
           "pos": "Attacker"
         },
         {
