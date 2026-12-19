@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-19T23:25:27+02:00",
+  "updated": "2026-12-19T23:25:53+02:00",
   "log": [
     {
       "pos": 1,
@@ -38,6 +38,16 @@
     },
     {
       "pos": 4,
+      "team": "Kaizer Chiefs",
+      "club": "Kaizer_Chiefs",
+      "p": 13,
+      "w": 4,
+      "d": 7,
+      "l": 2,
+      "pts": 19
+    },
+    {
+      "pos": 5,
       "team": "Milford FC",
       "club": "Milford_FC",
       "p": 13,
@@ -47,43 +57,33 @@
       "pts": 19
     },
     {
-      "pos": 5,
-      "team": "Kaizer Chiefs",
-      "club": "Kaizer_Chiefs",
-      "p": 12,
-      "w": 4,
-      "d": 6,
-      "l": 2,
-      "pts": 18
-    },
-    {
       "pos": 6,
-      "team": "Sekhukhune United",
-      "club": "Sekhukhune_United",
-      "p": 11,
+      "team": "Golden Arrows",
+      "club": "Golden_Arrows",
+      "p": 13,
       "w": 4,
-      "d": 4,
-      "l": 3,
-      "pts": 16
+      "d": 5,
+      "l": 4,
+      "pts": 17
     },
     {
       "pos": 7,
+      "team": "Sekhukhune United",
+      "club": "Sekhukhune_United",
+      "p": 12,
+      "w": 4,
+      "d": 4,
+      "l": 4,
+      "pts": 16
+    },
+    {
+      "pos": 8,
       "team": "Stellenbosch FC",
       "club": "Stellenbosch_FC",
       "p": 11,
       "w": 3,
       "d": 5,
       "l": 3,
-      "pts": 14
-    },
-    {
-      "pos": 8,
-      "team": "Golden Arrows",
-      "club": "Golden_Arrows",
-      "p": 12,
-      "w": 3,
-      "d": 5,
-      "l": 4,
       "pts": 14
     },
     {
@@ -98,22 +98,22 @@
     },
     {
       "pos": 10,
+      "team": "Marumo Gallants",
+      "club": "Marumo_Gallants",
+      "p": 13,
+      "w": 3,
+      "d": 3,
+      "l": 7,
+      "pts": 12
+    },
+    {
+      "pos": 11,
       "team": "Siwelele",
       "club": "Siwelele",
       "p": 12,
       "w": 2,
       "d": 5,
       "l": 5,
-      "pts": 11
-    },
-    {
-      "pos": 11,
-      "team": "Marumo Gallants",
-      "club": "Marumo_Gallants",
-      "p": 12,
-      "w": 3,
-      "d": 2,
-      "l": 7,
       "pts": 11
     },
     {
@@ -1352,7 +1352,7 @@
     {
       "home": "Marumo Gallants",
       "away": "Kaizer Chiefs",
-      "date": "2026-12-19T15:30:00+02:00",
+      "date": "2026-12-19",
       "venue": "Royal Bafokeng Stadium, Rustenburg",
       "match_id": "2674085",
       "url": "https://www.psl.co.za/matchcentre/detail/2674085-marumo-gallants-vs-kaizer-chiefs",
@@ -1365,10 +1365,10 @@
     {
       "home": "Sekhukhune United",
       "away": "Golden Arrows",
-      "date": "2026-12-19T15:30:00+02:00",
+      "date": "2026-12-19",
       "venue": "Peter Mokaba Stadium, Polokwane",
       "match_id": "2674086",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674086",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674086-sekhukhune-united-vs-golden-arrows",
       "latest": "90+5' Full time",
       "home_score": 0,
       "away_score": 2,
@@ -1409,6 +1409,20 @@
       "away": "Stellenbosch FC",
       "date": "2026-12-19",
       "venue": "Marumo Gallants",
+      "status": "NS"
+    },
+    {
+      "home": "Orlando Pirates",
+      "away": "Stellenbosch FC",
+      "date": "2026-12-20",
+      "venue": "AmaZulu FC",
+      "status": "NS"
+    },
+    {
+      "home": "AmaZulu FC",
+      "away": "Kruger United",
+      "date": "2026-12-20T11:00:00+02:00",
+      "venue": "Moses Mabhida Stadium, Durban",
       "status": "NS"
     },
     {

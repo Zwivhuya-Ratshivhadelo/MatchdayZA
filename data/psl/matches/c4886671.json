@@ -1,0 +1,526 @@
+{
+  "home": "Maghreb Fès",
+  "away": "Horoya AC",
+  "status": "FT",
+  "minute": null,
+  "home_score": 4,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "90'",
+      "type": "goal",
+      "team": "Maghreb Fès",
+      "player": "Soulyman Allouch",
+      "score": [
+        4,
+        0
+      ]
+    },
+    {
+      "minute": "90'",
+      "type": "yellow",
+      "team": "Maghreb Fès",
+      "player": "Anas El Mahraoui"
+    },
+    {
+      "minute": "63'",
+      "type": "goal",
+      "team": "Maghreb Fès",
+      "player": "Devin Titus",
+      "score": [
+        3,
+        0
+      ]
+    },
+    {
+      "minute": "52'",
+      "type": "goal",
+      "team": "Maghreb Fès",
+      "player": "Anas El Mahraoui",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "minute": "45'",
+      "type": "yellow",
+      "team": "Horoya AC",
+      "player": "Lansana Sylla"
+    },
+    {
+      "minute": "2'",
+      "type": "goal",
+      "team": "Maghreb Fès",
+      "player": "Anas El Mahraoui",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "57%",
+      "away": "43%"
+    },
+    {
+      "label": "Attacks",
+      "home": "105",
+      "away": "93"
+    },
+    {
+      "label": "Corners",
+      "home": "5",
+      "away": "1"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "11",
+      "away": "15"
+    },
+    {
+      "label": "Offsides",
+      "home": "2",
+      "away": "2"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "19",
+      "away": "31"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "6",
+      "away": "9"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Expected Goals",
+      "home": "3.3",
+      "away": "0.35"
+    },
+    {
+      "label": "Total Shots",
+      "home": "19",
+      "away": "10"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "9",
+      "away": "4"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "6",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "385",
+      "away": "278"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "7",
+      "away": "5"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "3",
+      "away": "1"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Expected Goals On Target",
+      "home": "4.33",
+      "away": "0.62"
+    },
+    {
+      "label": "Shots Inside The Box",
+      "home": "10",
+      "away": "1"
+    },
+    {
+      "label": "Total Passes",
+      "home": "486",
+      "away": "370"
+    },
+    {
+      "label": "Shots Outside The Box",
+      "home": "9",
+      "away": "9"
+    },
+    {
+      "label": "Big Chances Missed",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Expected Assists",
+      "home": "2.19",
+      "away": "0.24"
+    },
+    {
+      "label": "Crosses Completed",
+      "home": "2/13 (15%)",
+      "away": "0/5 (0%)"
+    },
+    {
+      "label": "Passes Own Half",
+      "home": "238",
+      "away": "171"
+    },
+    {
+      "label": "Passes Opposition Half",
+      "home": "261",
+      "away": "204"
+    },
+    {
+      "label": "Long Passes Completed",
+      "home": "35/77 (45%)",
+      "away": "18/44 (41%)"
+    },
+    {
+      "label": "Key Passes",
+      "home": "15",
+      "away": "7"
+    },
+    {
+      "label": "Passes Into Final Third",
+      "home": "98",
+      "away": "51"
+    },
+    {
+      "label": "Backward Passes",
+      "home": "70",
+      "away": "58"
+    },
+    {
+      "label": "Interceptions",
+      "home": "10",
+      "away": "14"
+    },
+    {
+      "label": "Expected Goals Conceded",
+      "home": "0.35",
+      "away": "3.3"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "4",
+      "away": "5"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "14/18 (78%)",
+      "away": "5/8 (62%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "13",
+      "away": "28"
+    },
+    {
+      "label": "Duels Won",
+      "home": "41",
+      "away": "40"
+    },
+    {
+      "label": "Aerial Duels Won",
+      "home": "7/23 (30%)",
+      "away": "16/23 (70%)"
+    },
+    {
+      "label": "Ground Duels Won",
+      "home": "34/58 (59%)",
+      "away": "24/58 (41%)"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "11",
+      "away": "15"
+    },
+    {
+      "label": "Successful Dribbles",
+      "home": "5/10 (50%)",
+      "away": "1/9 (11%)"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "5",
+      "away": "8"
+    },
+    {
+      "label": "Final Third Possession Won",
+      "home": "6",
+      "away": "2"
+    },
+    {
+      "label": "Possession Lost",
+      "home": "150",
+      "away": "155"
+    },
+    {
+      "label": "Fouls",
+      "home": "15",
+      "away": "12"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Maghreb Fès",
+      "starting": [
+        {
+          "no": 16,
+          "name": "Salaheddine Chihab",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 21,
+          "name": "Marouane Ouhrou",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Adil Rhaili",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Aymane Chbani",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Diogo Calila",
+          "pos": "Defender"
+        },
+        {
+          "no": 31,
+          "name": "Mounir El Gouj",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Oussama Noureddine",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Devin Titus",
+          "pos": "Attacker"
+        },
+        {
+          "no": 19,
+          "name": "Anas Tahiri",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 28,
+          "name": "Abdoul Kabir Ouédraogo",
+          "pos": "Attacker"
+        },
+        {
+          "no": 17,
+          "name": "Anas El Mahraoui",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 20,
+          "name": "Salaheddine Ghedamsi",
+          "pos": "Defender"
+        },
+        {
+          "no": 30,
+          "name": "Hamza Afsal",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Achraf Harmach",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Soulyman Allouch",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Tshegofatso Mabasa",
+          "pos": "Attacker"
+        },
+        {
+          "no": 12,
+          "name": "Oussama Errahmany",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 27,
+          "name": "Mohamed Jaouab",
+          "pos": "Defender"
+        },
+        {
+          "no": 22,
+          "name": "Hamza Ait Allal",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Youssef Hafidi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Amine El Farissi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 24,
+          "name": "Mohamed Amine Katiba",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 4,
+          "name": "Samba Mbengue",
+          "pos": "Defender"
+        },
+        {
+          "no": -1,
+          "name": "Amine El Karma",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Horoya AC",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Sekou Salifou Sylla",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 3,
+          "name": "Ibrahima Kaba",
+          "pos": "Defender"
+        },
+        {
+          "no": 14,
+          "name": "Boubacar Samassekou",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Salif Coulibaly",
+          "pos": "Defender"
+        },
+        {
+          "no": 40,
+          "name": "M'Bemba Soumah",
+          "pos": "Defender"
+        },
+        {
+          "no": 36,
+          "name": "Mohamed Conté",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Lansana Sylla",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "Daouda Camara",
+          "pos": "Attacker"
+        },
+        {
+          "no": 28,
+          "name": "Ismaël Camara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 15,
+          "name": "Yakhouba Barry",
+          "pos": "Attacker"
+        },
+        {
+          "no": 6,
+          "name": "Aboubacar Sylla",
+          "pos": "Defender"
+        }
+      ],
+      "subs": [
+        {
+          "no": 2,
+          "name": "Mamady Mara",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Fode Camara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 19,
+          "name": "Morlaye Sylla",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Mamadou Bah",
+          "pos": "Attacker"
+        },
+        {
+          "no": 22,
+          "name": "Kerfala Sanoh",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 32,
+          "name": "Seydouba Camara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 24,
+          "name": "Ibrahima Dramé",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 20,
+          "name": "Mohamed Keita",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 30,
+          "name": "Ocansey Mandela",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Nouhoum Diané",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade d'Honneur"
+}

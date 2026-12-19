@@ -1,0 +1,376 @@
+{
+  "home": "Primeiro de Agosto",
+  "away": "ASKO Kara",
+  "status": "FT",
+  "minute": null,
+  "home_score": 1,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "86'",
+      "type": "yellow",
+      "team": "Primeiro de Agosto",
+      "player": "Paxi"
+    },
+    {
+      "minute": "51'",
+      "type": "goal",
+      "team": "Primeiro de Agosto",
+      "player": "Mabilson",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "minute": "45'",
+      "type": "yellow",
+      "team": "Primeiro de Agosto",
+      "player": "Bonifácio Caetano"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "62%",
+      "away": "38%"
+    },
+    {
+      "label": "Attacks",
+      "home": "97",
+      "away": "80"
+    },
+    {
+      "label": "Corners",
+      "home": "6",
+      "away": "2"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "8",
+      "away": "13"
+    },
+    {
+      "label": "Offsides",
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "21",
+      "away": "20"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "8",
+      "away": "9"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "19",
+      "away": "8"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "8",
+      "away": "1"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "500",
+      "away": "275"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "9",
+      "away": "4"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "2",
+      "away": "3"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "576",
+      "away": "358"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "1",
+      "away": "7"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "12/15 (80%)",
+      "away": "6/9 (67%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "18",
+      "away": "27"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "8",
+      "away": "13"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "13",
+      "away": "11"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Primeiro de Agosto",
+      "starting": [
+        {
+          "no": 12,
+          "name": "Diego Washington",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 19,
+          "name": "Paxi",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Venâncio Kukula",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Bonifácio Caetano",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Milton",
+          "pos": "Defender"
+        },
+        {
+          "no": 11,
+          "name": "Fernandinho",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 16,
+          "name": "José Macaia",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Calebi Yanda",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Mabilson",
+          "pos": "Attacker"
+        },
+        {
+          "no": 17,
+          "name": "Dago Tshibamba",
+          "pos": "Attacker"
+        },
+        {
+          "no": 8,
+          "name": "Axel Gaudencio",
+          "pos": "Midfielder"
+        }
+      ],
+      "subs": [
+        {
+          "no": 21,
+          "name": "Paulo Costa",
+          "pos": "Defender"
+        },
+        {
+          "no": 35,
+          "name": "Josue Mungwengi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 28,
+          "name": "Felix Bulaya",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Robson",
+          "pos": "Attacker"
+        },
+        {
+          "no": 1,
+          "name": "Nuno",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 3,
+          "name": "Mabele",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Bruno Manuel",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Luciano Santos",
+          "pos": "Attacker"
+        },
+        {
+          "no": 27,
+          "name": "Castro",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Filipe Nzanza",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "ASKO Kara",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Manane Ouro-Béré",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 13,
+          "name": "Taoufiki Zoulazi",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Klousseh Agbozo",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Abdoul-Halimou Sama",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Koffitsè Georges Adjessi",
+          "pos": "Defender"
+        },
+        {
+          "no": 10,
+          "name": "Soulemane Ouro-Gafo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Faride Tchadenou",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Abdoul Fatah Ouattara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Moucheri Tchakei",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "Selyane Raïb",
+          "pos": "Attacker"
+        },
+        {
+          "no": 2,
+          "name": "Marius Akpaho",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 27,
+          "name": "Aude Ahovey",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 28,
+          "name": "Wend-Panga Bambara",
+          "pos": "Attacker"
+        },
+        {
+          "no": 19,
+          "name": "Souleymane Coulibaly",
+          "pos": "Attacker"
+        },
+        {
+          "no": 32,
+          "name": "Lamine Ouattara",
+          "pos": "Attacker"
+        },
+        {
+          "no": 16,
+          "name": "Mahadiou Sama",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Zouminhi Kader Alaba Gueo",
+          "pos": "Defender"
+        },
+        {
+          "no": 12,
+          "name": "Yedoubouame Yabouri",
+          "pos": "Defender"
+        },
+        {
+          "no": "",
+          "name": "Charles Acolatse",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Coco Aziadouvo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Seydou Zerbo",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Estádio 11 de Novembro"
+}

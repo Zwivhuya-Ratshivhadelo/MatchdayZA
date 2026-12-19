@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-12-19T14:00:34+02:00",
+  "updated": "2026-12-19T23:26:01+02:00",
   "log": [],
   "groups": [
     {
@@ -670,49 +670,49 @@
         {
           "pos": 1,
           "team": "Zamalek SC",
-          "p": 2,
-          "w": 2,
+          "p": 3,
+          "w": 3,
           "d": 0,
           "l": 0,
-          "gf": 2,
-          "ga": 0,
-          "gd": 2,
-          "pts": 6
+          "gf": 5,
+          "ga": 1,
+          "gd": 4,
+          "pts": 9
         },
         {
           "pos": 2,
-          "team": "Club Africain Tunis",
-          "p": 2,
-          "w": 1,
+          "team": "MC Alger",
+          "p": 3,
+          "w": 2,
           "d": 0,
           "l": 1,
-          "gf": 1,
+          "gf": 2,
           "ga": 1,
-          "gd": 0,
-          "pts": 3
+          "gd": 1,
+          "pts": 6
         },
         {
           "pos": 3,
-          "team": "MC Alger",
-          "p": 2,
+          "team": "Club Africain Tunis",
+          "p": 3,
           "w": 1,
           "d": 0,
-          "l": 1,
+          "l": 2,
           "gf": 1,
-          "ga": 1,
-          "gd": 0,
+          "ga": 2,
+          "gd": -1,
           "pts": 3
         },
         {
           "pos": 4,
           "team": "Young Africans",
-          "p": 2,
+          "p": 3,
           "w": 0,
           "d": 0,
-          "l": 2,
-          "gf": 0,
-          "ga": 2,
-          "gd": -2,
+          "l": 3,
+          "gf": 1,
+          "ga": 5,
+          "gd": -4,
           "pts": 0
         }
       ]
@@ -723,14 +723,14 @@
         {
           "pos": 1,
           "team": "RSB Berkane",
-          "p": 2,
-          "w": 1,
+          "p": 3,
+          "w": 2,
           "d": 1,
           "l": 0,
-          "gf": 4,
+          "gf": 5,
           "ga": 1,
-          "gd": 3,
-          "pts": 4
+          "gd": 4,
+          "pts": 7
         },
         {
           "pos": 2,
@@ -747,13 +747,13 @@
         {
           "pos": 3,
           "team": "Simba SC",
-          "p": 2,
+          "p": 3,
           "w": 0,
           "d": 2,
-          "l": 0,
+          "l": 1,
           "gf": 2,
-          "ga": 2,
-          "gd": 0,
+          "ga": 3,
+          "gd": -1,
           "pts": 2
         },
         {
@@ -787,6 +787,18 @@
         },
         {
           "pos": 2,
+          "team": "Maghreb Fès",
+          "p": 3,
+          "w": 1,
+          "d": 1,
+          "l": 1,
+          "gf": 6,
+          "ga": 4,
+          "gd": 2,
+          "pts": 4
+        },
+        {
+          "pos": 3,
           "team": "Al Hilal Omdurman",
           "p": 3,
           "w": 0,
@@ -798,27 +810,15 @@
           "pts": 3
         },
         {
-          "pos": 3,
-          "team": "Maghreb Fès",
-          "p": 2,
-          "w": 0,
-          "d": 1,
-          "l": 1,
-          "gf": 2,
-          "ga": 4,
-          "gd": -2,
-          "pts": 1
-        },
-        {
           "pos": 4,
           "team": "Horoya AC",
-          "p": 2,
+          "p": 3,
           "w": 0,
           "d": 1,
-          "l": 1,
+          "l": 2,
           "gf": 0,
-          "ga": 3,
-          "gd": -3,
+          "ga": 7,
+          "gd": -7,
           "pts": 1
         }
       ]
@@ -1721,8 +1721,7 @@
       "match_id": "c4886683",
       "status": "FT",
       "home_score": 0,
-      "away_score": 1,
-      "venue": "Stade Ali-la-Pointe"
+      "away_score": 1
     },
     {
       "home": "Orlando Pirates",
@@ -1732,8 +1731,7 @@
       "status": "FT",
       "home_score": 0,
       "away_score": 0,
-      "sa": true,
-      "venue": "Orlando Stadium"
+      "sa": true
     },
     {
       "home": "Club Africain Tunis",
@@ -1742,8 +1740,7 @@
       "match_id": "c4886682",
       "status": "FT",
       "home_score": 1,
-      "away_score": 0,
-      "venue": "Stade olympique Hammadi-Agrebi"
+      "away_score": 0
     },
     {
       "home": "Maghreb Fès",
@@ -1752,8 +1749,7 @@
       "match_id": "c4886678",
       "status": "FT",
       "home_score": 2,
-      "away_score": 2,
-      "venue": "Stade d'Honneur"
+      "away_score": 2
     },
     {
       "home": "Horoya AC",
@@ -1762,8 +1758,7 @@
       "match_id": "c4886679",
       "status": "FT",
       "home_score": 0,
-      "away_score": 3,
-      "venue": "Stade du 28 Septembre"
+      "away_score": 3
     },
     {
       "home": "Colombe",
@@ -1772,8 +1767,7 @@
       "match_id": "c4886680",
       "status": "FT",
       "home_score": 0,
-      "away_score": 0,
-      "venue": "Stade Omnisport Ahmadou Ahidjo"
+      "away_score": 0
     },
     {
       "home": "Wiliete SC",
@@ -1782,8 +1776,7 @@
       "match_id": "c4886684",
       "status": "FT",
       "home_score": 1,
-      "away_score": 2,
-      "venue": "Estádio 11 de Novembro"
+      "away_score": 2
     },
     {
       "home": "FC Nouadhibou",
@@ -1792,8 +1785,7 @@
       "match_id": "c4886685",
       "status": "FT",
       "home_score": 1,
-      "away_score": 3,
-      "venue": "Stade Olympique de Nouakchott"
+      "away_score": 3
     },
     {
       "home": "Pyramids",
@@ -1814,23 +1806,25 @@
       "home_score": 4,
       "away_score": 3,
       "venue": "Stade Olympique Hammadi Agrebi"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "Zamalek SC",
       "away": "Young Africans",
       "date": "2026-12-19T18:00:00+02:00",
       "match_id": "c4886674",
-      "status": "NS",
+      "status": "FT",
+      "home_score": 3,
+      "away_score": 1,
       "venue": "Cairo International Stadium"
     },
     {
       "home": "Club Africain Tunis",
       "away": "MC Alger",
-      "date": "2026-12-19T18:00:00+02:00",
+      "date": "2026-12-19T18:15:00+02:00",
       "match_id": "c4886675",
-      "status": "NS",
+      "status": "FT",
+      "home_score": 0,
+      "away_score": 1,
       "venue": "Stade Olympique Hammadi Agrebi"
     },
     {
@@ -1838,7 +1832,9 @@
       "away": "Horoya AC",
       "date": "2026-12-19T21:00:00+02:00",
       "match_id": "c4886671",
-      "status": "NS",
+      "status": "FT",
+      "home_score": 4,
+      "away_score": 0,
       "venue": "Stade d'Honneur"
     },
     {
@@ -1846,9 +1842,13 @@
       "away": "Simba SC",
       "date": "2026-12-19T21:00:00+02:00",
       "match_id": "c4886672",
-      "status": "NS",
+      "status": "FT",
+      "home_score": 1,
+      "away_score": 0,
       "venue": "Stade Municipal de Berkane"
-    },
+    }
+  ],
+  "fixtures": [
     {
       "home": "Colombe",
       "away": "Orlando Pirates",

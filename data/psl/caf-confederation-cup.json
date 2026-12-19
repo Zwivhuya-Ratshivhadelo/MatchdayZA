@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-19T14:00:37+02:00",
+  "updated": "2026-12-19T23:26:04+02:00",
   "log": [],
   "groups": [
     {
@@ -521,14 +521,14 @@
         {
           "pos": 2,
           "team": "Primeiro de Agosto",
-          "p": 2,
-          "w": 1,
+          "p": 3,
+          "w": 2,
           "d": 0,
           "l": 1,
-          "gf": 2,
+          "gf": 3,
           "ga": 5,
-          "gd": -3,
-          "pts": 3
+          "gd": -2,
+          "pts": 6
         },
         {
           "pos": 3,
@@ -545,13 +545,13 @@
         {
           "pos": 4,
           "team": "ASKO Kara",
-          "p": 2,
+          "p": 3,
           "w": 0,
           "d": 1,
-          "l": 1,
+          "l": 2,
           "gf": 0,
-          "ga": 2,
-          "gd": -2,
+          "ga": 3,
+          "gd": -3,
           "pts": 1
         }
       ]
@@ -562,49 +562,49 @@
         {
           "pos": 1,
           "team": "Al Ahli Tripoli",
-          "p": 2,
-          "w": 2,
+          "p": 3,
+          "w": 3,
           "d": 0,
           "l": 0,
-          "gf": 4,
+          "gf": 9,
           "ga": 1,
-          "gd": 3,
-          "pts": 6
+          "gd": 8,
+          "pts": 9
         },
         {
           "pos": 2,
           "team": "AS FAR Rabat",
-          "p": 2,
-          "w": 1,
+          "p": 3,
+          "w": 2,
           "d": 0,
           "l": 1,
-          "gf": 3,
+          "gf": 4,
           "ga": 3,
-          "gd": 0,
-          "pts": 3
+          "gd": 1,
+          "pts": 6
         },
         {
           "pos": 3,
           "team": "Azam FC",
-          "p": 2,
+          "p": 3,
           "w": 1,
           "d": 0,
-          "l": 1,
+          "l": 2,
           "gf": 2,
-          "ga": 2,
-          "gd": 0,
+          "ga": 3,
+          "gd": -1,
           "pts": 3
         },
         {
           "pos": 4,
           "team": "Durban City",
-          "p": 2,
+          "p": 3,
           "w": 0,
           "d": 0,
-          "l": 2,
+          "l": 3,
           "gf": 1,
-          "ga": 4,
-          "gd": -3,
+          "ga": 9,
+          "gd": -8,
           "pts": 0
         }
       ]
@@ -627,17 +627,29 @@
         {
           "pos": 2,
           "team": "Singida Black Stars SC",
-          "p": 2,
+          "p": 3,
           "w": 1,
-          "d": 0,
+          "d": 1,
           "l": 1,
-          "gf": 4,
-          "ga": 2,
+          "gf": 5,
+          "ga": 3,
           "gd": 2,
-          "pts": 3
+          "pts": 4
         },
         {
           "pos": 3,
+          "team": "Red Arrows",
+          "p": 3,
+          "w": 1,
+          "d": 1,
+          "l": 1,
+          "gf": 2,
+          "ga": 5,
+          "gd": -3,
+          "pts": 4
+        },
+        {
+          "pos": 4,
           "team": "AS Maniema Union",
           "p": 3,
           "w": 1,
@@ -646,18 +658,6 @@
           "gf": 2,
           "ga": 3,
           "gd": -1,
-          "pts": 3
-        },
-        {
-          "pos": 4,
-          "team": "Red Arrows",
-          "p": 2,
-          "w": 1,
-          "d": 0,
-          "l": 1,
-          "gf": 1,
-          "ga": 4,
-          "gd": -3,
           "pts": 3
         }
       ]
@@ -1590,24 +1590,13 @@
       "venue": "Stade de Nelson Mandela"
     },
     {
-      "home": "Durban City",
-      "away": "Al Ahli Tripoli",
-      "date": "2026-12-19T21:00:00+02:00",
-      "match_id": "c4886719",
-      "status": "FT",
-      "sa": true,
-      "venue": "11 June Stadium",
-      "home_score": 0,
-      "away_score": 5
-    }
-  ],
-  "fixtures": [
-    {
       "home": "Red Arrows",
       "away": "Singida Black Stars SC",
       "date": "2026-12-19T15:00:00+02:00",
       "match_id": "c4886717",
-      "status": "NS",
+      "status": "FT",
+      "home_score": 1,
+      "away_score": 1,
       "venue": "National Heroes Stadium"
     },
     {
@@ -1615,7 +1604,9 @@
       "away": "ASKO Kara",
       "date": "2026-12-19T18:00:00+02:00",
       "match_id": "c4886721",
-      "status": "NS",
+      "status": "FT",
+      "home_score": 1,
+      "away_score": 0,
       "venue": "Estádio 11 de Novembro"
     },
     {
@@ -1623,9 +1614,24 @@
       "away": "Azam FC",
       "date": "2026-12-19T21:00:00+02:00",
       "match_id": "c4886718",
-      "status": "NS",
+      "status": "FT",
+      "home_score": 1,
+      "away_score": 0,
       "venue": "Stade Prince Moulay Abdallah"
     },
+    {
+      "home": "Durban City",
+      "away": "Al Ahli Tripoli",
+      "date": "2026-12-19T21:00:00+02:00",
+      "match_id": "c4886719",
+      "status": "FT",
+      "home_score": 0,
+      "away_score": 5,
+      "sa": true,
+      "venue": "11 June Stadium"
+    }
+  ],
+  "fixtures": [
     {
       "home": "AS Real Bamako",
       "away": "Black Bulls Maputo",

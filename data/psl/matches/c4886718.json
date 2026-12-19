@@ -1,0 +1,370 @@
+{
+  "home": "AS FAR Rabat",
+  "away": "Azam FC",
+  "status": "FT",
+  "minute": null,
+  "home_score": 1,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "90'",
+      "type": "goal",
+      "team": "AS FAR Rabat",
+      "player": "Khalid Aït Ouarkhane",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "minute": "29'",
+      "type": "yellow",
+      "team": "AS FAR Rabat",
+      "player": "Abdelfettah Hadraf"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "54%",
+      "away": "46%"
+    },
+    {
+      "label": "Attacks",
+      "home": "100",
+      "away": "79"
+    },
+    {
+      "label": "Corners",
+      "home": "9",
+      "away": "2"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "10",
+      "away": "18"
+    },
+    {
+      "label": "Offsides",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "20",
+      "away": "11"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "10",
+      "away": "9"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "15",
+      "away": "8"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "4",
+      "away": "1"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "447",
+      "away": "398"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "6",
+      "away": "7"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "5",
+      "away": "0"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "522",
+      "away": "471"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "1",
+      "away": "3"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "10/16 (62%)",
+      "away": "8/12 (67%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "11",
+      "away": "52"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "10",
+      "away": "18"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "18",
+      "away": "12"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "AS FAR Rabat",
+      "starting": [
+        {
+          "no": 16,
+          "name": "Ahmed Reda Tagnaouti",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Tó Carneiro",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Fallou Mendy",
+          "pos": "Defender"
+        },
+        {
+          "no": 26,
+          "name": "Marmouk Nabil",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Anas Bach",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 40,
+          "name": "Abdelfettah Hadraf",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 13,
+          "name": "Merveil Ndockyt",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Khalid Aït Ouarkhane",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Ahmed Hammoudan",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Mouhcine Bouriga",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Youssef El Fahli",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 23,
+          "name": "Jamal Ech-Chamakh",
+          "pos": "Defender"
+        },
+        {
+          "no": 14,
+          "name": "Allan Okello",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 5,
+          "name": "Salaheddine Errahouli",
+          "pos": "Attacker"
+        },
+        {
+          "no": 30,
+          "name": "Jephte Kitambala",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Nadir Lougmani",
+          "pos": "Attacker"
+        },
+        {
+          "no": 22,
+          "name": "Mohamed Jemjami",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 27,
+          "name": "Ayoub Ait Khassou",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Zineddine Derrag",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Mohamed Naoufal Tahiri",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Pedro Gonçalves",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Azam FC",
+      "starting": [
+        {
+          "no": 28,
+          "name": "Aishi Manula",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 12,
+          "name": "Pascal Msindo",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Yeison Fuentes",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Idumba Fasika",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Lusajo Mwaikenda",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Sadio Kanouté",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Yahya Zayd",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Iddy Seleman Nado",
+          "pos": "Attacker"
+        },
+        {
+          "no": 6,
+          "name": "Feisal Salum",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 20,
+          "name": "Henoc Molia",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Kipré Zunon",
+          "pos": "Midfielder"
+        }
+      ],
+      "subs": [
+        {
+          "no": 13,
+          "name": "Taiwo Abdulrafiu",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Abdulkarim Kassim Kiswanya",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Hassan Mubiru",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Zidane Ally Sereri",
+          "pos": "Attacker"
+        },
+        {
+          "no": 32,
+          "name": "Zuberi Foba Masudi",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 22,
+          "name": "Henri Stanic",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Nuru Twalib",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Donovan Makoma",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "Abdul Hamisi Suleiman",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Florent Ibenge",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade Prince Moulay Abdallah"
+}

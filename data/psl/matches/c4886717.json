@@ -1,0 +1,392 @@
+{
+  "home": "Red Arrows",
+  "away": "Singida Black Stars SC",
+  "status": "FT",
+  "minute": null,
+  "home_score": 1,
+  "away_score": 1,
+  "events": [
+    {
+      "minute": "64'",
+      "type": "red",
+      "team": "Singida Black Stars SC",
+      "player": "Benjamin Tanimu"
+    },
+    {
+      "minute": "48'",
+      "type": "yellow",
+      "team": "Singida Black Stars SC",
+      "player": "Abdulmalik Zakaria"
+    },
+    {
+      "minute": "45'",
+      "type": "yellow",
+      "team": "Singida Black Stars SC",
+      "player": "James Mwashinga"
+    },
+    {
+      "minute": "41'",
+      "type": "goal",
+      "team": "Red Arrows",
+      "player": "Alassane Diarra",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "minute": "23'",
+      "type": "goal",
+      "team": "Singida Black Stars SC",
+      "player": "Ibrahim Imoro",
+      "score": [
+        0,
+        1
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "62%",
+      "away": "38%"
+    },
+    {
+      "label": "Attacks",
+      "home": "117",
+      "away": "98"
+    },
+    {
+      "label": "Corners",
+      "home": "3",
+      "away": "4"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "12",
+      "away": "6"
+    },
+    {
+      "label": "Offsides",
+      "home": "2",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "20",
+      "away": "19"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "9",
+      "away": "13"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "2"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Total Shots",
+      "home": "15",
+      "away": "15"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "4",
+      "away": "8"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "308",
+      "away": "178"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "10",
+      "away": "4"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "1",
+      "away": "3"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "383",
+      "away": "244"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "6",
+      "away": "3"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "6/9 (67%)",
+      "away": "12/20 (60%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "8",
+      "away": "25"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "12",
+      "away": "6"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "6",
+      "away": "12"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Red Arrows",
+      "starting": [
+        {
+          "no": 16,
+          "name": "Charles Kalumba",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Zephaniah Phiri",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Owen Mwamba",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Michee Malonga",
+          "pos": "Defender"
+        },
+        {
+          "no": 22,
+          "name": "Brian Chilimina",
+          "pos": "Defender"
+        },
+        {
+          "no": 8,
+          "name": "Alassane Diarra",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 34,
+          "name": "Saddam Phiri",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Paul Katema",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Godfrey Ngwenya",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "John Mpweto",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Ackim Mumba",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 33,
+          "name": "John Kabwe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Angel Lubamba",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 20,
+          "name": "Eliya Mandanji",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Munda Phiri",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Joseph Phiri",
+          "pos": "Attacker"
+        },
+        {
+          "no": 1,
+          "name": "Luka Mainza",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 30,
+          "name": "Kebson Kamanga",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Cedric Onyumbe",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 19,
+          "name": "Lazarous Chishimba",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "",
+          "name": "Chisi Mudaala Mbewe",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Singida Black Stars SC",
+      "starting": [
+        {
+          "no": 16,
+          "name": "Yonna Geoffrey",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Ibrahim Imoro",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Abdulmalik Zakaria",
+          "pos": "Defender"
+        },
+        {
+          "no": 40,
+          "name": "Hussein Bakari",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Said Hemed",
+          "pos": "Defender"
+        },
+        {
+          "no": 22,
+          "name": "Shekhani Khamis",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "James Mwashinga",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 28,
+          "name": "Benjamin Tanimu",
+          "pos": "Defender"
+        },
+        {
+          "no": 11,
+          "name": "Jeancy Mboma Kinda",
+          "pos": "Attacker"
+        },
+        {
+          "no": 3,
+          "name": "Jonathan Sowah",
+          "pos": "Attacker"
+        },
+        {
+          "no": 6,
+          "name": "Emmanuel Keyekeh",
+          "pos": "Midfielder"
+        }
+      ],
+      "subs": [
+        {
+          "no": 21,
+          "name": "Ande Cirille",
+          "pos": "Defender"
+        },
+        {
+          "no": 39,
+          "name": "Adam Yusuph",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 37,
+          "name": "Abdul Nasir Asaa Mohammed",
+          "pos": "Attacker"
+        },
+        {
+          "no": 23,
+          "name": "Metacha Mnata",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 36,
+          "name": "Frank Assinki",
+          "pos": "Defender"
+        },
+        {
+          "no": 33,
+          "name": "Mirajy Hassan",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Deus Kaseke",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Henry David",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Pomi Nzaou",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Papy Kimoto",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "National Heroes Stadium"
+}
