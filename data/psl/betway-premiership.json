@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-19T19:36:39+02:00",
+  "updated": "2026-12-19T19:39:02+02:00",
   "log": [
     {
       "pos": 1,
@@ -1374,6 +1374,15 @@
       "away_score": 2,
       "status": "FT",
       "minute": "90+3'"
+    },
+    {
+      "home": "AmaZulu FC",
+      "away": "Kruger United",
+      "date": "2026-12-19T18:00:00+02:00",
+      "venue": "Moses Mabhida Stadium, Durban",
+      "match_id": "2674084",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674084",
+      "status": "FT"
     }
   ],
   "fixtures": [
@@ -1390,15 +1399,6 @@
       "date": "2026-12-19",
       "venue": "Marumo Gallants",
       "status": "NS"
-    },
-    {
-      "home": "AmaZulu FC",
-      "away": "Kruger United",
-      "date": "2026-12-19T18:00:00+02:00",
-      "venue": "Moses Mabhida Stadium, Durban",
-      "status": "NS",
-      "match_id": "2674084",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674084"
     },
     {
       "home": "Orlando Pirates",
