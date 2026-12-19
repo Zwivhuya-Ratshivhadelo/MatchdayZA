@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-19T06:00:40+02:00",
+  "updated": "2026-12-19T07:00:30+02:00",
   "log": [
     {
       "pos": 1,
@@ -1445,6 +1445,13 @@
     {
       "home": "Orlando Pirates",
       "away": "Polokwane City",
+      "date": "2027-01-05",
+      "venue": "Mamelodi Sundowns",
+      "status": "NS"
+    },
+    {
+      "home": "Durban City",
+      "away": "Chippa United",
       "date": "2027-01-05",
       "venue": "Mamelodi Sundowns",
       "status": "NS"
