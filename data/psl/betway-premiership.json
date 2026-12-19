@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-19T20:06:37+02:00",
+  "updated": "2026-12-19T20:17:08+02:00",
   "log": [
     {
       "pos": 1,
@@ -1383,6 +1383,17 @@
       "match_id": "2674084",
       "url": "https://www.psl.co.za/matchcentre/detail/2674084",
       "status": "FT"
+    },
+    {
+      "home": "Orlando Pirates",
+      "away": "Polokwane City",
+      "date": "2026-12-19T20:15:00+02:00",
+      "venue": "Orlando Amstel Arena, Soweto",
+      "match_id": "2674087",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674087",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "LIVE"
     }
   ],
   "fixtures": [
@@ -1399,15 +1410,6 @@
       "date": "2026-12-19",
       "venue": "Marumo Gallants",
       "status": "NS"
-    },
-    {
-      "home": "Orlando Pirates",
-      "away": "Polokwane City",
-      "date": "2026-12-19T20:15:00+02:00",
-      "venue": "Orlando Amstel Arena, Soweto",
-      "status": "NS",
-      "match_id": "2674087",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674087"
     },
     {
       "home": "Richards Bay",
