@@ -2,7 +2,7 @@
   "home": "Durban City",
   "away": "Al Ahli Tripoli",
   "status": "LIVE",
-  "minute": "56'",
+  "minute": "58'",
   "home_score": 0,
   "away_score": 2,
   "events": [
@@ -35,13 +35,13 @@
     },
     {
       "label": "Attacks",
-      "home": "83",
-      "away": "85"
+      "home": "87",
+      "away": "88"
     },
     {
       "label": "Corners",
       "home": "2",
-      "away": "5"
+      "away": "6"
     },
     {
       "label": "Free Kicks",
@@ -60,7 +60,7 @@
     },
     {
       "label": "Goal Kicks",
-      "home": "5",
+      "home": "6",
       "away": "5"
     },
     {
@@ -76,12 +76,12 @@
     {
       "label": "Total Shots",
       "home": "4",
-      "away": "8"
+      "away": "10"
     },
     {
       "label": "Shots On Target",
       "home": "2",
-      "away": "4"
+      "away": "6"
     },
     {
       "label": "Big Chances Created",
@@ -90,8 +90,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "150",
-      "away": "389"
+      "home": "158",
+      "away": "396"
     },
     {
       "label": "Shots Off Target",
@@ -110,23 +110,23 @@
     },
     {
       "label": "Total Passes",
-      "home": "203",
-      "away": "443"
+      "home": "212",
+      "away": "452"
     },
     {
       "label": "Goalkeeper Saves",
-      "home": "2",
+      "home": "4",
       "away": "2"
     },
     {
       "label": "Tackles Won",
       "home": "7/10 (70%)",
-      "away": "6/8 (75%)"
+      "away": "7/9 (78%)"
     },
     {
       "label": "Clearances",
-      "home": "18",
-      "away": "12"
+      "home": "19",
+      "away": "13"
     },
     {
       "label": "Was Fouled",
