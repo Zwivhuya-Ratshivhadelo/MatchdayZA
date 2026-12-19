@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "Marumo Gallants",
   "away": "Kaizer Chiefs",
-  "updated": "2026-12-19T16:48:51+02:00",
+  "updated": "2026-12-19T16:51:00+02:00",
   "home_score": 0,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "58'",
+  "minute": "60'",
   "events": [
+    {
+      "minute": "60'",
+      "type": "sub",
+      "team": "Kaizer Chiefs",
+      "player_in": "Mduduzi Shabalala",
+      "player_out": "Ethan Chislett"
+    },
     {
       "minute": "45'",
       "type": "second_half"
@@ -51,8 +58,8 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "1",
-      "away": "3"
+      "home": "2",
+      "away": "4"
     },
     {
       "label": "Shots on target",
@@ -62,7 +69,7 @@
     {
       "label": "Corners",
       "home": "1",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Offsides",
