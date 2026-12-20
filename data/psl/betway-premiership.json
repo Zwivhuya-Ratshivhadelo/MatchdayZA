@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-20T15:57:06+02:00",
+  "updated": "2026-12-20T15:59:15+02:00",
   "log": [
     {
       "pos": 1,
@@ -1428,11 +1428,11 @@
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "match_id": "2674088",
       "url": "https://www.psl.co.za/matchcentre/detail/2674088-ts-galaxy-vs-milford-fc",
-      "latest": "0' Kick-off",
+      "latest": "27' Goal, Thabana Mabena (Milford)",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "status": "LIVE",
-      "minute": "26'"
+      "minute": "28'"
     },
     {
       "home": "Stellenbosch FC",
