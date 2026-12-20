@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Milford FC",
-  "updated": "2026-12-20T16:40:20+02:00",
+  "updated": "2026-12-20T16:42:28+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "48'",
+  "minute": "49'",
   "events": [
     {
       "minute": "45'",
@@ -83,7 +83,7 @@
     },
     {
       "label": "Fouls",
-      "home": "9",
+      "home": "10",
       "away": "9"
     },
     {
