@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-20T09:30:29+02:00",
+  "updated": "2026-12-20T10:20:50+02:00",
   "log": [
     {
       "pos": 1,
@@ -1409,7 +1409,9 @@
       "away": "Kruger United",
       "date": "2026-12-20T11:00:00+02:00",
       "venue": "Moses Mabhida Stadium, Durban",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "2674084",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674084"
     },
     {
       "home": "Richards Bay",
