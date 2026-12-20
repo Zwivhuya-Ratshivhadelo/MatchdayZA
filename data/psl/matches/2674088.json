@@ -3,12 +3,37 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Milford FC",
-  "updated": "2026-12-20T16:36:02+02:00",
+  "updated": "2026-12-20T16:38:11+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "45+8'",
+  "minute": "45'",
   "events": [
+    {
+      "minute": "45'",
+      "type": "second_half"
+    },
+    {
+      "minute": "45'",
+      "type": "sub",
+      "team": "TS Galaxy",
+      "player_in": "Ntandoyenkosi Nkosi",
+      "player_out": "Seluleko Mahlambi"
+    },
+    {
+      "minute": "45'",
+      "type": "sub",
+      "team": "TS Galaxy",
+      "player_in": "MacBeth Mahlangu",
+      "player_out": "Lennol Mathebula"
+    },
+    {
+      "minute": "45'",
+      "type": "sub",
+      "team": "TS Galaxy",
+      "player_in": "Sedwyn George",
+      "player_out": "Mlungisi Mbunjana"
+    },
     {
       "minute": "45+8'",
       "type": "half_time"
