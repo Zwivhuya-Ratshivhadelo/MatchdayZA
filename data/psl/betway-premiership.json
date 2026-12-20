@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-20T16:23:02+02:00",
+  "updated": "2026-12-20T16:25:20+02:00",
   "log": [
     {
       "pos": 1,
@@ -1428,11 +1428,11 @@
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "match_id": "2674088",
       "url": "https://www.psl.co.za/matchcentre/detail/2674088-ts-galaxy-vs-milford-fc",
-      "latest": "45+2' Sub, TS Galaxy: Melusi Mathebula on for Sipho Maseti",
+      "latest": "45+8' Half-time",
       "home_score": 0,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "45+7'"
+      "minute": "45+8'"
     },
     {
       "home": "Stellenbosch FC",
