@@ -2,30 +2,67 @@
   "home": "USM Alger",
   "away": "CS Sfaxien",
   "status": "LIVE",
-  "minute": "31'",
-  "home_score": 0,
-  "away_score": 0,
-  "events": [],
+  "minute": "72'",
+  "home_score": 2,
+  "away_score": 1,
+  "events": [
+    {
+      "minute": "63'",
+      "type": "goal",
+      "team": "USM Alger",
+      "player": "Mohamed El Amine Ramdaoui",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "minute": "62'",
+      "type": "goal",
+      "team": "USM Alger",
+      "player": "Imadeddine Azzi",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "minute": "60'",
+      "type": "goal",
+      "team": "CS Sfaxien",
+      "player": "Ghaith Sghaier",
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "minute": "42'",
+      "type": "yellow",
+      "team": "USM Alger",
+      "player": "Imadeddine Azzi"
+    }
+  ],
   "stats": [
     {
       "label": "Possession",
-      "home": "62%",
-      "away": "38%"
+      "home": "60%",
+      "away": "40%"
     },
     {
       "label": "Attacks",
-      "home": "51",
-      "away": "22"
+      "home": "100",
+      "away": "53"
     },
     {
       "label": "Corners",
-      "home": "2",
+      "home": "5",
       "away": "1"
     },
     {
       "label": "Free Kicks",
-      "home": "6",
-      "away": "5"
+      "home": "12",
+      "away": "9"
     },
     {
       "label": "Offsides",
@@ -34,17 +71,17 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "3",
-      "away": "9"
+      "home": "14",
+      "away": "16"
     },
     {
       "label": "Goal Kicks",
-      "home": "1",
-      "away": "1"
+      "home": "4",
+      "away": "7"
     },
     {
       "label": "Yellow Cards",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
@@ -54,13 +91,13 @@
     },
     {
       "label": "Total Shots",
-      "home": "4",
-      "away": "2"
+      "home": "14",
+      "away": "8"
     },
     {
       "label": "Shots On Target",
-      "home": "0",
-      "away": "0"
+      "home": "5",
+      "away": "1"
     },
     {
       "label": "Big Chances Created",
@@ -69,18 +106,18 @@
     },
     {
       "label": "Passes Completed",
-      "home": "145",
-      "away": "86"
+      "home": "286",
+      "away": "181"
     },
     {
       "label": "Shots Off Target",
-      "home": "1",
-      "away": "1"
+      "home": "5",
+      "away": "4"
     },
     {
       "label": "Shots Blocked",
-      "home": "3",
-      "away": "1"
+      "home": "4",
+      "away": "3"
     },
     {
       "label": "Hit Woodwork",
@@ -89,28 +126,28 @@
     },
     {
       "label": "Total Passes",
-      "home": "176",
-      "away": "105"
+      "home": "352",
+      "away": "238"
     },
     {
       "label": "Goalkeeper Saves",
       "home": "0",
-      "away": "0"
+      "away": "3"
     },
     {
       "label": "Tackles Won",
-      "home": "1/1 (100%)",
-      "away": "0/1 (0%)"
+      "home": "5/6 (83%)",
+      "away": "4/5 (80%)"
     },
     {
       "label": "Clearances",
-      "home": "6",
-      "away": "6"
+      "home": "7",
+      "away": "14"
     },
     {
       "label": "Was Fouled",
-      "home": "6",
-      "away": "5"
+      "home": "12",
+      "away": "9"
     },
     {
       "label": "Was Dribbled Past",
@@ -119,8 +156,8 @@
     },
     {
       "label": "Fouls",
-      "home": "4",
-      "away": "6"
+      "home": "9",
+      "away": "13"
     }
   ],
   "lineups": [
@@ -153,18 +190,8 @@
           "pos": "Defender"
         },
         {
-          "no": 9,
-          "name": "Farid Boulaya",
-          "pos": "Midfielder"
-        },
-        {
           "no": 8,
           "name": "Abdelraouf Benguit",
-          "pos": "Midfielder"
-        },
-        {
-          "no": 6,
-          "name": "Zakaria Draoui",
           "pos": "Midfielder"
         },
         {
@@ -173,13 +200,23 @@
           "pos": "Midfielder"
         },
         {
-          "no": 15,
-          "name": "Mohamed El Amine Ramdaoui",
-          "pos": "Attacker"
+          "no": 9,
+          "name": "Farid Boulaya",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Zakaria Draoui",
+          "pos": "Midfielder"
         },
         {
           "no": 7,
           "name": "Ahmed Khaldi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 15,
+          "name": "Mohamed El Amine Ramdaoui",
           "pos": "Attacker"
         }
       ],
