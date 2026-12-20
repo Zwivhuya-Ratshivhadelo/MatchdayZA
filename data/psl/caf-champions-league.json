@@ -1846,18 +1846,21 @@
       "home_score": 1,
       "away_score": 0,
       "venue": "Stade Municipal de Berkane"
-    }
-  ],
-  "fixtures": [
+    },
     {
       "home": "Colombe",
       "away": "Orlando Pirates",
       "date": "2026-12-20T18:00:00+02:00",
       "match_id": "c4886673",
-      "status": "NS",
+      "status": "LIVE",
       "sa": true,
-      "venue": "Stade Omnisport Ahmadou Ahidjo"
-    },
+      "venue": "Stade Omnisport Ahmadou Ahidjo",
+      "home_score": 0,
+      "away_score": 0,
+      "minute": "3'"
+    }
+  ],
+  "fixtures": [
     {
       "home": "Wiliete SC",
       "away": "FC Nouadhibou",
