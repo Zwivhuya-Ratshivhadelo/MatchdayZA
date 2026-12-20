@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Milford FC",
-  "updated": "2026-12-20T15:59:15+02:00",
+  "updated": "2026-12-20T16:01:27+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "28'",
+  "minute": "31'",
   "events": [
     {
       "minute": "27'",
@@ -28,7 +28,7 @@
     {
       "label": "Shots",
       "home": "0",
-      "away": "5"
+      "away": "6"
     },
     {
       "label": "Shots on target",
@@ -48,7 +48,7 @@
     {
       "label": "Fouls",
       "home": "6",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Yellow Cards",
