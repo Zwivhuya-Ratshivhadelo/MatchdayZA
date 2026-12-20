@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Milford FC",
-  "updated": "2026-12-20T16:16:36+02:00",
+  "updated": "2026-12-20T16:18:44+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "42'",
+  "minute": "45+2'",
   "events": [
+    {
+      "minute": "45+2'",
+      "type": "sub",
+      "team": "TS Galaxy",
+      "player_in": "Melusi Mathebula",
+      "player_out": "Sipho Maseti"
+    },
     {
       "minute": "27'",
       "type": "goal",
