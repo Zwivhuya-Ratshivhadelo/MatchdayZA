@@ -2,7 +2,7 @@
   "home": "Colombe",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "86'",
+  "minute": "88'",
   "home_score": 0,
   "away_score": 1,
   "events": [
@@ -32,13 +32,13 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "50%",
-      "away": "50%"
+      "home": "51%",
+      "away": "49%"
     },
     {
       "label": "Attacks",
-      "home": "96",
-      "away": "84"
+      "home": "99",
+      "away": "86"
     },
     {
       "label": "Corners",
@@ -57,7 +57,7 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "29",
+      "home": "30",
       "away": "21"
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "label": "Expected Goals",
-      "home": "0.53",
+      "home": "0.58",
       "away": "0.96"
     },
     {
@@ -97,8 +97,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "215",
-      "away": "243"
+      "home": "225",
+      "away": "244"
     },
     {
       "label": "Shots Off Target",
@@ -127,8 +127,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "297",
-      "away": "324"
+      "home": "311",
+      "away": "327"
     },
     {
       "label": "Shots Outside The Box",
@@ -152,18 +152,18 @@
     },
     {
       "label": "Passes Own Half",
-      "home": "108",
+      "home": "114",
       "away": "173"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "223",
-      "away": "156"
+      "home": "231",
+      "away": "159"
     },
     {
       "label": "Long Passes Completed",
-      "home": "26/62 (42%)",
-      "away": "25/63 (40%)"
+      "home": "27/66 (41%)",
+      "away": "26/66 (39%)"
     },
     {
       "label": "Key Passes",
@@ -172,12 +172,12 @@
     },
     {
       "label": "Passes Into Final Third",
-      "home": "61",
-      "away": "46"
+      "home": "63",
+      "away": "47"
     },
     {
       "label": "Backward Passes",
-      "home": "50",
+      "home": "52",
       "away": "44"
     },
     {
@@ -188,7 +188,7 @@
     {
       "label": "Expected Goals Conceded",
       "home": "0.96",
-      "away": "0.53"
+      "away": "0.58"
     },
     {
       "label": "Goalkeeper Saves",
@@ -203,22 +203,22 @@
     {
       "label": "Clearances",
       "home": "9",
-      "away": "47"
+      "away": "48"
     },
     {
       "label": "Duels Won",
-      "home": "50",
+      "home": "52",
       "away": "54"
     },
     {
       "label": "Aerial Duels Won",
-      "home": "12/26 (46%)",
-      "away": "14/26 (54%)"
+      "home": "14/28 (50%)",
+      "away": "14/28 (50%)"
     },
     {
       "label": "Ground Duels Won",
-      "home": "38/78 (49%)",
-      "away": "40/77 (52%)"
+      "home": "38/79 (48%)",
+      "away": "40/78 (51%)"
     },
     {
       "label": "Was Fouled",
@@ -242,13 +242,13 @@
     },
     {
       "label": "Possession Lost",
-      "home": "154",
-      "away": "123"
+      "home": "158",
+      "away": "125"
     },
     {
       "label": "Fouls",
-      "home": "15",
-      "away": "10"
+      "home": "16",
+      "away": "11"
     }
   ],
   "lineups": [
@@ -425,6 +425,16 @@
       ],
       "subs": [
         {
+          "no": 2,
+          "name": "Mpho Chabatsane",
+          "pos": "Defender"
+        },
+        {
+          "no": 29,
+          "name": "Mthetheleli Mthiyane",
+          "pos": "Midfielder"
+        },
+        {
           "no": 20,
           "name": "Simphiwe Selepe",
           "pos": "Midfielder"
@@ -445,19 +455,9 @@
           "pos": "Goalkeeper"
         },
         {
-          "no": 43,
-          "name": "Mpho Chabatsane",
-          "pos": "Defender"
-        },
-        {
           "no": 3,
           "name": "Nkosikhona Ndaba",
           "pos": "Defender"
-        },
-        {
-          "no": 29,
-          "name": "Mthetheleli Mthiyane",
-          "pos": "Midfielder"
         },
         {
           "no": 49,
