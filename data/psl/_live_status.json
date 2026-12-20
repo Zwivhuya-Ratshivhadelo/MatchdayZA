@@ -1,12 +1,13 @@
 {
-  "time": "2026-12-20T10:51:07+02:00",
+  "time": "2026-12-20T11:01:33+02:00",
   "links_found": 6,
   "games": [
     {
       "game": "AmaZulu FC v Kruger United",
       "kickoff": "2026-12-20T11:00:00+02:00",
       "match_page": "https://www.psl.co.za/matchcentre/detail/2674084",
-      "page": "NS None-None, line-ups 2"
+      "page": "NS None-None, line-ups 2",
+      "365scores": "NS None-None "
     }
   ]
 }
