@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-20T16:46:45+02:00",
+  "updated": "2026-12-20T16:48:54+02:00",
   "log": [
     {
       "pos": 1,
@@ -1432,7 +1432,7 @@
       "home_score": 0,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "53'"
+      "minute": "55'"
     },
     {
       "home": "Stellenbosch FC",
