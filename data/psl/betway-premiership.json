@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-20T12:59:07+02:00",
+  "updated": "2026-12-20T13:00:28+02:00",
   "log": [
     {
       "pos": 1,
@@ -18,22 +18,22 @@
     },
     {
       "pos": 2,
+      "team": "AmaZulu FC",
+      "club": "AmaZulu_FC",
+      "p": 13,
+      "w": 10,
+      "d": 2,
+      "l": 1,
+      "pts": 32
+    },
+    {
+      "pos": 3,
       "team": "Orlando Pirates",
       "club": "Orlando_Pirates",
       "p": 11,
       "w": 9,
       "d": 2,
       "l": 0,
-      "pts": 29
-    },
-    {
-      "pos": 3,
-      "team": "AmaZulu FC",
-      "club": "AmaZulu_FC",
-      "p": 12,
-      "w": 9,
-      "d": 2,
-      "l": 1,
       "pts": 29
     },
     {
@@ -120,10 +120,10 @@
       "pos": 12,
       "team": "Kruger United",
       "club": "Kruger_United",
-      "p": 12,
+      "p": 13,
       "w": 3,
       "d": 2,
-      "l": 7,
+      "l": 8,
       "pts": 11
     },
     {
@@ -1414,7 +1414,7 @@
       "home": "Orlando Pirates",
       "away": "Stellenbosch FC",
       "date": "2026-12-20",
-      "venue": "AmaZulu FC",
+      "venue": "Stellenbosch FC",
       "status": "NS"
     },
     {

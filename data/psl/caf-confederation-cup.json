@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-20T09:30:44+02:00",
+  "updated": "2026-12-20T13:00:40+02:00",
   "log": [],
   "groups": [
     {
@@ -1657,61 +1657,69 @@
       "venue": "Stade du 5 Juillet 1962"
     },
     {
-      "home": "Black Bulls Maputo",
-      "away": "AS Real Bamako",
-      "date": "2027-01-08T19:00:00+02:00",
-      "match_id": "c4886708",
-      "status": "NS"
-    },
-    {
-      "home": "CS Sfaxien",
-      "away": "USM Alger",
-      "date": "2027-01-08T19:00:00+02:00",
-      "match_id": "c4886709",
-      "status": "NS"
-    },
-    {
       "home": "Singida Black Stars SC",
       "away": "Red Arrows",
-      "date": "2027-01-08T19:00:00+02:00",
+      "date": "2027-01-08T15:00:00+02:00",
       "match_id": "c4886710",
-      "status": "NS"
-    },
-    {
-      "home": "Azam FC",
-      "away": "AS FAR Rabat",
-      "date": "2027-01-08T19:00:00+02:00",
-      "match_id": "c4886711",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Uhuru Stadium"
     },
     {
       "home": "Al Ahli Tripoli",
       "away": "Durban City",
-      "date": "2027-01-08T19:00:00+02:00",
+      "date": "2027-01-08T18:00:00+02:00",
       "match_id": "c4886712",
       "status": "NS",
-      "sa": true
+      "sa": true,
+      "venue": "11 June Stadium"
+    },
+    {
+      "home": "Azam FC",
+      "away": "AS FAR Rabat",
+      "date": "2027-01-09T15:00:00+02:00",
+      "match_id": "c4886711",
+      "status": "NS",
+      "venue": "Amaan Stadium"
     },
     {
       "home": "Raja Casablanca",
       "away": "Al Ahly SC",
-      "date": "2027-01-08T19:00:00+02:00",
+      "date": "2027-01-09T21:00:00+02:00",
       "match_id": "c4886713",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Stade Mohammed V"
     },
     {
-      "home": "ASKO Kara",
-      "away": "Primeiro de Agosto",
-      "date": "2027-01-08T19:00:00+02:00",
-      "match_id": "c4886714",
-      "status": "NS"
+      "home": "Black Bulls Maputo",
+      "away": "AS Real Bamako",
+      "date": "2027-01-10T15:00:00+02:00",
+      "match_id": "c4886708",
+      "status": "NS",
+      "venue": "Lalgy Arena 1"
     },
     {
       "home": "AS Maniema Union",
       "away": "CR Belouizdad",
-      "date": "2027-01-08T19:00:00+02:00",
+      "date": "2027-01-10T15:00:00+02:00",
       "match_id": "c4904315",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Stade des Martyrs de la Pentecôte"
+    },
+    {
+      "home": "ASKO Kara",
+      "away": "Primeiro de Agosto",
+      "date": "2027-01-10T18:00:00+02:00",
+      "match_id": "c4886714",
+      "status": "NS",
+      "venue": "Stade de Kégué"
+    },
+    {
+      "home": "CS Sfaxien",
+      "away": "USM Alger",
+      "date": "2027-01-10T21:00:00+02:00",
+      "match_id": "c4886709",
+      "status": "NS",
+      "venue": "Stade Taïeb Mhiri (Sfax)"
     }
   ]
 }
