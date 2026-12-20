@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-20T17:08:18+02:00",
+  "updated": "2026-12-20T17:10:28+02:00",
   "log": [
     {
       "pos": 1,
@@ -1419,7 +1419,7 @@
       "home_score": 2,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "80'"
+      "minute": "81'"
     },
     {
       "home": "TS Galaxy",
@@ -1428,11 +1428,11 @@
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "match_id": "2674088",
       "url": "https://www.psl.co.za/matchcentre/detail/2674088-ts-galaxy-vs-milford-fc",
-      "latest": "73' Sub, TS Galaxy: Siphesihle Tati on for Anslin Williams",
+      "latest": "77' Yellow card, Katekani Mhlongo (TS Galaxy)",
       "home_score": 0,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "75'"
+      "minute": "78'"
     },
     {
       "home": "Stellenbosch FC",

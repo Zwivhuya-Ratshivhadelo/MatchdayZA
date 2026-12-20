@@ -3,17 +3,23 @@
   "comp": "betway-premiership",
   "home": "Richards Bay",
   "away": "Siwelele",
-  "updated": "2026-12-20T17:08:16+02:00",
+  "updated": "2026-12-20T17:10:27+02:00",
   "home_score": 2,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "80'",
+  "minute": "81'",
   "events": [
     {
       "minute": "80'",
       "type": "yellow",
       "player": "Jody February",
       "team": "Siwelele"
+    },
+    {
+      "minute": "79'",
+      "type": "yellow",
+      "player": "Lundi Mahala",
+      "team": "Richards Bay"
     },
     {
       "minute": "75'",
@@ -100,12 +106,12 @@
     {
       "label": "Shots",
       "home": "9",
-      "away": "7"
+      "away": "8"
     },
     {
       "label": "Shots on target",
       "home": "4",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Corners",
@@ -124,7 +130,7 @@
     },
     {
       "label": "Yellow Cards",
-      "home": "0",
+      "home": "1",
       "away": "1"
     },
     {
