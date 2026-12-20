@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-20T16:38:11+02:00",
+  "updated": "2026-12-20T16:40:20+02:00",
   "log": [
     {
       "pos": 1,
@@ -1415,11 +1415,11 @@
       "venue": "Sugar Ray Xulu Stadium, Clermont",
       "match_id": "2674082",
       "url": "https://www.psl.co.za/matchcentre/detail/2674082-richards-bay-vs-siwelele",
-      "latest": "45' Second half under way",
+      "latest": "51' Penalty to Richards Bay",
       "home_score": 1,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "46'"
+      "minute": "51'"
     },
     {
       "home": "TS Galaxy",
@@ -1432,7 +1432,7 @@
       "home_score": 0,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "45'"
+      "minute": "48'"
     },
     {
       "home": "Stellenbosch FC",
