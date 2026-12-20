@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-20T17:25:39+02:00",
+  "updated": "2026-12-20T17:31:35+02:00",
   "log": [
     {
       "pos": 1,
@@ -1457,7 +1457,9 @@
       "away": "Chippa United",
       "date": "2026-12-20T18:00:00+02:00",
       "venue": "Chatsworth Stadium, Chatsworth",
-      "status": "NS"
+      "status": "NS",
+      "match_id": "2674089",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674089"
     },
     {
       "home": "Orlando Pirates",
