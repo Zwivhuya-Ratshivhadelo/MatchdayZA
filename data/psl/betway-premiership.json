@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-20T23:30:29+02:00",
+  "updated": "2026-12-21T00:30:27+02:00",
   "log": [
     {
       "pos": 1,
@@ -1458,13 +1458,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Orlando Pirates",
-      "away": "Stellenbosch FC",
-      "date": "2026-12-20",
-      "venue": "Stellenbosch FC",
-      "status": "NS"
-    },
     {
       "home": "Orlando Pirates",
       "away": "Stellenbosch FC",
