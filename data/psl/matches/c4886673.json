@@ -96,7 +96,7 @@
     },
     {
       "label": "Hit Woodwork",
-      "home": "0",
+      "home": "1",
       "away": "0"
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "label": "Key Passes",
-      "home": "7",
+      "home": "6",
       "away": "3"
     },
     {
@@ -162,7 +162,7 @@
     {
       "label": "Backward Passes",
       "home": "32",
-      "away": "30"
+      "away": "31"
     },
     {
       "label": "Interceptions",
