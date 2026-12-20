@@ -3,7 +3,7 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Milford FC",
-  "updated": "2026-12-20T17:01:49+02:00",
+  "updated": "2026-12-20T17:03:57+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
@@ -84,7 +84,7 @@
     {
       "label": "Shots",
       "home": "5",
-      "away": "12"
+      "away": "13"
     },
     {
       "label": "Shots on target",
