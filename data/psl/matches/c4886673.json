@@ -2,7 +2,7 @@
   "home": "Colombe",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "58'",
+  "minute": "60'",
   "home_score": 0,
   "away_score": 1,
   "events": [
@@ -26,13 +26,13 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "45%",
-      "away": "55%"
+      "home": "47%",
+      "away": "53%"
     },
     {
       "label": "Attacks",
-      "home": "72",
-      "away": "62"
+      "home": "75",
+      "away": "65"
     },
     {
       "label": "Corners",
@@ -41,7 +41,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "5",
+      "home": "6",
       "away": "9"
     },
     {
@@ -56,7 +56,7 @@
     },
     {
       "label": "Goal Kicks",
-      "home": "3",
+      "home": "4",
       "away": "10"
     },
     {
@@ -91,7 +91,7 @@
     },
     {
       "label": "Passes Completed",
-      "home": "145",
+      "home": "159",
       "away": "207"
     },
     {
@@ -121,7 +121,7 @@
     },
     {
       "label": "Total Passes",
-      "home": "203",
+      "home": "218",
       "away": "269"
     },
     {
@@ -141,22 +141,22 @@
     },
     {
       "label": "Crosses Completed",
-      "home": "2/21 (10%)",
+      "home": "3/22 (14%)",
       "away": "0/4 (0%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "70",
+      "home": "79",
       "away": "151"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "154",
+      "home": "161",
       "away": "122"
     },
     {
       "label": "Long Passes Completed",
-      "home": "18/40 (45%)",
+      "home": "20/42 (48%)",
       "away": "18/45 (40%)"
     },
     {
@@ -166,7 +166,7 @@
     },
     {
       "label": "Passes Into Final Third",
-      "home": "38",
+      "home": "39",
       "away": "41"
     },
     {
@@ -192,31 +192,31 @@
     {
       "label": "Tackles Won",
       "home": "9/12 (75%)",
-      "away": "16/19 (84%)"
+      "away": "16/20 (80%)"
     },
     {
       "label": "Clearances",
       "home": "7",
-      "away": "27"
+      "away": "29"
     },
     {
       "label": "Duels Won",
-      "home": "31",
-      "away": "39"
+      "home": "33",
+      "away": "40"
     },
     {
       "label": "Aerial Duels Won",
-      "home": "6/14 (43%)",
-      "away": "8/14 (57%)"
+      "home": "7/15 (47%)",
+      "away": "8/15 (53%)"
     },
     {
       "label": "Ground Duels Won",
-      "home": "25/56 (45%)",
-      "away": "31/56 (55%)"
+      "home": "26/58 (45%)",
+      "away": "32/58 (55%)"
     },
     {
       "label": "Was Fouled",
-      "home": "5",
+      "home": "6",
       "away": "9"
     },
     {
@@ -236,13 +236,13 @@
     },
     {
       "label": "Possession Lost",
-      "home": "112",
+      "home": "115",
       "away": "89"
     },
     {
       "label": "Fouls",
       "home": "11",
-      "away": "5"
+      "away": "6"
     }
   ],
   "lineups": [
@@ -307,6 +307,11 @@
       ],
       "subs": [
         {
+          "no": 21,
+          "name": "Jordan Kendry Domingo",
+          "pos": "Midfielder"
+        },
+        {
           "no": 16,
           "name": "Axel Bakoude",
           "pos": "Goalkeeper"
@@ -319,11 +324,6 @@
         {
           "no": 18,
           "name": "Randy Ntuwe",
-          "pos": "Midfielder"
-        },
-        {
-          "no": 21,
-          "name": "Jordan Kendry Domingo",
           "pos": "Midfielder"
         },
         {
