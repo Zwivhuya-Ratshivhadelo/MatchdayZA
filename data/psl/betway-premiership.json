@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-20T12:21:49+02:00",
+  "updated": "2026-12-20T12:23:55+02:00",
   "log": [
     {
       "pos": 1,
@@ -1402,11 +1402,11 @@
       "venue": "Moses Mabhida Stadium, Durban",
       "match_id": "2674084",
       "url": "https://www.psl.co.za/matchcentre/detail/2674084-amazulu-fc-vs-kruger-united",
-      "latest": "53' Sub, Kruger United: Khetukuthula Ndlovu on for Boitumelo Malatjie",
+      "latest": "61' Yellow card, Thapelo Matlhoko (AmaZulu)",
       "home_score": 1,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "58'"
+      "minute": "61'"
     }
   ],
   "fixtures": [
