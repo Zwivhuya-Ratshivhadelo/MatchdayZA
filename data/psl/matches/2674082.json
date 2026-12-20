@@ -3,7 +3,7 @@
   "comp": "betway-premiership",
   "home": "Richards Bay",
   "away": "Siwelele",
-  "updated": "2026-12-20T16:20:51+02:00",
+  "updated": "2026-12-20T16:23:01+02:00",
   "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
@@ -31,12 +31,12 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "6",
+      "home": "7",
       "away": "4"
     },
     {
       "label": "Shots on target",
-      "home": "2",
+      "home": "3",
       "away": "3"
     },
     {
