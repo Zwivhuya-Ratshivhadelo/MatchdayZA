@@ -2,7 +2,7 @@
   "home": "Colombe",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "72'",
+  "minute": "74'",
   "home_score": 0,
   "away_score": 1,
   "events": [
@@ -31,12 +31,12 @@
     },
     {
       "label": "Attacks",
-      "home": "85",
-      "away": "74"
+      "home": "86",
+      "away": "75"
     },
     {
       "label": "Corners",
-      "home": "4",
+      "home": "6",
       "away": "1"
     },
     {
@@ -71,7 +71,7 @@
     },
     {
       "label": "Expected Goals",
-      "home": "0.25",
+      "home": "0.27",
       "away": "0.96"
     },
     {
@@ -91,7 +91,7 @@
     },
     {
       "label": "Passes Completed",
-      "home": "189",
+      "home": "192",
       "away": "231"
     },
     {
@@ -121,12 +121,12 @@
     },
     {
       "label": "Total Passes",
-      "home": "263",
+      "home": "266",
       "away": "304"
     },
     {
       "label": "Shots Outside The Box",
-      "home": "9",
+      "home": "10",
       "away": "2"
     },
     {
@@ -136,12 +136,12 @@
     },
     {
       "label": "Expected Assists",
-      "home": "0.39",
+      "home": "0.42",
       "away": "0.3"
     },
     {
       "label": "Crosses Completed",
-      "home": "4/28 (14%)",
+      "home": "5/30 (17%)",
       "away": "0/4 (0%)"
     },
     {
@@ -151,12 +151,12 @@
     },
     {
       "label": "Passes Opposition Half",
-      "home": "193",
+      "home": "198",
       "away": "142"
     },
     {
       "label": "Long Passes Completed",
-      "home": "21/52 (40%)",
+      "home": "21/53 (40%)",
       "away": "20/53 (38%)"
     },
     {
@@ -166,7 +166,7 @@
     },
     {
       "label": "Passes Into Final Third",
-      "home": "49",
+      "home": "51",
       "away": "44"
     },
     {
@@ -177,12 +177,12 @@
     {
       "label": "Interceptions",
       "home": "7",
-      "away": "7"
+      "away": "6"
     },
     {
       "label": "Expected Goals Conceded",
       "home": "0.96",
-      "away": "0.25"
+      "away": "0.27"
     },
     {
       "label": "Goalkeeper Saves",
@@ -192,17 +192,17 @@
     {
       "label": "Tackles Won",
       "home": "13/17 (76%)",
-      "away": "16/20 (80%)"
+      "away": "17/21 (81%)"
     },
     {
       "label": "Clearances",
       "home": "9",
-      "away": "38"
+      "away": "39"
     },
     {
       "label": "Duels Won",
       "home": "42",
-      "away": "45"
+      "away": "46"
     },
     {
       "label": "Aerial Duels Won",
@@ -211,8 +211,8 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "34/68 (50%)",
-      "away": "34/68 (50%)"
+      "home": "34/69 (49%)",
+      "away": "35/69 (51%)"
     },
     {
       "label": "Was Fouled",
@@ -221,12 +221,12 @@
     },
     {
       "label": "Successful Dribbles",
-      "home": "9/18 (50%)",
+      "home": "9/19 (47%)",
       "away": "4/11 (36%)"
     },
     {
       "label": "Was Dribbled Past",
-      "home": "9",
+      "home": "10",
       "away": "7"
     },
     {
@@ -236,7 +236,7 @@
     },
     {
       "label": "Possession Lost",
-      "home": "138",
+      "home": "140",
       "away": "111"
     },
     {
@@ -419,8 +419,18 @@
       ],
       "subs": [
         {
+          "no": 20,
+          "name": "Simphiwe Selepe",
+          "pos": "Midfielder"
+        },
+        {
           "no": 12,
           "name": "Oswin Appollis",
+          "pos": "Attacker"
+        },
+        {
+          "no": 25,
+          "name": "Boitumelo Radiopane",
           "pos": "Attacker"
         },
         {
@@ -444,11 +454,6 @@
           "pos": "Midfielder"
         },
         {
-          "no": 20,
-          "name": "Simphiwe Selepe",
-          "pos": "Midfielder"
-        },
-        {
           "no": 49,
           "name": "Kabelo Kgostlile",
           "pos": "Attacker"
@@ -456,11 +461,6 @@
         {
           "no": 38,
           "name": "Mpho Padime",
-          "pos": "Attacker"
-        },
-        {
-          "no": 25,
-          "name": "Boitumelo Radiopane",
           "pos": "Attacker"
         },
         {
