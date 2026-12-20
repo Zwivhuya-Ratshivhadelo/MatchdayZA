@@ -3,12 +3,30 @@
   "comp": "betway-premiership",
   "home": "AmaZulu FC",
   "away": "Kruger United",
-  "updated": "2026-12-20T12:07:00+02:00",
+  "updated": "2026-12-20T12:09:07+02:00",
   "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "45+3'",
+  "minute": "46'",
   "events": [
+    {
+      "minute": "45'",
+      "type": "second_half"
+    },
+    {
+      "minute": "45'",
+      "type": "sub",
+      "team": "Kruger United",
+      "player_in": "Langelihle Ndlovu",
+      "player_out": "Mlungisi Zwane"
+    },
+    {
+      "minute": "45'",
+      "type": "sub",
+      "team": "Kruger United",
+      "player_in": "Lesedi Kapinga",
+      "player_out": "Shane Saralina"
+    },
     {
       "minute": "45+3'",
       "type": "half_time"
@@ -51,7 +69,7 @@
     },
     {
       "label": "Fouls",
-      "home": "4",
+      "home": "5",
       "away": "7"
     },
     {
