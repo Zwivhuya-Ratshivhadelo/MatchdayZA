@@ -32,7 +32,7 @@
     {
       "label": "Free Kicks",
       "home": "3",
-      "away": "7"
+      "away": "8"
     },
     {
       "label": "Offsides",
@@ -81,7 +81,7 @@
     },
     {
       "label": "Passes Completed",
-      "home": "117",
+      "home": "116",
       "away": "176"
     },
     {
@@ -111,7 +111,7 @@
     },
     {
       "label": "Total Passes",
-      "home": "160",
+      "home": "159",
       "away": "226"
     },
     {
@@ -136,7 +136,7 @@
     },
     {
       "label": "Passes Own Half",
-      "home": "59",
+      "home": "58",
       "away": "138"
     },
     {
@@ -166,7 +166,7 @@
     },
     {
       "label": "Interceptions",
-      "home": "5",
+      "home": "4",
       "away": "3"
     },
     {
@@ -181,18 +181,18 @@
     },
     {
       "label": "Tackles Won",
-      "home": "6/8 (75%)",
+      "home": "6/9 (67%)",
       "away": "11/14 (79%)"
     },
     {
       "label": "Clearances",
-      "home": "5",
+      "home": "6",
       "away": "19"
     },
     {
       "label": "Duels Won",
-      "home": "23",
-      "away": "30"
+      "home": "24",
+      "away": "31"
     },
     {
       "label": "Aerial Duels Won",
@@ -201,13 +201,13 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "18/41 (44%)",
-      "away": "24/42 (57%)"
+      "home": "19/43 (44%)",
+      "away": "25/44 (57%)"
     },
     {
       "label": "Was Fouled",
       "home": "3",
-      "away": "7"
+      "away": "8"
     },
     {
       "label": "Successful Dribbles",
@@ -227,7 +227,7 @@
     {
       "label": "Possession Lost",
       "home": "85",
-      "away": "71"
+      "away": "72"
     },
     {
       "label": "Fouls",
