@@ -3,12 +3,18 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Milford FC",
-  "updated": "2026-12-20T16:53:12+02:00",
+  "updated": "2026-12-20T16:55:22+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "60'",
+  "minute": "62'",
   "events": [
+    {
+      "minute": "62'",
+      "type": "yellow",
+      "player": "Olwethu Cele",
+      "team": "Milford"
+    },
     {
       "minute": "57'",
       "type": "sub",
@@ -97,13 +103,13 @@
     },
     {
       "label": "Fouls",
-      "home": "12",
-      "away": "9"
+      "home": "13",
+      "away": "10"
     },
     {
       "label": "Yellow Cards",
       "home": "0",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Red Cards",
