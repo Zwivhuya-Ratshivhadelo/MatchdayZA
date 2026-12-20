@@ -1,17 +1,12 @@
 {
-  "time": "2026-12-19T23:25:21+02:00",
+  "time": "2026-12-20T09:50:02+02:00",
   "links_found": 6,
   "games": [
     {
-      "game": "Orlando Pirates v Polokwane City",
-      "kickoff": "2026-12-19T20:15:00+02:00",
-      "match_page": "https://www.psl.co.za/matchcentre/detail/2674087",
-      "page": "LIVE 0-0, line-ups 0",
-      "365scores": "not found"
-    },
-    {
-      "game": "Durban City v Al Ahli Tripoli",
-      "kickoff": "2026-12-19T21:00:00+02:00"
+      "game": "AmaZulu FC v Kruger United",
+      "kickoff": "2026-12-20T11:00:00+02:00",
+      "match_page": "https://www.psl.co.za/matchcentre/detail/2674084",
+      "page": "nothing yet"
     }
   ]
 }
