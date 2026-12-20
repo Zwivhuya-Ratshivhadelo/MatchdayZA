@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-20T12:28:07+02:00",
+  "updated": "2026-12-20T12:30:12+02:00",
   "log": [
     {
       "pos": 1,
@@ -1402,11 +1402,11 @@
       "venue": "Moses Mabhida Stadium, Durban",
       "match_id": "2674084",
       "url": "https://www.psl.co.za/matchcentre/detail/2674084-amazulu-fc-vs-kruger-united",
-      "latest": "60' Yellow card, Ayabulela Konqobe (Kruger United)",
+      "latest": "66' Sub, AmaZulu: Langelihle Mhlongo on for Sphesihle Maduna",
       "home_score": 1,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "65'"
+      "minute": "67'"
     }
   ],
   "fixtures": [

@@ -3,17 +3,18 @@
   "comp": "betway-premiership",
   "home": "AmaZulu FC",
   "away": "Kruger United",
-  "updated": "2026-12-20T12:28:07+02:00",
+  "updated": "2026-12-20T12:30:12+02:00",
   "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "65'",
+  "minute": "67'",
   "events": [
     {
-      "minute": "60'",
-      "type": "yellow",
-      "player": "Ayabulela Konqobe",
-      "team": "Kruger United"
+      "minute": "66'",
+      "type": "sub",
+      "team": "AmaZulu",
+      "player_in": "Langelihle Mhlongo",
+      "player_out": "Sphesihle Maduna"
     },
     {
       "minute": "60'",
@@ -74,12 +75,12 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "8",
+      "home": "9",
       "away": "7"
     },
     {
       "label": "Shots on target",
-      "home": "2",
+      "home": "3",
       "away": "0"
     },
     {
@@ -95,12 +96,12 @@
     {
       "label": "Fouls",
       "home": "6",
-      "away": "10"
+      "away": "11"
     },
     {
       "label": "Yellow Cards",
       "home": "2",
-      "away": "1"
+      "away": "0"
     },
     {
       "label": "Red Cards",
