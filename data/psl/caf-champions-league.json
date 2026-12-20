@@ -1852,12 +1852,11 @@
       "away": "Orlando Pirates",
       "date": "2026-12-20T18:00:00+02:00",
       "match_id": "c4886673",
-      "status": "LIVE",
+      "status": "FT",
       "sa": true,
       "venue": "Stade Omnisport Ahmadou Ahidjo",
       "home_score": 0,
-      "away_score": 1,
-      "minute": "90+5'"
+      "away_score": 1
     }
   ],
   "fixtures": [
