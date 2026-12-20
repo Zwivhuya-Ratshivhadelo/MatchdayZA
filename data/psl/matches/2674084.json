@@ -3,12 +3,17 @@
   "comp": "betway-premiership",
   "home": "AmaZulu FC",
   "away": "Kruger United",
-  "updated": "2026-12-20T11:01:38+02:00",
-  "home_score": null,
-  "away_score": null,
-  "status": "NS",
-  "minute": null,
-  "events": [],
+  "updated": "2026-12-20T11:03:45+02:00",
+  "home_score": 0,
+  "away_score": 0,
+  "status": "LIVE",
+  "minute": "1'",
+  "events": [
+    {
+      "minute": "0'",
+      "type": "kickoff"
+    }
+  ],
   "stats": [],
   "lineups": [
     {
