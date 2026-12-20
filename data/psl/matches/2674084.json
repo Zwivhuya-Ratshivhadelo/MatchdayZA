@@ -3,11 +3,11 @@
   "comp": "betway-premiership",
   "home": "AmaZulu FC",
   "away": "Kruger United",
-  "updated": "2026-12-20T12:53:36+02:00",
+  "updated": "2026-12-20T12:55:41+02:00",
   "home_score": 1,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "90+1'",
+  "minute": "90+3'",
   "events": [
     {
       "minute": "83'",
@@ -138,7 +138,7 @@
     {
       "label": "Fouls",
       "home": "7",
-      "away": "15"
+      "away": "16"
     },
     {
       "label": "Yellow Cards",
