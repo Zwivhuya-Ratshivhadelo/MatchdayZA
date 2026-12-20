@@ -2,10 +2,20 @@
   "home": "Colombe",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "48'",
+  "minute": "50'",
   "home_score": 0,
-  "away_score": 0,
+  "away_score": 1,
   "events": [
+    {
+      "minute": "50'",
+      "type": "goal",
+      "team": "Orlando Pirates",
+      "player": "",
+      "score": [
+        0,
+        1
+      ]
+    },
     {
       "minute": "17'",
       "type": "yellow",
@@ -21,8 +31,8 @@
     },
     {
       "label": "Attacks",
-      "home": "60",
-      "away": "53"
+      "home": "62",
+      "away": "55"
     },
     {
       "label": "Corners",
@@ -41,13 +51,13 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "19",
-      "away": "13"
+      "home": "21",
+      "away": "14"
     },
     {
       "label": "Goal Kicks",
-      "home": "0",
-      "away": "7"
+      "home": "1",
+      "away": "8"
     },
     {
       "label": "Yellow Cards",
@@ -62,7 +72,7 @@
     {
       "label": "Expected Goals",
       "home": "0.22",
-      "away": "0.45"
+      "away": "0.67"
     },
     {
       "label": "Total Shots",
@@ -81,8 +91,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "116",
-      "away": "183"
+      "home": "123",
+      "away": "190"
     },
     {
       "label": "Shots Off Target",
@@ -111,8 +121,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "164",
-      "away": "234"
+      "home": "172",
+      "away": "244"
     },
     {
       "label": "Shots Outside The Box",
@@ -126,28 +136,28 @@
     },
     {
       "label": "Expected Assists",
-      "home": "0.13",
+      "home": "0.14",
       "away": "0.23"
     },
     {
       "label": "Crosses Completed",
-      "home": "2/18 (11%)",
+      "home": "2/19 (11%)",
       "away": "0/4 (0%)"
     },
     {
       "label": "Passes Own Half",
       "home": "61",
-      "away": "142"
+      "away": "147"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "121",
-      "away": "96"
+      "home": "130",
+      "away": "101"
     },
     {
       "label": "Long Passes Completed",
-      "home": "13/31 (42%)",
-      "away": "13/34 (38%)"
+      "home": "14/33 (42%)",
+      "away": "15/37 (41%)"
     },
     {
       "label": "Key Passes",
@@ -156,13 +166,13 @@
     },
     {
       "label": "Passes Into Final Third",
-      "home": "30",
-      "away": "34"
+      "home": "31",
+      "away": "35"
     },
     {
       "label": "Backward Passes",
-      "home": "33",
-      "away": "32"
+      "home": "35",
+      "away": "34"
     },
     {
       "label": "Interceptions",
@@ -171,7 +181,7 @@
     },
     {
       "label": "Expected Goals Conceded",
-      "home": "0.45",
+      "home": "0.67",
       "away": "0.22"
     },
     {
@@ -182,17 +192,17 @@
     {
       "label": "Tackles Won",
       "home": "6/9 (67%)",
-      "away": "11/14 (79%)"
+      "away": "13/16 (81%)"
     },
     {
       "label": "Clearances",
-      "home": "5",
-      "away": "19"
+      "home": "6",
+      "away": "23"
     },
     {
       "label": "Duels Won",
       "home": "25",
-      "away": "31"
+      "away": "33"
     },
     {
       "label": "Aerial Duels Won",
@@ -201,8 +211,8 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "20/45 (44%)",
-      "away": "25/45 (56%)"
+      "home": "20/47 (43%)",
+      "away": "27/47 (57%)"
     },
     {
       "label": "Was Fouled",
@@ -211,12 +221,12 @@
     },
     {
       "label": "Successful Dribbles",
-      "home": "7/12 (58%)",
+      "home": "7/13 (54%)",
       "away": "3/5 (60%)"
     },
     {
       "label": "Was Dribbled Past",
-      "home": "5",
+      "home": "6",
       "away": "2"
     },
     {
@@ -226,8 +236,8 @@
     },
     {
       "label": "Possession Lost",
-      "home": "90",
-      "away": "75"
+      "home": "95",
+      "away": "78"
     },
     {
       "label": "Fouls",
