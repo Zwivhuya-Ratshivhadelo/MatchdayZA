@@ -81,8 +81,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "116",
-      "away": "176"
+      "home": "114",
+      "away": "175"
     },
     {
       "label": "Shots Off Target",
@@ -112,7 +112,7 @@
     {
       "label": "Total Passes",
       "home": "159",
-      "away": "226"
+      "away": "227"
     },
     {
       "label": "Shots Outside The Box",
@@ -137,7 +137,7 @@
     {
       "label": "Passes Own Half",
       "home": "58",
-      "away": "138"
+      "away": "139"
     },
     {
       "label": "Passes Opposition Half",
@@ -167,7 +167,7 @@
     {
       "label": "Interceptions",
       "home": "4",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Expected Goals Conceded",
@@ -201,7 +201,7 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "19/43 (44%)",
+      "home": "19/44 (43%)",
       "away": "25/44 (57%)"
     },
     {
@@ -226,12 +226,12 @@
     },
     {
       "label": "Possession Lost",
-      "home": "85",
-      "away": "72"
+      "home": "87",
+      "away": "75"
     },
     {
       "label": "Fouls",
-      "home": "8",
+      "home": "9",
       "away": "3"
     }
   ],
