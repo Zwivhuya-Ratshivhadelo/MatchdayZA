@@ -2,7 +2,7 @@
   "home": "Colombe",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "53'",
+  "minute": "55'",
   "home_score": 0,
   "away_score": 1,
   "events": [
@@ -26,13 +26,13 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "45%",
-      "away": "55%"
+      "home": "46%",
+      "away": "54%"
     },
     {
       "label": "Attacks",
-      "home": "66",
-      "away": "56"
+      "home": "69",
+      "away": "60"
     },
     {
       "label": "Corners",
@@ -51,13 +51,13 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "22",
+      "home": "23",
       "away": "14"
     },
     {
       "label": "Goal Kicks",
       "home": "1",
-      "away": "8"
+      "away": "9"
     },
     {
       "label": "Yellow Cards",
@@ -77,7 +77,7 @@
     {
       "label": "Total Shots",
       "home": "8",
-      "away": "7"
+      "away": "8"
     },
     {
       "label": "Shots On Target",
@@ -91,13 +91,13 @@
     },
     {
       "label": "Passes Completed",
-      "home": "129",
-      "away": "191"
+      "home": "141",
+      "away": "199"
     },
     {
       "label": "Shots Off Target",
       "home": "4",
-      "away": "1"
+      "away": "2"
     },
     {
       "label": "Shots Blocked",
@@ -117,12 +117,12 @@
     {
       "label": "Shots Inside The Box",
       "home": "1",
-      "away": "5"
+      "away": "6"
     },
     {
       "label": "Total Passes",
-      "home": "181",
-      "away": "246"
+      "home": "197",
+      "away": "257"
     },
     {
       "label": "Shots Outside The Box",
@@ -136,48 +136,48 @@
     },
     {
       "label": "Expected Assists",
-      "home": "0.14",
-      "away": "0.23"
+      "home": "0.15",
+      "away": "0.29"
     },
     {
       "label": "Crosses Completed",
-      "home": "2/20 (10%)",
+      "home": "2/21 (10%)",
       "away": "0/4 (0%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "62",
-      "away": "147"
+      "home": "69",
+      "away": "150"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "139",
-      "away": "103"
+      "home": "149",
+      "away": "111"
     },
     {
       "label": "Long Passes Completed",
-      "home": "15/35 (43%)",
-      "away": "16/39 (41%)"
+      "home": "16/37 (43%)",
+      "away": "17/41 (41%)"
     },
     {
       "label": "Key Passes",
       "home": "6",
-      "away": "5"
+      "away": "6"
     },
     {
       "label": "Passes Into Final Third",
-      "home": "34",
-      "away": "36"
+      "home": "36",
+      "away": "38"
     },
     {
       "label": "Backward Passes",
-      "home": "37",
+      "home": "39",
       "away": "35"
     },
     {
       "label": "Interceptions",
-      "home": "4",
-      "away": "4"
+      "home": "5",
+      "away": "5"
     },
     {
       "label": "Expected Goals Conceded",
@@ -191,28 +191,28 @@
     },
     {
       "label": "Tackles Won",
-      "home": "7/10 (70%)",
-      "away": "13/16 (81%)"
+      "home": "8/11 (73%)",
+      "away": "15/18 (83%)"
     },
     {
       "label": "Clearances",
       "home": "6",
-      "away": "26"
+      "away": "27"
     },
     {
       "label": "Duels Won",
-      "home": "27",
-      "away": "35"
+      "home": "29",
+      "away": "38"
     },
     {
       "label": "Aerial Duels Won",
-      "home": "6/13 (46%)",
-      "away": "7/13 (54%)"
+      "home": "6/14 (43%)",
+      "away": "8/14 (57%)"
     },
     {
       "label": "Ground Duels Won",
-      "home": "21/50 (42%)",
-      "away": "28/49 (57%)"
+      "home": "23/55 (42%)",
+      "away": "30/54 (56%)"
     },
     {
       "label": "Was Fouled",
@@ -221,13 +221,13 @@
     },
     {
       "label": "Successful Dribbles",
-      "home": "7/13 (54%)",
-      "away": "3/5 (60%)"
+      "home": "8/16 (50%)",
+      "away": "3/6 (50%)"
     },
     {
       "label": "Was Dribbled Past",
-      "home": "6",
-      "away": "2"
+      "home": "8",
+      "away": "3"
     },
     {
       "label": "Final Third Possession Won",
@@ -236,13 +236,13 @@
     },
     {
       "label": "Possession Lost",
-      "home": "100",
-      "away": "80"
+      "home": "107",
+      "away": "84"
     },
     {
       "label": "Fouls",
-      "home": "10",
-      "away": "4"
+      "home": "11",
+      "away": "5"
     }
   ],
   "lineups": [
