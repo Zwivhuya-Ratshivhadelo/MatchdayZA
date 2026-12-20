@@ -3,12 +3,24 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Milford FC",
-  "updated": "2026-12-20T17:16:55+02:00",
+  "updated": "2026-12-20T17:19:06+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "84'",
+  "minute": "86'",
   "events": [
+    {
+      "minute": "86'",
+      "type": "yellow",
+      "player": "Tshepo Kakora",
+      "team": "TS Galaxy"
+    },
+    {
+      "minute": "86'",
+      "type": "yellow",
+      "player": "Yanelisa Nomandela",
+      "team": "Milford"
+    },
     {
       "minute": "83'",
       "type": "sub",
@@ -130,13 +142,13 @@
     },
     {
       "label": "Fouls",
-      "home": "19",
+      "home": "20",
       "away": "15"
     },
     {
       "label": "Yellow Cards",
-      "home": "1",
-      "away": "1"
+      "home": "2",
+      "away": "2"
     },
     {
       "label": "Red Cards",

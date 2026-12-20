@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-20T17:16:55+02:00",
+  "updated": "2026-12-20T17:19:06+02:00",
   "log": [
     {
       "pos": 1,
@@ -1415,11 +1415,11 @@
       "venue": "Sugar Ray Xulu Stadium, Clermont",
       "match_id": "2674082",
       "url": "https://www.psl.co.za/matchcentre/detail/2674082-richards-bay-vs-siwelele",
-      "latest": "86' Sub, Siwelele: Relebogile Mokhuoane on for Tebogo Potsane",
+      "latest": "89' Sub, Richards Bay: Luyanda Khumalo on for Lindokuhle Zikhali",
       "home_score": 2,
       "away_score": 0,
       "status": "LIVE",
-      "minute": "88'"
+      "minute": "90+1'"
     },
     {
       "home": "TS Galaxy",
@@ -1428,11 +1428,11 @@
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "match_id": "2674088",
       "url": "https://www.psl.co.za/matchcentre/detail/2674088-ts-galaxy-vs-milford-fc",
-      "latest": "83' Sub, Milford: Konke Khwanya on for Siphosethu Ndlabi",
+      "latest": "86' Yellow card, Tshepo Kakora (TS Galaxy)",
       "home_score": 0,
       "away_score": 1,
       "status": "LIVE",
-      "minute": "84'"
+      "minute": "86'"
     },
     {
       "home": "Stellenbosch FC",
