@@ -1,0 +1,353 @@
+{
+  "home": "USM Alger",
+  "away": "CS Sfaxien",
+  "status": "LIVE",
+  "minute": "31'",
+  "home_score": 0,
+  "away_score": 0,
+  "events": [],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "62%",
+      "away": "38%"
+    },
+    {
+      "label": "Attacks",
+      "home": "51",
+      "away": "22"
+    },
+    {
+      "label": "Corners",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "6",
+      "away": "5"
+    },
+    {
+      "label": "Offsides",
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "3",
+      "away": "9"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "4",
+      "away": "2"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "145",
+      "away": "86"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "3",
+      "away": "1"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "176",
+      "away": "105"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "1/1 (100%)",
+      "away": "0/1 (0%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "6",
+      "away": "6"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "6",
+      "away": "5"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "4",
+      "away": "6"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "USM Alger",
+      "starting": [
+        {
+          "no": 30,
+          "name": "Oussama Benbot",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 20,
+          "name": "Rayane Abdelmadjid Mahrouz",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Imadeddine Azzi",
+          "pos": "Defender"
+        },
+        {
+          "no": 28,
+          "name": "Achref Abada",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Saâdi Radouani",
+          "pos": "Defender"
+        },
+        {
+          "no": 9,
+          "name": "Farid Boulaya",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Abdelraouf Benguit",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Zakaria Draoui",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Dhirar Bensaadallah",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 15,
+          "name": "Mohamed El Amine Ramdaoui",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Ahmed Khaldi",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 16,
+          "name": "Mohamed Hadid",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 4,
+          "name": "Che Malone Junior",
+          "pos": "Defender"
+        },
+        {
+          "no": 12,
+          "name": "Haithem Loucif",
+          "pos": "Defender"
+        },
+        {
+          "no": 14,
+          "name": "S. Bouziani",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Glody Likonza",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Aimé Tendeng",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 24,
+          "name": "Mohamed Bouderbala",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Dramane Kamagaté",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Ala Eddine Limane",
+          "pos": ""
+        },
+        {
+          "no": "",
+          "name": "Lamine N'Diaye",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "CS Sfaxien",
+      "starting": [
+        {
+          "no": 30,
+          "name": "Aymen Dahmen",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 10,
+          "name": "Ali Maaloul",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Youssef Habchia",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Kévin Mondeko",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Hamza Mathlouthi",
+          "pos": "Defender"
+        },
+        {
+          "no": 32,
+          "name": "Hasamadou Ouédraogo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Jacques Mbé",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 18,
+          "name": "Emmanuel Ogbole",
+          "pos": "Attacker"
+        },
+        {
+          "no": 7,
+          "name": "Ghaith Sghaier",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Bouara Diarra",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Josna Epifani Loulendo",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 22,
+          "name": "Abdessalem Hallaoui",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Abdessalem Akid",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Mohamed Amine Ben Ali",
+          "pos": "Defender"
+        },
+        {
+          "no": 17,
+          "name": "Mohamed Salah Mhadhebi",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Hakim Mutebi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 33,
+          "name": "Mohamed Trabelsi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Travis Mutyaba",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Iyed Belwafi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 20,
+          "name": "Louay Trayi",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Mohamed Kouki",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade du 5 Juillet 1962"
+}
