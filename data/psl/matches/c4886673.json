@@ -16,8 +16,8 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "45%",
-      "away": "55%"
+      "home": "44%",
+      "away": "56%"
     },
     {
       "label": "Attacks",
@@ -32,7 +32,7 @@
     {
       "label": "Free Kicks",
       "home": "3",
-      "away": "6"
+      "away": "7"
     },
     {
       "label": "Offsides",
@@ -42,7 +42,7 @@
     {
       "label": "Throw-Ins",
       "home": "19",
-      "away": "12"
+      "away": "13"
     },
     {
       "label": "Goal Kicks",
@@ -61,7 +61,7 @@
     },
     {
       "label": "Expected Goals",
-      "home": "0.19",
+      "home": "0.23",
       "away": "0.45"
     },
     {
@@ -82,7 +82,7 @@
     {
       "label": "Passes Completed",
       "home": "117",
-      "away": "168"
+      "away": "176"
     },
     {
       "label": "Shots Off Target",
@@ -111,12 +111,12 @@
     },
     {
       "label": "Total Passes",
-      "home": "159",
-      "away": "217"
+      "home": "160",
+      "away": "226"
     },
     {
       "label": "Shots Outside The Box",
-      "home": "6",
+      "home": "7",
       "away": "2"
     },
     {
@@ -127,7 +127,7 @@
     {
       "label": "Expected Assists",
       "home": "0.14",
-      "away": "0.16"
+      "away": "0.17"
     },
     {
       "label": "Crosses Completed",
@@ -137,17 +137,17 @@
     {
       "label": "Passes Own Half",
       "home": "59",
-      "away": "135"
+      "away": "138"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "118",
-      "away": "86"
+      "home": "119",
+      "away": "92"
     },
     {
       "label": "Long Passes Completed",
-      "home": "13/30 (43%)",
-      "away": "12/32 (38%)"
+      "home": "13/31 (42%)",
+      "away": "13/33 (39%)"
     },
     {
       "label": "Key Passes",
@@ -157,22 +157,22 @@
     {
       "label": "Passes Into Final Third",
       "home": "30",
-      "away": "30"
+      "away": "31"
     },
     {
       "label": "Backward Passes",
       "home": "32",
-      "away": "29"
+      "away": "30"
     },
     {
       "label": "Interceptions",
-      "home": "4",
+      "home": "5",
       "away": "3"
     },
     {
       "label": "Expected Goals Conceded",
       "home": "0.45",
-      "away": "0.19"
+      "away": "0.23"
     },
     {
       "label": "Goalkeeper Saves",
@@ -187,12 +187,12 @@
     {
       "label": "Clearances",
       "home": "5",
-      "away": "20"
+      "away": "19"
     },
     {
       "label": "Duels Won",
       "home": "23",
-      "away": "29"
+      "away": "30"
     },
     {
       "label": "Aerial Duels Won",
@@ -201,13 +201,13 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "18/40 (45%)",
-      "away": "23/41 (56%)"
+      "home": "18/41 (44%)",
+      "away": "24/42 (57%)"
     },
     {
       "label": "Was Fouled",
       "home": "3",
-      "away": "6"
+      "away": "7"
     },
     {
       "label": "Successful Dribbles",
@@ -226,12 +226,12 @@
     },
     {
       "label": "Possession Lost",
-      "home": "84",
-      "away": "69"
+      "home": "85",
+      "away": "71"
     },
     {
       "label": "Fouls",
-      "home": "7",
+      "home": "8",
       "away": "3"
     }
   ],
