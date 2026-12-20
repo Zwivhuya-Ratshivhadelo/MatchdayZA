@@ -3,7 +3,7 @@
   "comp": "betway-premiership",
   "home": "AmaZulu FC",
   "away": "Kruger United",
-  "updated": "2026-12-20T10:30:56+02:00",
+  "updated": "2026-12-20T10:41:02+02:00",
   "home_score": null,
   "away_score": null,
   "status": "NS",
@@ -25,13 +25,8 @@
           "pos": "Defender"
         },
         {
-          "no": "3",
-          "name": "O Mdaka",
-          "pos": "Defender"
-        },
-        {
-          "no": "4",
-          "name": "Riaan Hanamub",
+          "no": "14",
+          "name": "N Radebe",
           "pos": "Defender"
         },
         {
@@ -40,14 +35,9 @@
           "pos": "Defender"
         },
         {
-          "no": "14",
-          "name": "N Radebe",
-          "pos": "Midfielder"
-        },
-        {
-          "no": "6",
-          "name": "S Hlangabeza",
-          "pos": "Midfielder"
+          "no": "4",
+          "name": "Riaan Hanamub",
+          "pos": "Defender"
         },
         {
           "no": "15",
@@ -60,50 +50,35 @@
           "pos": "Midfielder"
         },
         {
-          "no": "2",
-          "name": "A Maqokola",
-          "pos": "Striker"
+          "no": "6",
+          "name": "S Hlangabeza",
+          "pos": "Midfielder"
+        },
+        {
+          "no": "3",
+          "name": "O Mdaka",
+          "pos": "Midfielder"
         },
         {
           "no": "21",
           "name": "T Matlhoko",
           "pos": "Striker"
+        },
+        {
+          "no": "2",
+          "name": "A Maqokola",
+          "pos": "Striker"
         }
       ],
       "subs": [
-        {
-          "no": "8",
-          "name": "K Lekoloane",
-          "pos": "Substitute"
-        },
-        {
-          "no": "5",
-          "name": "K Allan",
-          "pos": "Substitute"
-        },
-        {
-          "no": "50",
-          "name": "L Mhlongo",
-          "pos": "Substitute"
-        },
         {
           "no": "45",
           "name": "M Shummah Shumah",
           "pos": "Substitute"
         },
         {
-          "no": "33",
-          "name": "Keenan Phillips",
-          "pos": "Substitute"
-        },
-        {
-          "no": "19",
-          "name": "S Zikhali",
-          "pos": "Substitute"
-        },
-        {
-          "no": "24",
-          "name": "W Kouassi",
+          "no": "34",
+          "name": "A Zouzou",
           "pos": "Substitute"
         },
         {
@@ -112,8 +87,33 @@
           "pos": "Substitute"
         },
         {
-          "no": "34",
-          "name": "A Zouzou",
+          "no": "24",
+          "name": "W Kouassi",
+          "pos": "Substitute"
+        },
+        {
+          "no": "19",
+          "name": "S Zikhali",
+          "pos": "Substitute"
+        },
+        {
+          "no": "50",
+          "name": "L Mhlongo",
+          "pos": "Substitute"
+        },
+        {
+          "no": "5",
+          "name": "K Allan",
+          "pos": "Substitute"
+        },
+        {
+          "no": "8",
+          "name": "K Lekoloane",
+          "pos": "Substitute"
+        },
+        {
+          "no": "33",
+          "name": "Keenan Phillips",
           "pos": "Substitute"
         }
       ]
