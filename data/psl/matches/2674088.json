@@ -3,12 +3,19 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Milford FC",
-  "updated": "2026-12-20T17:06:09+02:00",
+  "updated": "2026-12-20T17:08:18+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "72'",
+  "minute": "75'",
   "events": [
+    {
+      "minute": "73'",
+      "type": "sub",
+      "team": "TS Galaxy",
+      "player_in": "Siphesihle Tati",
+      "player_out": "Anslin Williams"
+    },
     {
       "minute": "62'",
       "type": "yellow",
@@ -83,13 +90,13 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "5",
-      "away": "13"
+      "home": "6",
+      "away": "14"
     },
     {
       "label": "Shots on target",
       "home": "1",
-      "away": "4"
+      "away": "5"
     },
     {
       "label": "Corners",
@@ -104,7 +111,7 @@
     {
       "label": "Fouls",
       "home": "17",
-      "away": "12"
+      "away": "13"
     },
     {
       "label": "Yellow Cards",
