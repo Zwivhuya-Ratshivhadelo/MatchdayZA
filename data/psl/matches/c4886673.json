@@ -2,10 +2,16 @@
   "home": "Colombe",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "79'",
+  "minute": "81'",
   "home_score": 0,
   "away_score": 1,
   "events": [
+    {
+      "minute": "79'",
+      "type": "yellow",
+      "team": "Colombe",
+      "player": "Akoh Anjeh"
+    },
     {
       "minute": "50'",
       "type": "goal",
@@ -31,18 +37,18 @@
     },
     {
       "label": "Attacks",
-      "home": "89",
-      "away": "79"
+      "home": "92",
+      "away": "80"
     },
     {
       "label": "Corners",
-      "home": "6",
+      "home": "7",
       "away": "1"
     },
     {
       "label": "Free Kicks",
       "home": "9",
-      "away": "11"
+      "away": "12"
     },
     {
       "label": "Offsides",
@@ -57,11 +63,11 @@
     {
       "label": "Goal Kicks",
       "home": "5",
-      "away": "11"
+      "away": "12"
     },
     {
       "label": "Yellow Cards",
-      "home": "1",
+      "home": "2",
       "away": "0"
     },
     {
@@ -71,12 +77,12 @@
     },
     {
       "label": "Expected Goals",
-      "home": "0.56",
+      "home": "0.46",
       "away": "0.96"
     },
     {
       "label": "Total Shots",
-      "home": "15",
+      "home": "14",
       "away": "8"
     },
     {
@@ -91,12 +97,12 @@
     },
     {
       "label": "Passes Completed",
-      "home": "204",
-      "away": "239"
+      "home": "211",
+      "away": "240"
     },
     {
       "label": "Shots Off Target",
-      "home": "6",
+      "home": "5",
       "away": "2"
     },
     {
@@ -116,17 +122,17 @@
     },
     {
       "label": "Shots Inside The Box",
-      "home": "5",
+      "home": "3",
       "away": "6"
     },
     {
       "label": "Total Passes",
-      "home": "279",
-      "away": "314"
+      "home": "288",
+      "away": "317"
     },
     {
       "label": "Shots Outside The Box",
-      "home": "10",
+      "home": "11",
       "away": "2"
     },
     {
@@ -136,28 +142,28 @@
     },
     {
       "label": "Expected Assists",
-      "home": "0.92",
+      "home": "0.9",
       "away": "0.3"
     },
     {
       "label": "Crosses Completed",
-      "home": "6/32 (19%)",
+      "home": "7/33 (21%)",
       "away": "0/4 (0%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "104",
-      "away": "171"
+      "home": "108",
+      "away": "172"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "207",
-      "away": "147"
+      "home": "213",
+      "away": "149"
     },
     {
       "label": "Long Passes Completed",
-      "home": "23/55 (42%)",
-      "away": "22/57 (39%)"
+      "home": "25/57 (44%)",
+      "away": "23/59 (39%)"
     },
     {
       "label": "Key Passes",
@@ -166,23 +172,23 @@
     },
     {
       "label": "Passes Into Final Third",
-      "home": "57",
+      "home": "59",
       "away": "44"
     },
     {
       "label": "Backward Passes",
-      "home": "48",
+      "home": "49",
       "away": "44"
     },
     {
       "label": "Interceptions",
       "home": "7",
-      "away": "6"
+      "away": "7"
     },
     {
       "label": "Expected Goals Conceded",
       "home": "0.96",
-      "away": "0.56"
+      "away": "0.46"
     },
     {
       "label": "Goalkeeper Saves",
@@ -192,32 +198,32 @@
     {
       "label": "Tackles Won",
       "home": "13/17 (76%)",
-      "away": "17/21 (81%)"
+      "away": "18/23 (78%)"
     },
     {
       "label": "Clearances",
       "home": "9",
-      "away": "44"
+      "away": "46"
     },
     {
       "label": "Duels Won",
       "home": "44",
-      "away": "48"
+      "away": "52"
     },
     {
       "label": "Aerial Duels Won",
-      "home": "9/21 (43%)",
-      "away": "12/21 (57%)"
+      "home": "9/22 (41%)",
+      "away": "13/22 (59%)"
     },
     {
       "label": "Ground Duels Won",
-      "home": "35/71 (49%)",
-      "away": "36/71 (51%)"
+      "home": "35/74 (47%)",
+      "away": "39/74 (53%)"
     },
     {
       "label": "Was Fouled",
       "home": "9",
-      "away": "11"
+      "away": "12"
     },
     {
       "label": "Successful Dribbles",
@@ -231,17 +237,17 @@
     },
     {
       "label": "Final Third Possession Won",
-      "home": "2",
+      "home": "3",
       "away": "2"
     },
     {
       "label": "Possession Lost",
-      "home": "144",
-      "away": "114"
+      "home": "148",
+      "away": "116"
     },
     {
       "label": "Fouls",
-      "home": "13",
+      "home": "14",
       "away": "9"
     }
   ],
@@ -322,6 +328,11 @@
           "pos": "Attacker"
         },
         {
+          "no": 7,
+          "name": "Marius Kada",
+          "pos": "Attacker"
+        },
+        {
           "no": 9,
           "name": "Adam Musah",
           "pos": "Attacker"
@@ -345,11 +356,6 @@
           "no": 25,
           "name": "Ngoumbe Abou Houbed",
           "pos": "Midfielder"
-        },
-        {
-          "no": 7,
-          "name": "Marius Kada",
-          "pos": "Attacker"
         },
         {
           "no": -1,
