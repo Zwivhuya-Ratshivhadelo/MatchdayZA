@@ -2,7 +2,7 @@
   "home": "Colombe",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "69'",
+  "minute": "72'",
   "home_score": 0,
   "away_score": 1,
   "events": [
@@ -26,12 +26,12 @@
   "stats": [
     {
       "label": "Possession",
-      "home": "48%",
-      "away": "52%"
+      "home": "49%",
+      "away": "51%"
     },
     {
       "label": "Attacks",
-      "home": "82",
+      "home": "85",
       "away": "74"
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "label": "Free Kicks",
-      "home": "7",
+      "home": "8",
       "away": "10"
     },
     {
@@ -52,7 +52,7 @@
     {
       "label": "Throw-Ins",
       "home": "28",
-      "away": "18"
+      "away": "19"
     },
     {
       "label": "Goal Kicks",
@@ -76,7 +76,7 @@
     },
     {
       "label": "Total Shots",
-      "home": "11",
+      "home": "12",
       "away": "8"
     },
     {
@@ -91,8 +91,8 @@
     },
     {
       "label": "Passes Completed",
-      "home": "183",
-      "away": "230"
+      "home": "189",
+      "away": "231"
     },
     {
       "label": "Shots Off Target",
@@ -101,7 +101,7 @@
     },
     {
       "label": "Shots Blocked",
-      "home": "5",
+      "home": "6",
       "away": "3"
     },
     {
@@ -121,8 +121,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "256",
-      "away": "301"
+      "home": "263",
+      "away": "304"
     },
     {
       "label": "Shots Outside The Box",
@@ -136,37 +136,37 @@
     },
     {
       "label": "Expected Assists",
-      "home": "0.38",
+      "home": "0.39",
       "away": "0.3"
     },
     {
       "label": "Crosses Completed",
-      "home": "4/27 (15%)",
+      "home": "4/28 (14%)",
       "away": "0/4 (0%)"
     },
     {
       "label": "Passes Own Half",
-      "home": "97",
-      "away": "164"
+      "home": "98",
+      "away": "166"
     },
     {
       "label": "Passes Opposition Half",
-      "home": "186",
-      "away": "141"
+      "home": "193",
+      "away": "142"
     },
     {
       "label": "Long Passes Completed",
       "home": "21/52 (40%)",
-      "away": "20/51 (39%)"
+      "away": "20/53 (38%)"
     },
     {
       "label": "Key Passes",
-      "home": "9",
+      "home": "10",
       "away": "6"
     },
     {
       "label": "Passes Into Final Third",
-      "home": "46",
+      "home": "49",
       "away": "44"
     },
     {
@@ -177,7 +177,7 @@
     {
       "label": "Interceptions",
       "home": "7",
-      "away": "6"
+      "away": "7"
     },
     {
       "label": "Expected Goals Conceded",
@@ -191,18 +191,18 @@
     },
     {
       "label": "Tackles Won",
-      "home": "12/15 (80%)",
+      "home": "13/17 (76%)",
       "away": "16/20 (80%)"
     },
     {
       "label": "Clearances",
       "home": "9",
-      "away": "37"
+      "away": "38"
     },
     {
       "label": "Duels Won",
-      "home": "38",
-      "away": "44"
+      "home": "42",
+      "away": "45"
     },
     {
       "label": "Aerial Duels Won",
@@ -211,23 +211,23 @@
     },
     {
       "label": "Ground Duels Won",
-      "home": "30/63 (48%)",
-      "away": "33/63 (52%)"
+      "home": "34/68 (50%)",
+      "away": "34/68 (50%)"
     },
     {
       "label": "Was Fouled",
-      "home": "7",
+      "home": "8",
       "away": "10"
     },
     {
       "label": "Successful Dribbles",
-      "home": "8/17 (47%)",
-      "away": "3/8 (38%)"
+      "home": "9/18 (50%)",
+      "away": "4/11 (36%)"
     },
     {
       "label": "Was Dribbled Past",
       "home": "9",
-      "away": "5"
+      "away": "7"
     },
     {
       "label": "Final Third Possession Won",
@@ -236,13 +236,13 @@
     },
     {
       "label": "Possession Lost",
-      "home": "134",
-      "away": "107"
+      "home": "138",
+      "away": "111"
     },
     {
       "label": "Fouls",
       "home": "12",
-      "away": "7"
+      "away": "8"
     }
   ],
   "lineups": [
@@ -317,6 +317,16 @@
           "pos": "Midfielder"
         },
         {
+          "no": 22,
+          "name": "Akoh Anjeh",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Adam Musah",
+          "pos": "Attacker"
+        },
+        {
           "no": 16,
           "name": "Axel Bakoude",
           "pos": "Goalkeeper"
@@ -337,18 +347,8 @@
           "pos": "Midfielder"
         },
         {
-          "no": 22,
-          "name": "Akoh Anjeh",
-          "pos": "Attacker"
-        },
-        {
           "no": 7,
           "name": "Marius Kada",
-          "pos": "Attacker"
-        },
-        {
-          "no": 9,
-          "name": "Adam Musah",
           "pos": "Attacker"
         },
         {
