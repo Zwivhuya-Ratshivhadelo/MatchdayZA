@@ -2,25 +2,25 @@
   "home": "Colombe",
   "away": "Orlando Pirates",
   "status": "LIVE",
-  "minute": "3'",
+  "minute": "6'",
   "home_score": 0,
   "away_score": 0,
   "events": [],
   "stats": [
     {
       "label": "Possession",
-      "home": "32%",
-      "away": "68%"
+      "home": "24%",
+      "away": "76%"
     },
     {
       "label": "Attacks",
-      "home": "5",
-      "away": "2"
+      "home": "7",
+      "away": "5"
     },
     {
       "label": "Corners",
       "home": "0",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Free Kicks",
@@ -34,8 +34,8 @@
     },
     {
       "label": "Throw-Ins",
-      "home": "1",
-      "away": "2"
+      "home": "2",
+      "away": "3"
     },
     {
       "label": "Goal Kicks",
@@ -53,9 +53,14 @@
       "away": "0"
     },
     {
+      "label": "Expected Goals",
+      "home": "0",
+      "away": "0.06"
+    },
+    {
       "label": "Total Shots",
       "home": "0",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Shots On Target",
@@ -68,6 +73,11 @@
       "away": "0"
     },
     {
+      "label": "Passes Completed",
+      "home": "7",
+      "away": "31"
+    },
+    {
       "label": "Shots Off Target",
       "home": "0",
       "away": "0"
@@ -75,7 +85,7 @@
     {
       "label": "Shots Blocked",
       "home": "0",
-      "away": "0"
+      "away": "1"
     },
     {
       "label": "Hit Woodwork",
@@ -83,9 +93,74 @@
       "away": "0"
     },
     {
+      "label": "Total Passes",
+      "home": "10",
+      "away": "40"
+    },
+    {
+      "label": "Expected Assists",
+      "home": "0",
+      "away": "0.1"
+    },
+    {
+      "label": "Passes Own Half",
+      "home": "2",
+      "away": "30"
+    },
+    {
+      "label": "Passes Opposition Half",
+      "home": "10",
+      "away": "10"
+    },
+    {
+      "label": "Long Passes Completed",
+      "home": "0/2 (0%)",
+      "away": "2/5 (40%)"
+    },
+    {
+      "label": "Passes Into Final Third",
+      "home": "3",
+      "away": "4"
+    },
+    {
+      "label": "Backward Passes",
+      "home": "1",
+      "away": "6"
+    },
+    {
+      "label": "Interceptions",
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "label": "Expected Goals Conceded",
+      "home": "0.06",
+      "away": "0"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "1/1 (100%)",
+      "away": "1/2 (50%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "label": "Duels Won",
+      "home": "1",
+      "away": "2"
+    },
+    {
       "label": "Was Dribbled Past",
       "home": "0",
-      "away": "0"
+      "away": "1"
+    },
+    {
+      "label": "Possession Lost",
+      "home": "8",
+      "away": "10"
     }
   ],
   "lineups": [
