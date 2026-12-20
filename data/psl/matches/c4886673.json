@@ -82,7 +82,7 @@
     {
       "label": "Passes Completed",
       "home": "114",
-      "away": "175"
+      "away": "179"
     },
     {
       "label": "Shots Off Target",
@@ -111,8 +111,8 @@
     },
     {
       "label": "Total Passes",
-      "home": "159",
-      "away": "227"
+      "home": "160",
+      "away": "228"
     },
     {
       "label": "Shots Outside The Box",
@@ -126,8 +126,8 @@
     },
     {
       "label": "Expected Assists",
-      "home": "0.14",
-      "away": "0.17"
+      "home": "0.13",
+      "away": "0.23"
     },
     {
       "label": "Crosses Completed",
@@ -141,8 +141,8 @@
     },
     {
       "label": "Passes Opposition Half",
-      "home": "119",
-      "away": "92"
+      "home": "120",
+      "away": "93"
     },
     {
       "label": "Long Passes Completed",
@@ -152,16 +152,16 @@
     {
       "label": "Key Passes",
       "home": "6",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Passes Into Final Third",
       "home": "30",
-      "away": "31"
+      "away": "34"
     },
     {
       "label": "Backward Passes",
-      "home": "32",
+      "home": "33",
       "away": "31"
     },
     {
@@ -186,7 +186,7 @@
     },
     {
       "label": "Clearances",
-      "home": "6",
+      "home": "5",
       "away": "19"
     },
     {
@@ -226,8 +226,8 @@
     },
     {
       "label": "Possession Lost",
-      "home": "87",
-      "away": "75"
+      "home": "88",
+      "away": "72"
     },
     {
       "label": "Fouls",
