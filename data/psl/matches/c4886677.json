@@ -1,0 +1,500 @@
+{
+  "home": "Wiliete SC",
+  "away": "FC Nouadhibou",
+  "status": "FT",
+  "minute": null,
+  "home_score": 1,
+  "away_score": 0,
+  "events": [
+    {
+      "minute": "90'",
+      "type": "yellow",
+      "team": "Wiliete SC",
+      "player": "Merdi Kafuti"
+    },
+    {
+      "minute": "90'",
+      "type": "goal",
+      "team": "Wiliete SC",
+      "player": "Merdi Kafuti",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "minute": "87'",
+      "type": "yellow",
+      "team": "FC Nouadhibou",
+      "player": "Moulaye Idrissa Ba"
+    },
+    {
+      "minute": "78'",
+      "type": "yellow",
+      "team": "Wiliete SC",
+      "player": "Ningui"
+    },
+    {
+      "minute": "74'",
+      "type": "yellow",
+      "team": "FC Nouadhibou",
+      "player": "Yassin El Welly"
+    },
+    {
+      "minute": "67'",
+      "type": "yellow",
+      "team": "FC Nouadhibou",
+      "player": "Mohamed Lemine Hawbott"
+    },
+    {
+      "minute": "60'",
+      "type": "yellow",
+      "team": "Wiliete SC",
+      "player": "Mabululu"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "54%",
+      "away": "46%"
+    },
+    {
+      "label": "Attacks",
+      "home": "120",
+      "away": "86"
+    },
+    {
+      "label": "Corners",
+      "home": "8",
+      "away": "1"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "10",
+      "away": "14"
+    },
+    {
+      "label": "Offsides",
+      "home": "5",
+      "away": "0"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "25",
+      "away": "22"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "6",
+      "away": "7"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "3",
+      "away": "3"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Expected Goals",
+      "home": "0.5",
+      "away": "0.6"
+    },
+    {
+      "label": "Total Shots",
+      "home": "13",
+      "away": "9"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "2",
+      "away": "3"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "384",
+      "away": "317"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "10",
+      "away": "4"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Expected Goals On Target",
+      "home": "0.42",
+      "away": "0.07"
+    },
+    {
+      "label": "Shots Inside The Box",
+      "home": "7",
+      "away": "3"
+    },
+    {
+      "label": "Total Passes",
+      "home": "457",
+      "away": "400"
+    },
+    {
+      "label": "Shots Outside The Box",
+      "home": "6",
+      "away": "6"
+    },
+    {
+      "label": "Expected Assists",
+      "home": "0.93",
+      "away": "0.54"
+    },
+    {
+      "label": "Crosses Completed",
+      "home": "9/31 (29%)",
+      "away": "1/5 (20%)"
+    },
+    {
+      "label": "Passes Own Half",
+      "home": "182",
+      "away": "251"
+    },
+    {
+      "label": "Passes Opposition Half",
+      "home": "306",
+      "away": "154"
+    },
+    {
+      "label": "Long Passes Completed",
+      "home": "44/71 (62%)",
+      "away": "11/47 (23%)"
+    },
+    {
+      "label": "Key Passes",
+      "home": "11",
+      "away": "7"
+    },
+    {
+      "label": "Passes Into Final Third",
+      "home": "95",
+      "away": "26"
+    },
+    {
+      "label": "Backward Passes",
+      "home": "69",
+      "away": "64"
+    },
+    {
+      "label": "Interceptions",
+      "home": "7",
+      "away": "10"
+    },
+    {
+      "label": "Expected Goals Conceded",
+      "home": "0.6",
+      "away": "0.5"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "3",
+      "away": "1"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "7/9 (78%)",
+      "away": "9/12 (75%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "11",
+      "away": "19"
+    },
+    {
+      "label": "Duels Won",
+      "home": "47",
+      "away": "42"
+    },
+    {
+      "label": "Aerial Duels Won",
+      "home": "15/25 (60%)",
+      "away": "10/25 (40%)"
+    },
+    {
+      "label": "Ground Duels Won",
+      "home": "32/64 (50%)",
+      "away": "32/64 (50%)"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "10",
+      "away": "14"
+    },
+    {
+      "label": "Successful Dribbles",
+      "home": "13/19 (68%)",
+      "away": "6/10 (60%)"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "6",
+      "away": "4"
+    },
+    {
+      "label": "Final Third Possession Won",
+      "home": "5",
+      "away": "1"
+    },
+    {
+      "label": "Possession Lost",
+      "home": "136",
+      "away": "132"
+    },
+    {
+      "label": "Fouls",
+      "home": "14",
+      "away": "10"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Wiliete SC",
+      "starting": [
+        {
+          "no": 31,
+          "name": "Élber Binha",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 17,
+          "name": "Giovani Chipopolo",
+          "pos": "Defender"
+        },
+        {
+          "no": 27,
+          "name": "Júnior Goiano",
+          "pos": "Defender"
+        },
+        {
+          "no": 5,
+          "name": "Wiwí",
+          "pos": "Defender"
+        },
+        {
+          "no": 7,
+          "name": "Karanga",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Mindinho",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Janderson",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 11,
+          "name": "Gilberto",
+          "pos": "Attacker"
+        },
+        {
+          "no": 30,
+          "name": "Boucar Sidibé",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 29,
+          "name": "João Julinho",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Mabululu",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 25,
+          "name": "Ningui",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Buba Jammeh",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 35,
+          "name": "Valter Monteiro",
+          "pos": "Attacker"
+        },
+        {
+          "no": 22,
+          "name": "Merdi Kafuti",
+          "pos": "Attacker"
+        },
+        {
+          "no": 1,
+          "name": "Nayan",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 26,
+          "name": "Nelo",
+          "pos": "Defender"
+        },
+        {
+          "no": 32,
+          "name": "Célio",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Mule Chitongo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 28,
+          "name": "Bito",
+          "pos": "Attacker"
+        },
+        {
+          "no": "",
+          "name": "Roberto Luiz Bianchi Pelliser",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "FC Nouadhibou",
+      "starting": [
+        {
+          "no": 16,
+          "name": "Younoussa Abiboulaye",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 21,
+          "name": "Mohamed Diop",
+          "pos": "Defender"
+        },
+        {
+          "no": 25,
+          "name": "Demine Saleck",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Mohamed Sarr",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Mamadou Sacko",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Mohamed El Abd Sidi Ahmed",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 17,
+          "name": "Abdallahi Mahmoud",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 20,
+          "name": "Yassin El Welly",
+          "pos": "Attacker"
+        },
+        {
+          "no": 10,
+          "name": "Mohamed Lemine Hawbott",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Amadou Mbarakou Soumare",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 9,
+          "name": "Kartier Dembélé",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 24,
+          "name": "Ethmane M'Heimar",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Moulaye Idrissa Ba",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Moulaye Idriss",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Abderahmane N'Daw",
+          "pos": "Attacker"
+        },
+        {
+          "no": 22,
+          "name": "Babacar Diop",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 13,
+          "name": "Pape Aly Fall",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Pape Ndoye",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 23,
+          "name": "Moussa Ball",
+          "pos": "Attacker"
+        },
+        {
+          "no": 2,
+          "name": "Moctar Cissé",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Javi López",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Estádio 11 de Novembro"
+}

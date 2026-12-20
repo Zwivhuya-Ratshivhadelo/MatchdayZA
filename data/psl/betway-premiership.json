@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-20T20:25:41+02:00",
+  "updated": "2026-12-20T20:26:10+02:00",
   "log": [
     {
       "pos": 1,
@@ -38,22 +38,22 @@
     },
     {
       "pos": 4,
+      "team": "Milford FC",
+      "club": "Milford_FC",
+      "p": 14,
+      "w": 6,
+      "d": 4,
+      "l": 4,
+      "pts": 22
+    },
+    {
+      "pos": 5,
       "team": "Kaizer Chiefs",
       "club": "Kaizer_Chiefs",
       "p": 13,
       "w": 4,
       "d": 7,
       "l": 2,
-      "pts": 19
-    },
-    {
-      "pos": 5,
-      "team": "Milford FC",
-      "club": "Milford_FC",
-      "p": 13,
-      "w": 5,
-      "d": 4,
-      "l": 4,
       "pts": 19
     },
     {
@@ -110,14 +110,24 @@
       "pos": 11,
       "team": "Siwelele",
       "club": "Siwelele",
-      "p": 12,
+      "p": 13,
       "w": 2,
       "d": 5,
-      "l": 5,
+      "l": 6,
       "pts": 11
     },
     {
       "pos": 12,
+      "team": "Richards Bay",
+      "club": "Richards_Bay",
+      "p": 13,
+      "w": 2,
+      "d": 5,
+      "l": 6,
+      "pts": 11
+    },
+    {
+      "pos": 13,
       "team": "Kruger United",
       "club": "Kruger_United",
       "p": 13,
@@ -127,7 +137,7 @@
       "pts": 11
     },
     {
-      "pos": 13,
+      "pos": 14,
       "team": "Durban City",
       "club": "Durban_City",
       "p": 12,
@@ -137,29 +147,19 @@
       "pts": 10
     },
     {
-      "pos": 14,
+      "pos": 15,
       "team": "TS Galaxy",
       "club": "TS_Galaxy",
-      "p": 12,
+      "p": 13,
       "w": 1,
       "d": 6,
-      "l": 5,
+      "l": 6,
       "pts": 9
     },
     {
-      "pos": 15,
+      "pos": 16,
       "team": "Polokwane City",
       "club": "Polokwane_City",
-      "p": 12,
-      "w": 1,
-      "d": 5,
-      "l": 6,
-      "pts": 8
-    },
-    {
-      "pos": 16,
-      "team": "Richards Bay",
-      "club": "Richards_Bay",
       "p": 12,
       "w": 1,
       "d": 5,
@@ -1411,10 +1411,10 @@
     {
       "home": "Richards Bay",
       "away": "Siwelele",
-      "date": "2026-12-20T15:30:00+02:00",
+      "date": "2026-12-20",
       "venue": "Sugar Ray Xulu Stadium, Clermont",
       "match_id": "2674082",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674082",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674082-richards-bay-vs-siwelele",
       "latest": "90+6' Full time",
       "home_score": 2,
       "away_score": 0,
@@ -1424,7 +1424,7 @@
     {
       "home": "TS Galaxy",
       "away": "Milford FC",
-      "date": "2026-12-20T15:30:00+02:00",
+      "date": "2026-12-20",
       "venue": "Solomon Mahlangu Stadium, KwaMhlanga",
       "match_id": "2674088",
       "url": "https://www.psl.co.za/matchcentre/detail/2674088-ts-galaxy-vs-milford-fc",
@@ -1437,11 +1437,13 @@
     {
       "home": "Stellenbosch FC",
       "away": "Mamelodi Sundowns",
-      "date": "2026-12-20T15:30:00+02:00",
-      "venue": "DHL Cape Town Stadium, Cape Town",
+      "date": "2026-12-20",
+      "venue": "The Betway Premiership match between Stellenbosch FC and Mamelodi Sundowns, scheduled for the Cape Town Stadium on Sunday afternoon, has been called off due to a serious medical incident..",
       "match_id": "2674083",
-      "url": "https://www.psl.co.za/matchcentre/detail/2674083",
-      "status": "FT"
+      "url": "https://www.psl.co.za/matchcentre/detail/2674083-stellenbosch-fc-vs-mamelodi-sundowns",
+      "status": "FT",
+      "home_score": 0,
+      "away_score": 0
     },
     {
       "home": "Durban City",
@@ -1461,6 +1463,13 @@
       "away": "Stellenbosch FC",
       "date": "2026-12-20",
       "venue": "Stellenbosch FC",
+      "status": "NS"
+    },
+    {
+      "home": "Orlando Pirates",
+      "away": "Stellenbosch FC",
+      "date": "2026-12-22",
+      "venue": "Orlando Pirates",
       "status": "NS"
     },
     {

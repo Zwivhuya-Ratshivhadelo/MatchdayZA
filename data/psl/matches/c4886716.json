@@ -1,0 +1,406 @@
+{
+  "home": "AS Real Bamako",
+  "away": "Black Bulls Maputo",
+  "status": "FT",
+  "minute": null,
+  "home_score": 1,
+  "away_score": 3,
+  "events": [
+    {
+      "minute": "88'",
+      "type": "yellow",
+      "team": "Black Bulls Maputo",
+      "player": "Mouctar Ndiaye"
+    },
+    {
+      "minute": "69'",
+      "type": "goal",
+      "team": "Black Bulls Maputo",
+      "player": "Celton",
+      "score": [
+        1,
+        3
+      ]
+    },
+    {
+      "minute": "61'",
+      "type": "goal",
+      "team": "AS Real Bamako",
+      "player": "Boubacar Junior Traoré",
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "minute": "45'",
+      "type": "yellow",
+      "team": "AS Real Bamako",
+      "player": "Souraka Camara"
+    },
+    {
+      "minute": "44'",
+      "type": "goal",
+      "team": "Black Bulls Maputo",
+      "player": "Wisdom Mpinganjira",
+      "score": [
+        0,
+        2
+      ]
+    },
+    {
+      "minute": "12'",
+      "type": "goal",
+      "team": "Black Bulls Maputo",
+      "player": "Danilo Muzé",
+      "score": [
+        0,
+        1
+      ]
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "54%",
+      "away": "46%"
+    },
+    {
+      "label": "Attacks",
+      "home": "72",
+      "away": "64"
+    },
+    {
+      "label": "Corners",
+      "home": "4",
+      "away": "5"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "19",
+      "away": "11"
+    },
+    {
+      "label": "Offsides",
+      "home": "2",
+      "away": "2"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "16",
+      "away": "29"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "8",
+      "away": "19"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "20",
+      "away": "14"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "5",
+      "away": "5"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "343",
+      "away": "255"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "10",
+      "away": "6"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "5",
+      "away": "3"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "415",
+      "away": "355"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "2",
+      "away": "3"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "16/19 (84%)",
+      "away": "11/19 (58%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "18",
+      "away": "19"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "19",
+      "away": "11"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "12",
+      "away": "20"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "AS Real Bamako",
+      "starting": [
+        {
+          "no": 1,
+          "name": "Youssouf Koita",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 17,
+          "name": "Labasse Diallo",
+          "pos": "Defender"
+        },
+        {
+          "no": 15,
+          "name": "Amadou Traoré",
+          "pos": "Defender"
+        },
+        {
+          "no": 32,
+          "name": "Abdoulaye Sissoko",
+          "pos": "Defender"
+        },
+        {
+          "no": 3,
+          "name": "Oumar Maiga",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 23,
+          "name": "Ali Keita",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 25,
+          "name": "Mody Diakite",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 10,
+          "name": "Sidy Diarra",
+          "pos": "Attacker"
+        },
+        {
+          "no": 21,
+          "name": "Souraka Camara",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Souleymane Kaba",
+          "pos": "Attacker"
+        },
+        {
+          "no": 14,
+          "name": "Moussa Coulibaly",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 2,
+          "name": "Yoro Diawara",
+          "pos": "Defender"
+        },
+        {
+          "no": 20,
+          "name": "Andre Kamate",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 12,
+          "name": "Fousseyni Tangara",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Mohamed Coumbassa",
+          "pos": "Attacker"
+        },
+        {
+          "no": 18,
+          "name": "Boubacar Junior Traoré",
+          "pos": "Attacker"
+        },
+        {
+          "no": 22,
+          "name": "Sory Ibourahim Diallo",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 13,
+          "name": "Adama Camara",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Bourama Diallo",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Abdoulaye Gueye",
+          "pos": "Midfielder"
+        },
+        {
+          "no": -1,
+          "name": "Baye Bah",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Black Bulls Maputo",
+      "starting": [
+        {
+          "no": 16,
+          "name": "José Paulino Guirrugo",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 2,
+          "name": "Danilo Muzé",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Martinho",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Celton",
+          "pos": "Defender"
+        },
+        {
+          "no": 34,
+          "name": "Guebuza",
+          "pos": "Defender"
+        },
+        {
+          "no": 21,
+          "name": "Khadre Guèye",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 30,
+          "name": "Candinho",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 19,
+          "name": "Stephen Seameh",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Cremildo Anuário",
+          "pos": "Defender"
+        },
+        {
+          "no": 7,
+          "name": "Wisdom Mpinganjira",
+          "pos": "Attacker"
+        },
+        {
+          "no": 31,
+          "name": "Bright Babatunde",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 26,
+          "name": "Mouctar Ndiaye",
+          "pos": "Defender"
+        },
+        {
+          "no": 37,
+          "name": "Fanuel Lucrécia Macuàcua",
+          "pos": "Defender"
+        },
+        {
+          "no": 23,
+          "name": "Rume",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 40,
+          "name": "Alírio Júnior",
+          "pos": "Attacker"
+        },
+        {
+          "no": 38,
+          "name": "Mangal",
+          "pos": "Attacker"
+        },
+        {
+          "no": 15,
+          "name": "Elias Artur",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 1,
+          "name": "Teixeira",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 25,
+          "name": "Armando Mandevo",
+          "pos": "Defender"
+        },
+        {
+          "no": 32,
+          "name": "Dénio Munhave",
+          "pos": "Attacker"
+        },
+        {
+          "no": -1,
+          "name": "Nélson Santos",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Stade 26 Mars"
+}

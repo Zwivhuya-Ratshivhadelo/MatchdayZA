@@ -1,0 +1,445 @@
+{
+  "home": "Al Ahly SC",
+  "away": "Raja Casablanca",
+  "status": "FT",
+  "minute": null,
+  "home_score": 3,
+  "away_score": 1,
+  "events": [
+    {
+      "minute": "90'",
+      "type": "goal",
+      "team": "Al Ahly SC",
+      "player": "Omar El Saaiy",
+      "score": [
+        3,
+        1
+      ]
+    },
+    {
+      "minute": "89'",
+      "type": "goal",
+      "team": "Al Ahly SC",
+      "player": "Achraf Bencharki",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "minute": "79'",
+      "type": "yellow",
+      "team": "Raja Casablanca",
+      "player": "Mathias Oyewusi"
+    },
+    {
+      "minute": "70'",
+      "type": "yellow",
+      "team": "Al Ahly SC",
+      "player": "Akram Tawfik"
+    },
+    {
+      "minute": "67'",
+      "type": "goal",
+      "team": "Raja Casablanca",
+      "player": "Youness Dahmani",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "minute": "64'",
+      "type": "goal",
+      "team": "Al Ahly SC",
+      "player": "Ahmed Kouka",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "minute": "47'",
+      "type": "yellow",
+      "team": "Al Ahly SC",
+      "player": "Marwan Ateya"
+    },
+    {
+      "minute": "28'",
+      "type": "yellow",
+      "team": "Raja Casablanca",
+      "player": "Adel Bettaieb"
+    },
+    {
+      "minute": "20'",
+      "type": "yellow",
+      "team": "Al Ahly SC",
+      "player": "Achraf Dari"
+    },
+    {
+      "minute": "9'",
+      "type": "yellow",
+      "team": "Raja Casablanca",
+      "player": "Ismail Mokadem"
+    }
+  ],
+  "stats": [
+    {
+      "label": "Possession",
+      "home": "65%",
+      "away": "35%"
+    },
+    {
+      "label": "Attacks",
+      "home": "150",
+      "away": "122"
+    },
+    {
+      "label": "Corners",
+      "home": "4",
+      "away": "3"
+    },
+    {
+      "label": "Free Kicks",
+      "home": "13",
+      "away": "8"
+    },
+    {
+      "label": "Offsides",
+      "home": "3",
+      "away": "2"
+    },
+    {
+      "label": "Throw-Ins",
+      "home": "15",
+      "away": "16"
+    },
+    {
+      "label": "Goal Kicks",
+      "home": "7",
+      "away": "5"
+    },
+    {
+      "label": "Yellow Cards",
+      "home": "3",
+      "away": "3"
+    },
+    {
+      "label": "Red Cards",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Shots",
+      "home": "12",
+      "away": "7"
+    },
+    {
+      "label": "Shots On Target",
+      "home": "7",
+      "away": "3"
+    },
+    {
+      "label": "Big Chances Created",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Passes Completed",
+      "home": "447",
+      "away": "197"
+    },
+    {
+      "label": "Shots Off Target",
+      "home": "3",
+      "away": "3"
+    },
+    {
+      "label": "Shots Blocked",
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "label": "Hit Woodwork",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Total Passes",
+      "home": "522",
+      "away": "280"
+    },
+    {
+      "label": "Goalkeeper Saves",
+      "home": "2",
+      "away": "4"
+    },
+    {
+      "label": "Tackles Won",
+      "home": "8/11 (73%)",
+      "away": "6/13 (46%)"
+    },
+    {
+      "label": "Clearances",
+      "home": "25",
+      "away": "20"
+    },
+    {
+      "label": "Was Fouled",
+      "home": "13",
+      "away": "8"
+    },
+    {
+      "label": "Was Dribbled Past",
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "label": "Fouls",
+      "home": "11",
+      "away": "13"
+    }
+  ],
+  "lineups": [
+    {
+      "team": "Al Ahly SC",
+      "starting": [
+        {
+          "no": 31,
+          "name": "Mostafa Shobeir Oufa",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 36,
+          "name": "Ahmed Kouka",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 3,
+          "name": "Achraf Dari",
+          "pos": "Defender"
+        },
+        {
+          "no": 6,
+          "name": "Yasser Ibrahim",
+          "pos": "Defender"
+        },
+        {
+          "no": 30,
+          "name": "Mohamed Hany",
+          "pos": "Defender"
+        },
+        {
+          "no": 22,
+          "name": "Emam Ashour",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 13,
+          "name": "Marwan Ateya",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Ali Mahmoud",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 7,
+          "name": "Taher Mohamed Taher",
+          "pos": "Attacker"
+        },
+        {
+          "no": 17,
+          "name": "Achraf Bencharki",
+          "pos": "Attacker"
+        },
+        {
+          "no": 25,
+          "name": "Ahmed Sayed Zizo",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 12,
+          "name": "Akram Tawfik",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 15,
+          "name": "Omar El Saaiy",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 14,
+          "name": "Hussein El Shahat",
+          "pos": "Attacker"
+        },
+        {
+          "no": 38,
+          "name": "Mohamed Abdallah",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Soufiane Benjdida",
+          "pos": "Attacker"
+        },
+        {
+          "no": 1,
+          "name": "Mohamed El Shenawy",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Hady Reyad",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Tawfik Mohamed",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Mohamed Magdy Afsha",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 26,
+          "name": "Amr El Gazar",
+          "pos": "Defender"
+        },
+        {
+          "no": 20,
+          "name": "Youssef Belammari",
+          "pos": "Defender"
+        },
+        {
+          "no": "",
+          "name": "Samy Komsan",
+          "pos": "Management"
+        }
+      ]
+    },
+    {
+      "team": "Raja Casablanca",
+      "starting": [
+        {
+          "no": 1,
+          "name": "El Mehdi Al Harrar",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 7,
+          "name": "Mohamed Boulacsout",
+          "pos": "Defender"
+        },
+        {
+          "no": 4,
+          "name": "Ismail Mokadem",
+          "pos": "Defender"
+        },
+        {
+          "no": 13,
+          "name": "Badr Benoun",
+          "pos": "Defender"
+        },
+        {
+          "no": 17,
+          "name": "Ayoub El Amloud",
+          "pos": "Defender"
+        },
+        {
+          "no": 26,
+          "name": "Adam Ennaffati",
+          "pos": "Attacker"
+        },
+        {
+          "no": 30,
+          "name": "Michael Agbekpornu",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 6,
+          "name": "Aymen Barkok",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 21,
+          "name": "Adel Bettaieb",
+          "pos": "Attacker"
+        },
+        {
+          "no": 29,
+          "name": "Mathias Oyewusi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 11,
+          "name": "Youness Dahmani",
+          "pos": "Attacker"
+        }
+      ],
+      "subs": [
+        {
+          "no": 23,
+          "name": "Mohamed Al Makahasi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 27,
+          "name": "Mohamed Abu Zraiq Sharara",
+          "pos": "Attacker"
+        },
+        {
+          "no": 9,
+          "name": "Ismail Khafi",
+          "pos": "Attacker"
+        },
+        {
+          "no": 32,
+          "name": "Yassine Zoubir",
+          "pos": "Goalkeeper"
+        },
+        {
+          "no": 5,
+          "name": "Bouchaib Arrassi",
+          "pos": "Defender"
+        },
+        {
+          "no": 2,
+          "name": "Marian Huja",
+          "pos": "Defender"
+        },
+        {
+          "no": 24,
+          "name": "Amine Khammas",
+          "pos": "Defender"
+        },
+        {
+          "no": 19,
+          "name": "Othmane Chraibi",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 8,
+          "name": "Ishak Zidani",
+          "pos": "Midfielder"
+        },
+        {
+          "no": 3,
+          "name": "Chemseddine Knaidil",
+          "pos": "Defender"
+        },
+        {
+          "no": -1,
+          "name": "Abdelkrim Jinani",
+          "pos": "Management"
+        }
+      ]
+    }
+  ],
+  "venue": "Cairo International Stadium"
+}
