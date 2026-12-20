@@ -3,12 +3,36 @@
   "comp": "betway-premiership",
   "home": "Richards Bay",
   "away": "Siwelele",
-  "updated": "2026-12-20T16:42:27+02:00",
-  "home_score": 1,
+  "updated": "2026-12-20T16:44:35+02:00",
+  "home_score": 2,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "52'",
+  "minute": "56'",
   "events": [
+    {
+      "minute": "56'",
+      "type": "sub",
+      "team": "Siwelele",
+      "player_in": "Sphesihle Jeza",
+      "player_out": "Christian Saile"
+    },
+    {
+      "minute": "56'",
+      "type": "sub",
+      "team": "Siwelele",
+      "player_in": "Manelis Mazibuko",
+      "player_out": "Jaisen Clifford"
+    },
+    {
+      "minute": "55'",
+      "type": "penalty_goal",
+      "player": "Moses Mthembu",
+      "team": "Richards Bay",
+      "score": [
+        2,
+        0
+      ]
+    },
     {
       "minute": "51'",
       "type": "penalty_won",
@@ -41,12 +65,12 @@
   "stats": [
     {
       "label": "Shots",
-      "home": "7",
+      "home": "8",
       "away": "5"
     },
     {
       "label": "Shots on target",
-      "home": "3",
+      "home": "4",
       "away": "3"
     },
     {
