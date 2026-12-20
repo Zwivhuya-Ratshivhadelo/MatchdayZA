@@ -3,12 +3,33 @@
   "comp": "betway-premiership",
   "home": "Richards Bay",
   "away": "Siwelele",
-  "updated": "2026-12-20T17:03:55+02:00",
+  "updated": "2026-12-20T17:06:06+02:00",
   "home_score": 2,
   "away_score": 0,
   "status": "LIVE",
-  "minute": "75'",
+  "minute": "76'",
   "events": [
+    {
+      "minute": "75'",
+      "type": "sub",
+      "team": "Richards Bay",
+      "player_in": "Lundi Mahala",
+      "player_out": "Nqaba Xulu"
+    },
+    {
+      "minute": "75'",
+      "type": "sub",
+      "team": "Richards Bay",
+      "player_in": "Sanele Barns",
+      "player_out": "Wandile Ngema"
+    },
+    {
+      "minute": "75'",
+      "type": "sub",
+      "team": "Richards Bay",
+      "player_in": "Siyabonga Nzama",
+      "player_out": "Thulani Gumede"
+    },
     {
       "minute": "73'",
       "type": "sub",
@@ -83,7 +104,7 @@
     {
       "label": "Corners",
       "home": "3",
-      "away": "2"
+      "away": "3"
     },
     {
       "label": "Offsides",
@@ -93,7 +114,7 @@
     {
       "label": "Fouls",
       "home": "3",
-      "away": "3"
+      "away": "4"
     },
     {
       "label": "Yellow Cards",
