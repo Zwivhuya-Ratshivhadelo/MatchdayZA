@@ -3,7 +3,7 @@
   "name": "CAF Confederation Cup",
   "short": "CAF Confederation Cup",
   "league": false,
-  "updated": "2026-12-20T22:30:40+02:00",
+  "updated": "2026-12-20T23:30:39+02:00",
   "log": [],
   "groups": [
     {
@@ -667,27 +667,27 @@
       "log": [
         {
           "pos": 1,
-          "team": "USM Alger",
-          "p": 3,
-          "w": 3,
-          "d": 0,
-          "l": 0,
-          "gf": 6,
-          "ga": 3,
-          "gd": 3,
-          "pts": 9
-        },
-        {
-          "pos": 2,
           "team": "CS Sfaxien",
           "p": 3,
           "w": 2,
-          "d": 0,
-          "l": 1,
-          "gf": 6,
+          "d": 1,
+          "l": 0,
+          "gf": 7,
           "ga": 3,
-          "gd": 3,
-          "pts": 6
+          "gd": 4,
+          "pts": 7
+        },
+        {
+          "pos": 2,
+          "team": "USM Alger",
+          "p": 3,
+          "w": 2,
+          "d": 1,
+          "l": 0,
+          "gf": 6,
+          "ga": 4,
+          "gd": 2,
+          "pts": 7
         },
         {
           "pos": 3,
@@ -1647,10 +1647,9 @@
       "away": "CS Sfaxien",
       "date": "2026-12-20T21:00:00+02:00",
       "match_id": "c4886715",
-      "status": "LIVE",
+      "status": "FT",
       "home_score": 2,
-      "away_score": 1,
-      "minute": "72'",
+      "away_score": 2,
       "venue": "Stade du 5 Juillet 1962"
     }
   ],
@@ -1719,6 +1718,71 @@
       "match_id": "c4886709",
       "status": "NS",
       "venue": "Stade Taïeb Mhiri (Sfax)"
+    },
+    {
+      "home": "Al Ahli Tripoli",
+      "away": "Azam FC",
+      "date": "2027-01-15T18:00:00+02:00",
+      "match_id": "c4886704",
+      "status": "NS",
+      "venue": "11 June Stadium"
+    },
+    {
+      "home": "Durban City",
+      "away": "AS FAR Rabat",
+      "date": "2027-01-15T18:00:00+02:00",
+      "match_id": "c4886705",
+      "status": "NS",
+      "sa": true,
+      "venue": "Moses Mabhida Stadium (Durban)"
+    },
+    {
+      "home": "Red Arrows",
+      "away": "CR Belouizdad",
+      "date": "2027-01-16T15:00:00+02:00",
+      "match_id": "c4904314",
+      "status": "NS",
+      "venue": "National Heroes Stadium"
+    },
+    {
+      "home": "Primeiro de Agosto",
+      "away": "Al Ahly SC",
+      "date": "2027-01-16T18:00:00+02:00",
+      "match_id": "c4886707",
+      "status": "NS",
+      "venue": "Estádio 11 de Novembro"
+    },
+    {
+      "home": "Black Bulls Maputo",
+      "away": "CS Sfaxien",
+      "date": "2027-01-17T15:00:00+02:00",
+      "match_id": "c4886701",
+      "status": "NS",
+      "venue": "Lalgy Arena 1"
+    },
+    {
+      "home": "Singida Black Stars SC",
+      "away": "AS Maniema Union",
+      "date": "2027-01-17T15:00:00+02:00",
+      "match_id": "c4886703",
+      "status": "NS",
+      "venue": "Uhuru Stadium"
+    },
+    {
+      "home": "AS Real Bamako",
+      "away": "USM Alger",
+      "date": "2027-01-17T18:00:00+02:00",
+      "match_id": "c4886702",
+      "status": "NS",
+      "venue": "Stade 26 Mars"
+    },
+    {
+      "home": "ASKO Kara",
+      "away": "Raja Casablanca",
+      "date": "2027-01-17T18:00:00+02:00",
+      "match_id": "c4886706",
+      "status": "NS",
+      "venue": "Stade de Kégué"
     }
   ]
 }
