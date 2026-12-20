@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Milford FC",
-  "updated": "2026-12-20T16:48:54+02:00",
+  "updated": "2026-12-20T16:51:04+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "55'",
+  "minute": "58'",
   "events": [
+    {
+      "minute": "57'",
+      "type": "sub",
+      "team": "Milford",
+      "player_in": "Vusumuzi Mthabela",
+      "player_out": "Thabana Mabena"
+    },
+    {
+      "minute": "57'",
+      "type": "sub",
+      "team": "Milford",
+      "player_in": "Sicelo Masilela",
+      "player_out": "Khunganani Sigadi"
+    },
     {
       "minute": "45'",
       "type": "second_half"
@@ -78,12 +92,12 @@
     },
     {
       "label": "Offsides",
-      "home": "1",
+      "home": "2",
       "away": "0"
     },
     {
       "label": "Fouls",
-      "home": "11",
+      "home": "12",
       "away": "9"
     },
     {
