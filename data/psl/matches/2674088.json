@@ -3,12 +3,26 @@
   "comp": "betway-premiership",
   "home": "TS Galaxy",
   "away": "Milford FC",
-  "updated": "2026-12-20T17:14:47+02:00",
+  "updated": "2026-12-20T17:16:55+02:00",
   "home_score": 0,
   "away_score": 1,
   "status": "LIVE",
-  "minute": "83'",
+  "minute": "84'",
   "events": [
+    {
+      "minute": "83'",
+      "type": "sub",
+      "team": "Milford",
+      "player_in": "Konke Khwanya",
+      "player_out": "Siphosethu Ndlabi"
+    },
+    {
+      "minute": "83'",
+      "type": "sub",
+      "team": "Milford",
+      "player_in": "Khanyisani Radebe",
+      "player_out": "Mvelo Zikakayo"
+    },
     {
       "minute": "77'",
       "type": "yellow",
@@ -117,7 +131,7 @@
     {
       "label": "Fouls",
       "home": "19",
-      "away": "14"
+      "away": "15"
     },
     {
       "label": "Yellow Cards",
