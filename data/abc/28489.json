@@ -5,7 +5,7 @@
   "name": "KZN Stream A",
   "slug": "kzn-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17736&stream_id=28489",
-  "updated": "2026-12-19T12:01:08+02:00",
+  "updated": "2026-12-20T06:31:11+02:00",
   "log": [
     {
       "pos": 1,
@@ -785,54 +785,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Hellenic FC",
-      "away": "Summerfield Dynamos FC",
-      "match_no": 73,
-      "url": "https://inqaku.com/match/view?stream_id=28489&match_no=73&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Dumehlezi",
-      "away": "Umlazi Young Lions FC",
-      "match_no": 74,
-      "url": "https://inqaku.com/match/view?stream_id=28489&match_no=74&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Good Fellas FC",
-      "away": "Asande FC",
-      "match_no": 75,
-      "url": "https://inqaku.com/match/view?stream_id=28489&match_no=75&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Ulundi United FC",
-      "away": "Durban Pioneers FC",
-      "match_no": 76,
-      "url": "https://inqaku.com/match/view?stream_id=28489&match_no=76&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Njampela FC",
-      "away": "Durban All Blacks",
-      "match_no": 77,
-      "url": "https://inqaku.com/match/view?stream_id=28489&match_no=77&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Tornado FC",
-      "away": "Umvoti FC",
-      "match_no": 78,
-      "url": "https://inqaku.com/match/view?stream_id=28489&match_no=78&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Umlazi Young Lions FC",
       "away": "Hellenic FC",

@@ -5,7 +5,7 @@
   "name": "WC Stream B",
   "slug": "wc-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17738&stream_id=28003",
-  "updated": "2026-12-19T12:01:49+02:00",
+  "updated": "2026-12-20T06:31:52+02:00",
   "log": [
     {
       "pos": 1,
@@ -875,30 +875,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Relentless Football",
-      "away": "One Football Club",
-      "match_no": 14,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=14&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Ammar Soccer Academy",
-      "away": "Ubuntu Spartans FC",
-      "match_no": 16,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=16&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Diadora FC",
-      "away": "Mbekweni Cosmos FC",
-      "match_no": 13,
-      "url": "https://inqaku.com/match/view?stream_id=28003&match_no=13&s=l",
-      "date": "2026-12-19T20:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Ubuntu Spartans FC",
       "away": "Diadora FC",

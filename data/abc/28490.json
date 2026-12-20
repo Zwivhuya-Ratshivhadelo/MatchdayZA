@@ -5,7 +5,7 @@
   "name": "KZN Stream B",
   "slug": "kzn-stream-b",
   "source": "https://inqaku.com/leagues/view/?season_id=17736&stream_id=28490",
-  "updated": "2026-12-19T12:01:12+02:00",
+  "updated": "2026-12-20T06:31:16+02:00",
   "log": [
     {
       "pos": 1,
@@ -795,54 +795,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Durban Knights FC",
-      "away": "MP Thwala FC",
-      "match_no": 73,
-      "url": "https://inqaku.com/match/view?stream_id=28490&match_no=73&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Umgungundlovu United FC",
-      "away": "Ditlou FC",
-      "match_no": 74,
-      "url": "https://inqaku.com/match/view?stream_id=28490&match_no=74&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Msinga United FC",
-      "away": "Umshwathi United FC",
-      "match_no": 75,
-      "url": "https://inqaku.com/match/view?stream_id=28490&match_no=75&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Ethekwini Coastal FC",
-      "away": "Mkhambathi FC",
-      "match_no": 76,
-      "url": "https://inqaku.com/match/view?stream_id=28490&match_no=76&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Newcastle Warriors FC",
-      "away": "Riverside FC",
-      "match_no": 77,
-      "url": "https://inqaku.com/match/view?stream_id=28490&match_no=77&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
-    {
-      "home": "Newcastle All Stars FC",
-      "away": "Chess FC",
-      "match_no": 78,
-      "url": "https://inqaku.com/match/view?stream_id=28490&match_no=78&s=l",
-      "date": "2026-12-19T15:00:00+02:00",
-      "status": "NS"
-    },
     {
       "home": "Ditlou FC",
       "away": "Durban Knights FC",
