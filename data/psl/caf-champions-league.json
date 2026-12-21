@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-12-21T09:50:30+02:00",
+  "updated": "2026-12-21T10:50:35+02:00",
   "log": [],
   "groups": [
     {
@@ -1875,14 +1875,16 @@
       "away": "Maghreb Fès",
       "date": "2027-01-08T19:00:00+02:00",
       "match_id": "c4886662",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Stade du 28 Septembre"
     },
     {
       "home": "Simba SC",
       "away": "RSB Berkane",
       "date": "2027-01-08T19:00:00+02:00",
       "match_id": "c4886663",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Uhuru Stadium"
     },
     {
       "home": "Al Hilal Omdurman",
@@ -1979,14 +1981,16 @@
       "away": "Petro Luanda",
       "date": "2027-01-15T19:00:00+02:00",
       "match_id": "c4886660",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Stade Olympique de Nouakchott"
     },
     {
       "home": "Wiliete SC",
       "away": "Esperance ST",
       "date": "2027-01-15T19:00:00+02:00",
       "match_id": "c4886661",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Estádio 11 de Novembro"
     }
   ]
 }
