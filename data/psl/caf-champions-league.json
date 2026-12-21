@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-12-21T10:50:35+02:00",
+  "updated": "2026-12-21T11:50:34+02:00",
   "log": [],
   "groups": [
     {
@@ -1891,7 +1891,8 @@
       "away": "Pyramids",
       "date": "2027-01-08T19:00:00+02:00",
       "match_id": "c4886664",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Stade Amahoro"
     },
     {
       "home": "Orlando Pirates",
@@ -1953,14 +1954,16 @@
       "date": "2027-01-15T19:00:00+02:00",
       "match_id": "c4886656",
       "status": "NS",
-      "sa": true
+      "sa": true,
+      "venue": "Orlando Amstel Arena"
     },
     {
       "home": "Colombe",
       "away": "RSB Berkane",
       "date": "2027-01-15T19:00:00+02:00",
       "match_id": "c4886657",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Stade Omnisport Ahmadou Ahidjo"
     },
     {
       "home": "MC Alger",
@@ -1974,7 +1977,8 @@
       "away": "Zamalek SC",
       "date": "2027-01-15T19:00:00+02:00",
       "match_id": "c4886659",
-      "status": "NS"
+      "status": "NS",
+      "venue": "Stade olympique Hammadi-Agrebi"
     },
     {
       "home": "FC Nouadhibou",
