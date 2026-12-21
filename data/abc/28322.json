@@ -5,19 +5,19 @@
   "name": "LP Limpopo Stream A",
   "slug": "lp-limpopo-stream-a",
   "source": "https://inqaku.com/leagues/view/?season_id=17737&stream_id=28322",
-  "updated": "2026-12-21T12:51:14+02:00",
+  "updated": "2026-12-21T18:51:14+02:00",
   "log": [
     {
       "pos": 1,
       "team": "Mpheni Defenders",
-      "p": 10,
-      "w": 7,
+      "p": 11,
+      "w": 8,
       "d": 3,
       "l": 0,
-      "gf": 14,
-      "ga": 7,
-      "gd": 7,
-      "pts": 24
+      "gf": 16,
+      "ga": 8,
+      "gd": 8,
+      "pts": 27
     },
     {
       "pos": 2,
@@ -118,13 +118,13 @@
     {
       "pos": 10,
       "team": "Phalaborwa United FC",
-      "p": 3,
+      "p": 4,
       "w": 2,
       "d": 1,
-      "l": 0,
-      "gf": 7,
-      "ga": 2,
-      "gd": 5,
+      "l": 1,
+      "gf": 8,
+      "ga": 4,
+      "gd": 4,
       "pts": 7
     },
     {
@@ -671,6 +671,16 @@
       "date": "2026-12-05",
       "home_score": 1,
       "away_score": 1,
+      "status": "FT"
+    },
+    {
+      "home": "Phalaborwa United FC",
+      "away": "Mpheni Defenders",
+      "match_no": 11,
+      "url": "https://inqaku.com/match/view?stream_id=28322&match_no=11&s=l",
+      "date": "2026-12-09",
+      "home_score": 1,
+      "away_score": 2,
       "status": "FT"
     },
     {
