@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2026-12-23T23:50:26+02:00",
+  "updated": "2026-12-24T00:50:24+02:00",
   "log": [
     {
       "pos": 1,
@@ -1479,13 +1479,6 @@
     }
   ],
   "fixtures": [
-    {
-      "home": "Orlando Pirates",
-      "away": "Polokwane City",
-      "date": "2026-12-23",
-      "venue": "Durban City",
-      "status": "NS"
-    },
     {
       "home": "Orlando Pirates",
       "away": "Polokwane City",
