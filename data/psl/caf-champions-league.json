@@ -3,7 +3,7 @@
   "name": "CAF Champions League",
   "short": "CAF Champions League",
   "league": false,
-  "updated": "2026-12-29T16:00:53+02:00",
+  "updated": "2026-12-29T17:00:41+02:00",
   "log": [],
   "groups": [
     {
@@ -1115,15 +1115,6 @@
       "away_score": 0
     },
     {
-      "home": "Nsingizini Hotspurs",
-      "away": "Scottland FC",
-      "date": "2026-09-12T15:00:00+02:00",
-      "match_id": "c4805156",
-      "status": "FT",
-      "home_score": 0,
-      "away_score": 0
-    },
-    {
       "home": "African Stars",
       "away": "Mangasport",
       "date": "2026-09-12T15:00:00+02:00",
@@ -1186,15 +1177,6 @@
       "status": "FT",
       "home_score": 3,
       "away_score": 1
-    },
-    {
-      "home": "Petro Luanda",
-      "away": "HCB Songo",
-      "date": "2026-09-12T17:00:00+02:00",
-      "match_id": "c4805157",
-      "status": "FT",
-      "home_score": 2,
-      "away_score": 2
     },
     {
       "home": "Rahimo",
