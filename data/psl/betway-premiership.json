@@ -4,7 +4,7 @@
   "short": "Premiership",
   "league": true,
   "source": "https://www.psl.co.za/tournament/betway-premiership",
-  "updated": "2027-01-01T18:00:23+02:00",
+  "updated": "2027-01-01T19:00:25+02:00",
   "log": [
     {
       "pos": 1,
@@ -1482,6 +1482,17 @@
       "away": "Mamelodi Sundowns",
       "date": "2026-12-30",
       "venue": "AmaZulu FC head coach, Arthur Zwane and Mamelodi Sundowns midfielder, Teboho Mokoena retained their Betway Premiership Monthly award accolades...",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "FT",
+      "match_id": "2674083",
+      "url": "https://www.psl.co.za/matchcentre/detail/2674083-stellenbosch-fc-vs-mamelodi-sundowns"
+    },
+    {
+      "home": "Stellenbosch FC",
+      "away": "Mamelodi Sundowns",
+      "date": "2027-01-01",
+      "venue": "The Premier Soccer League (PSL) is deeply saddened by the passing of Mamelodi Sundowns player Arthur Sales.",
       "home_score": 0,
       "away_score": 0,
       "status": "FT",
